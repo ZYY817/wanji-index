@@ -55,13 +55,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-11-26",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-29",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-11-26T04:04:26.137Z",
     "pcgw": {
-      "syncedAt": "2026-10-29T13:56:33.654Z",
+      "syncedAt": "2026-11-29T02:56:01.430Z",
       "page": "Mindustry"
     }
   },
