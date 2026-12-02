@@ -20,10 +20,11 @@
       "url": "https://store.steampowered.com/app/8190/",
       "priceNote": "参考价 ¥ 4.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 8190,
+  "demoAppId": 35110,
   "developers": [
     "Avalanche Studios"
   ],
@@ -51,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T04:52:15.918Z",
+    "syncedAt": "2026-12-02T17:25:32.875Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:54:50.490Z",
       "page": "Just Cause 2"
@@ -108,6 +109,5 @@
       "url": "https://www.pcgamingwiki.com/wiki/Just_Cause_2#Crash_when_loading_a_save_game_on_the_GOG_version",
       "fixed": true
     }
-  ],
-  "demoAppId": 35110
+  ]
 }

@@ -21,10 +21,11 @@
       "url": "https://store.steampowered.com/app/6220/",
       "priceNote": "参考价 ¥ 31.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 6220,
+  "demoAppId": 6230,
   "developers": [
     "Bugbear Entertainment",
     "ZOOM Platform Media",
@@ -54,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T04:51:50.508Z",
+    "syncedAt": "2026-12-02T17:25:09.063Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:53:38.978Z",
       "page": "FlatOut"
@@ -106,6 +107,5 @@
       "url": "https://www.pcgamingwiki.com/wiki/FlatOut#LAN_multiplayer_crashes_when_hosting_a_game_(GOG.com)",
       "fixed": true
     }
-  ],
-  "demoAppId": 6230
+  ]
 }

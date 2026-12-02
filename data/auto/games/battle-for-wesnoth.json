@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/599390/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 599390,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T14:19:40.344Z",
+    "syncedAt": "2026-12-02T17:23:16.471Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:42.093Z",
       "page": "The Battle for Wesnoth"

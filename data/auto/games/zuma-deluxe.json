@@ -20,10 +20,11 @@
       "url": "https://store.steampowered.com/app/3330/",
       "priceNote": "参考价 ¥ 4.20",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 3330,
+  "demoAppId": 3332,
   "developers": [
     "PopCap Games, Inc."
   ],
@@ -48,17 +49,16 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T04:54:57.949Z",
+    "syncedAt": "2026-12-02T17:28:07.847Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:57:11.369Z",
       "page": null
     }
-  },
-  "demoAppId": 3332
+  }
 }

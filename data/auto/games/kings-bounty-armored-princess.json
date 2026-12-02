@@ -22,10 +22,11 @@
       "url": "https://store.steampowered.com/app/3170/",
       "priceNote": "参考价 ¥ 42.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 3170,
+  "demoAppId": 3190,
   "developers": [
     "Katauri Interactive"
   ],
@@ -53,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T04:52:24.469Z",
+    "syncedAt": "2026-12-02T17:25:39.604Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:54:53.374Z",
       "page": "King's Bounty: Armored Princess"
@@ -78,6 +79,5 @@
       "path": "%USERPROFILE%\\Documents\\My Games\\Kings Bounty Princess\\game.ini",
       "note": "来源：PCGamingWiki"
     }
-  ],
-  "demoAppId": 3190
+  ]
 }

@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/8980/",
       "priceNote": "参考价 ¥ 99.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 8980,
@@ -47,13 +47,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T14:20:10.007Z",
+    "syncedAt": "2026-12-02T17:23:43.851Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:53:08.563Z",
       "page": null

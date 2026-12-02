@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/1174180/",
       "priceNote": "参考价 ¥ 69.75",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 1174180,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T14:17:52.311Z",
+    "syncedAt": "2026-12-02T17:21:37.741Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:04:35.689Z",
       "page": "Red Dead Redemption 2"

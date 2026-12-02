@@ -17,9 +17,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/10090/",
-      "priceNote": "参考价 ¥ 73.50",
+      "priceNote": "参考价 ¥ 98.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 10090,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T14:20:32.414Z",
+    "syncedAt": "2026-12-02T17:24:04.999Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:53:14.453Z",
       "page": "Call of Duty: World at War"

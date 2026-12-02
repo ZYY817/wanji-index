@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/280/",
       "priceNote": "参考价 ¥ 35.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 280,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T04:52:08.037Z",
+    "syncedAt": "2026-12-02T17:25:25.835Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:54:46.262Z",
       "page": "Half-Life: Source"

@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/3020/",
       "priceNote": "参考价 ¥ 42.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 3020,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T14:20:36.069Z",
+    "syncedAt": "2026-12-02T17:24:08.506Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:53:15.968Z",
       "page": "Call of Juarez"

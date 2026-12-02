@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1517290/",
       "priceNote": "参考价 ¥ 12.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 1517290,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T14:19:43.992Z",
+    "syncedAt": "2026-12-02T17:23:19.825Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:01:46.823Z",
       "page": "Battlefield 2042"

@@ -25,7 +25,7 @@
       "url": "https://store.steampowered.com/app/4126040/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 4126040,
@@ -56,13 +56,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T14:18:52.224Z",
+    "syncedAt": "2026-12-02T17:22:32.082Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:39.200Z",
       "page": "Aniimo"

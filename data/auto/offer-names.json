@@ -271,6 +271,13 @@
       "casual"
     ]
   },
+  "auto-gp-3866": {
+    "steamAppId": "339850",
+    "genres": [
+      "adventure",
+      "indie"
+    ]
+  },
   "auto-steam-785890-20261030": {
     "steamAppId": "785890",
     "genres": [
@@ -367,12 +374,6 @@
     "steamAppId": "34030",
     "genres": [
       "strategy"
-    ]
-  },
-  "auto-trial-34870": {
-    "steamAppId": "34870",
-    "genres": [
-      "action"
     ]
   },
   "auto-trial-34900": {

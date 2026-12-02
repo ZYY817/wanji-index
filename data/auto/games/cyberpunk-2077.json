@@ -19,9 +19,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1091500/",
-      "priceNote": "参考价 ¥ 298.00",
+      "priceNote": "参考价 ¥ 89.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 1091500,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-10-30",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T14:17:18.565Z",
+    "syncedAt": "2026-12-02T17:21:07.290Z",
     "pcgw": {
       "syncedAt": "2026-11-30T03:15:22.497Z",
       "page": "Cyberpunk 2077"

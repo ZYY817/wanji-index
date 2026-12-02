@@ -17,9 +17,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/489830/",
-      "priceNote": "参考价 ¥ 67.98",
+      "priceNote": "参考价 ¥ 165.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 489830,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-10-30",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T14:18:03.635Z",
+    "syncedAt": "2026-12-02T17:21:47.813Z",
     "pcgw": {
       "syncedAt": "2026-11-30T03:15:25.453Z",
       "page": "The Elder Scrolls V: Skyrim Special Edition"

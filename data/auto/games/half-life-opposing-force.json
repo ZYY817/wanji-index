@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/50/",
       "priceNote": "参考价 ¥ 19.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 50,
@@ -48,13 +48,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T04:52:04.494Z",
+    "syncedAt": "2026-12-02T17:25:22.490Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:54:44.793Z",
       "page": null

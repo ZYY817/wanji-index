@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/2400/",
       "priceNote": "参考价 ¥ 36.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-12-03"
     }
   ],
   "steamAppId": 2400,
@@ -48,13 +48,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-25T04:54:16.243Z",
+    "syncedAt": "2026-12-02T17:27:27.457Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:56:50.268Z",
       "page": null
