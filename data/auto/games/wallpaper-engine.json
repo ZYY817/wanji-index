@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/431960/",
       "priceNote": "参考价 ¥ 22.90",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 431960,
@@ -48,13 +48,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:06:20.598Z",
+    "syncedAt": "2026-12-03T21:29:30.285Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:06:11.267Z",
       "page": null

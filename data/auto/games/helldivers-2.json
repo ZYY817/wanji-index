@@ -18,9 +18,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/553850/",
-      "priceNote": "参考价 ¥ 148.50",
+      "priceNote": "参考价 ¥ 198.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 553850,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:03:47.865Z",
+    "syncedAt": "2026-12-03T21:26:58.722Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:03:50.321Z",
       "page": "Helldivers 2"

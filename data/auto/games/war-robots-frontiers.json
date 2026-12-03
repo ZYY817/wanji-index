@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/1491000/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 1491000,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:06:24.171Z",
+    "syncedAt": "2026-12-03T21:29:33.746Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:06:12.747Z",
       "page": "War Robots: Frontiers"

@@ -9,8 +9,11 @@
   "summaryEn": "Immerse yourself in thrilling naval battles and assemble an armada of over 800 ships from the first half of the 20th century — from stealthy…",
   "genres": [
     "action",
+    "casual",
     "mmo",
+    "rpg",
     "simulation",
+    "sports",
     "strategy"
   ],
   "os": [
@@ -23,7 +26,7 @@
       "url": "https://store.steampowered.com/app/552990/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 552990,
@@ -54,13 +57,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:06:48.471Z",
+    "syncedAt": "2026-12-03T21:29:57.846Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:06:21.583Z",
       "page": "World of Warships"

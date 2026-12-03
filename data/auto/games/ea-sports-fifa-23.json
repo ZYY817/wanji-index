@@ -20,7 +20,7 @@
       "type": "buy",
       "url": "https://store.steampowered.com/app/1811260/",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 1811260,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:03:02.688Z",
+    "syncedAt": "2026-12-03T21:26:13.965Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:02:20.601Z",
       "page": "FIFA 23"

@@ -20,7 +20,7 @@
       "type": "buy",
       "url": "https://store.steampowered.com/app/320/",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 320,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:03:30.490Z",
+    "syncedAt": "2026-12-03T21:26:41.540Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:02:41.714Z",
       "page": "Half-Life 2: Deathmatch"

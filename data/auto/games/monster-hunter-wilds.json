@@ -20,9 +20,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/2246340/",
-      "priceNote": "参考价 ¥ 198.00",
+      "priceNote": "参考价 ¥ 148.50",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 2246340,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:04:29.713Z",
+    "syncedAt": "2026-12-03T21:27:40.236Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:04:05.935Z",
       "page": "Monster Hunter Wilds"

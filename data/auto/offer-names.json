@@ -180,6 +180,14 @@
       "rpg"
     ]
   },
+  "auto-gp-1294": {
+    "steamAppId": "433170",
+    "genres": [
+      "action",
+      "adventure",
+      "indie"
+    ]
+  },
   "auto-gp-2204": {
     "steamAppId": "2299730",
     "genres": [
@@ -246,6 +254,14 @@
   "auto-gp-3346": {
     "steamAppId": "2207120",
     "genres": [
+      "indie"
+    ]
+  },
+  "auto-gp-3825": {
+    "steamAppId": "5090990",
+    "genres": [
+      "action",
+      "casual",
       "indie"
     ]
   },
@@ -408,6 +424,105 @@
     "genres": [
       "action",
       "adventure"
+    ]
+  },
+  "auto-wknd-10680": {
+    "steamAppId": "10680",
+    "genres": [
+      "action"
+    ]
+  },
+  "auto-wknd-1151340": {
+    "steamAppId": "1151340",
+    "genres": [
+      "rpg"
+    ]
+  },
+  "auto-wknd-1229490": {
+    "steamAppId": "1229490",
+    "genres": [
+      "action",
+      "indie"
+    ]
+  },
+  "auto-wknd-1250": {
+    "steamAppId": "1250",
+    "genres": [
+      "action"
+    ]
+  },
+  "auto-wknd-1268750": {
+    "steamAppId": "1268750",
+    "genres": [
+      "action",
+      "indie"
+    ]
+  },
+  "auto-wknd-1385380": {
+    "steamAppId": "1385380",
+    "genres": [
+      "adventure",
+      "indie",
+      "rpg"
+    ]
+  },
+  "auto-wknd-2210": {
+    "steamAppId": "2210",
+    "genres": [
+      "action"
+    ]
+  },
+  "auto-wknd-221100": {
+    "steamAppId": "221100",
+    "genres": [
+      "action",
+      "adventure",
+      "mmo"
+    ]
+  },
+  "auto-wknd-3020": {
+    "steamAppId": "3020",
+    "genres": [
+      "action"
+    ]
+  },
+  "auto-wknd-4500": {
+    "steamAppId": "4500",
+    "genres": [
+      "action",
+      "rpg"
+    ]
+  },
+  "auto-wknd-500": {
+    "steamAppId": "500",
+    "genres": [
+      "action"
+    ]
+  },
+  "auto-wknd-582010": {
+    "steamAppId": "582010",
+    "genres": [
+      "action"
+    ]
+  },
+  "auto-wknd-646570": {
+    "steamAppId": "646570",
+    "genres": [
+      "indie",
+      "strategy"
+    ]
+  },
+  "auto-wknd-8980": {
+    "steamAppId": "8980",
+    "genres": [
+      "action",
+      "rpg"
+    ]
+  },
+  "auto-wknd-9200": {
+    "steamAppId": "9200",
+    "genres": [
+      "action"
     ]
   },
   "ddnet-oss": {

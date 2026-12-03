@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/2507950/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 2507950,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:02:48.745Z",
+    "syncedAt": "2026-12-03T21:26:00.132Z",
     "pcgw": {
       "syncedAt": "2026-11-29T02:55:51.291Z",
       "page": null

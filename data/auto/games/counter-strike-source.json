@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/240/",
       "priceNote": "参考价 ¥ 35.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 240,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:02:27.921Z",
+    "syncedAt": "2026-12-03T21:25:39.485Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:02:09.142Z",
       "page": "Counter-Strike: Source"

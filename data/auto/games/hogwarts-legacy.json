@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/990080/",
       "priceNote": "参考价 ¥ 38.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-04"
     }
   ],
   "steamAppId": 990080,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-26T04:03:54.624Z",
+    "syncedAt": "2026-12-03T21:27:05.627Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:03:53.263Z",
       "page": "Hogwarts Legacy"

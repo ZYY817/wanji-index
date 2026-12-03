@@ -1,0 +1,15 @@
+{
+  "id": "hollow-knight-silksong-thunderstore-mod",
+  "name": "Hollow Knight: Silksong Thunderstore 社区 MOD",
+  "nameEn": "Hollow Knight: Silksong on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "hollow-knight-silksong",
+  "url": "https://thunderstore.io/c/hollow-knight-silksong/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}
