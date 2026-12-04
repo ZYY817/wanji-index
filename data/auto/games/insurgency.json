@@ -1,0 +1,88 @@
+{
+  "id": "insurgency",
+  "slug": "insurgency",
+  "name": {
+    "zh": "Insurgency"
+  },
+  "summary": "Take to the streets for intense close quarters combat, where a team's survival depends upon securing crucial strongholds and destroying enem…",
+  "summaryEn": "Take to the streets for intense close quarters combat, where a team's survival depends upon securing crucial strongholds and destroying enem…",
+  "genres": [
+    "action",
+    "indie",
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/222880/",
+      "priceNote": "参考价 ¥ 5.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 222880,
+  "developers": [
+    "New World Interactive"
+  ],
+  "publishers": [
+    "New World Interactive"
+  ],
+  "releaseDate": "2014 年 1 月 22 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "Minimum\nOS *: Windows® 7\nProcessor: Intel® Core™ 2 Duo E6600 or AMD Phenom™ X3 8750 processor or better\nMemory: 4 GB RAM\nGraphics: Video card must be 512 MB or more and should be a DirectX 9-compatible with support for Pixel Shader 3.0\nHard Drive: 10 GB HD space\nDirectX: 9.0c",
+    "recommended": "Recommended\nMemory: 8 GB RAM\nGraphics: Video card 2048 MB or more\nHard Drive: 10 GB HD space on a SSD"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum\nOS *: Windows® 7\nProcessor: Intel® Core™ 2 Duo E6600 or AMD Phenom™ X3 8750 processor or better\nMemory: 4 GB RAM\nGraphics: Video card must be 512 MB or more and should be a DirectX 9-compatible with support for Pixel Shader 3.0\nHard Drive: 10 GB HD space\nDirectX: 9.0c",
+    "recommended": "Recommended\nMemory: 8 GB RAM\nGraphics: Video card 2048 MB or more\nHard Drive: 10 GB HD space on a SSD"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/222880/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Insurgency"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:18.209Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:41.322Z",
+      "page": "Insurgency"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\insurgency\\cfg\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Game launches in an unsupported or unusable resolution",
+      "url": "https://www.pcgamingwiki.com/wiki/Insurgency#Game_launches_in_an_unsupported_or_unusable_resolution",
+      "fixed": true
+    },
+    {
+      "title": "Unable to open console",
+      "url": "https://www.pcgamingwiki.com/wiki/Insurgency#Unable_to_open_console",
+      "fixed": true
+    }
+  ]
+}

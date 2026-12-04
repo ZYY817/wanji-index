@@ -1,0 +1,63 @@
+{
+  "id": "crosshair-x",
+  "slug": "crosshair-x",
+  "name": {
+    "zh": "Crosshair X"
+  },
+  "summary": "竞技FPS玩家的首选准星叠加工具。用自定义准星即刻提升瞄准能力——从数千种职业和社区设计中选择，或打造专属准星。数百万玩家信赖之选。适用于所有游戏。",
+  "summaryEn": "Improve your aim and accuracy in every shooter you play. Crosshair X overlays a custom crosshair on top of any game, even games that do not …",
+  "genres": [
+    "action",
+    "adventure",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1366800/",
+      "priceNote": "参考价 ¥ 42.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1366800,
+  "developers": [
+    "CenterPoint Gaming"
+  ],
+  "publishers": [
+    "CenterPoint Gaming"
+  ],
+  "releaseDate": "2020 年 8 月 17 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10",
+    "recommended": "推荐配置:\n操作系统: Windows 11"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10",
+    "recommended": "Recommended:\nOS: Windows 11"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1366800/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:50.100Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:16.497Z",
+      "page": null
+    }
+  }
+}

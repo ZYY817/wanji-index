@@ -1,0 +1,89 @@
+{
+  "id": "god-of-war",
+  "slug": "god-of-war",
+  "name": {
+    "zh": "God of War"
+  },
+  "summary": "奎托斯复仇奥林匹斯众神的往事已尘封多年，他现在以凡人的身份生活在北欧众神和怪物环伺的领土中。在这片极寒荒芜的土地上，唯有战斗方能生存……他如是教育其子。",
+  "summaryEn": "His vengeance against the Gods of Olympus years behind him, Kratos now lives as a man in the realm of Norse Gods and monsters.",
+  "genres": [
+    "action",
+    "adventure",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1593500/",
+      "priceNote": "参考价 ¥ 345.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1593500,
+  "developers": [
+    "Santa Monica Studio",
+    "Jetpack Interactive"
+  ],
+  "publishers": [
+    "PlayStation Publishing LLC"
+  ],
+  "releaseDate": "2022 年 1 月 14 日",
+  "zhSupport": "traditional",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel i5-2500k (4 core 3.3 GHz) or AMD Ryzen 3 1200 (4 core 3.1 GHz)\n内存: 8 GB RAM\n显卡: NVIDIA GTX 960 (4 GB) or AMD R9 290X (4 GB)\nDirectX 版本: 11\n存储空间: 需要 70 GB 可用空间\n附注事项: DirectX feature level 11_1 required",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel i5-6600k (4 core 3.5 GHz) or AMD Ryzen 5 2400 G (4 core 3.6 GHz)\n内存: 8 GB RAM\n显卡: NVIDIA GTX 1060 (6 GB) or AMD RX 570 (4 GB)\nDirectX 版本: 11\n存储空间: 需要 70 GB 可用空间\n附注事项: DirectX feature level 11_1 required"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel i5-2500k (4 core 3.3 GHz) or AMD Ryzen 3 1200 (4 core 3.1 GHz)\nMemory: 8 GB RAM\nGraphics: NVIDIA GTX 960 (4 GB) or AMD R9 290X (4 GB)\nDirectX: Version 11\nStorage: 70 GB available space\nAdditional Notes: DirectX feature level 11_1 required",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel i5-6600k (4 core 3.5 GHz) or AMD Ryzen 5 2400 G (4 core 3.6 GHz)\nMemory: 8 GB RAM\nGraphics: NVIDIA GTX 1060 (6 GB) or AMD RX 570 (4 GB)\nDirectX: Version 11\nStorage: 70 GB available space\nAdditional Notes: DirectX feature level 11_1 required"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1593500/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/God_of_War"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:56.810Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:36.674Z",
+      "page": "God of War"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Saved Games\\God of War\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\settings.ini",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Controller-issues",
+      "url": "https://www.pcgamingwiki.com/wiki/God_of_War#Controller-issues",
+      "fixed": false
+    }
+  ]
+}

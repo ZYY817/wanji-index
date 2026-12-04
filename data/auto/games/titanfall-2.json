@@ -1,0 +1,116 @@
+{
+  "id": "titanfall-2",
+  "slug": "titanfall-2",
+  "name": {
+    "zh": "Titanfall 2"
+  },
+  "summary": "跃升起始包内含所有数字豪华版内容，让您快速升级和解锁物品，还有 R-201 卡宾枪的地下定制武器皮肤。",
+  "summaryEn": "Respawn Entertainment gives you the most advanced titan technology in its new, single player campaign & multiplayer experience.",
+  "genres": [
+    "action"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1237970/",
+      "priceNote": "参考价 ¥ 158.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1237970,
+  "developers": [
+    "Respawn Entertainment"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "releaseDate": "2020 年 6 月 18 日",
+  "zhSupport": "traditional",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Win 7/8/8.1/10 64bit\n处理器: Intel Core i3-6300t or equivalent [4 or more hardware threads]\n内存: 8 GB RAM\n显卡: NVIDIA Geforce GTX 660 2GB or AMD Radeon HD 7850 2GB\nDirectX 版本: 11\n存储空间: 需要 45 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统 *: Win 7/8/8.1/10 64bit\n处理器: Intel Core i5-6600 or equivalent\n内存: 16 GB RAM\n显卡: NVIDIA Geforce GTX 1060 6GB or AMD Radeon RX 480 8GB\nDirectX 版本: 11\n存储空间: 需要 45 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Win 7/8/8.1/10 64bit\nProcessor: Intel Core i3-6300t or equivalent [4 or more hardware threads]\nMemory: 8 GB RAM\nGraphics: NVIDIA Geforce GTX 660 2GB or AMD Radeon HD 7850 2GB\nDirectX: Version 11\nStorage: 45 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS *: Win 7/8/8.1/10 64bit\nProcessor: Intel Core i5-6600 or equivalent\nMemory: 16 GB RAM\nGraphics: NVIDIA Geforce GTX 1060 6GB or AMD Radeon RX 480 8GB\nDirectX: Version 11\nStorage: 45 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1237970/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Titanfall_2"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:21.790Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:35.019Z",
+      "page": "Titanfall 2"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Respawn\\Titanfall2\\profile\\savegames\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Respawn\\Titanfall2\\profile\\profile.cfg",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Respawn\\Titanfall2\\local\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Cannot select higher resolution than native one when using Nvidia DSR or AMD VSR",
+      "url": "https://www.pcgamingwiki.com/wiki/Titanfall_2#Cannot_select_higher_resolution_than_native_one_when_using_Nvidia_DSR_or_AMD_VSR",
+      "fixed": true
+    },
+    {
+      "title": "Game too dark or (with higher brightness) colors are washed out",
+      "url": "https://www.pcgamingwiki.com/wiki/Titanfall_2#Game_too_dark_or_(with_higher_brightness)_colors_are_washed_out",
+      "fixed": true
+    },
+    {
+      "title": "Selecting Video settings in game causes crash or Titanfall 2 only launches in windowed mode",
+      "url": "https://www.pcgamingwiki.com/wiki/Titanfall_2#Selecting_Video_settings_in_game_causes_crash_or_Titanfall_2_only_launches_in_windowed_mode",
+      "fixed": true
+    },
+    {
+      "title": "Audio Configuration defaults to 7.1 Surround",
+      "url": "https://www.pcgamingwiki.com/wiki/Titanfall_2#Audio_Configuration_defaults_to_7.1_Surround",
+      "fixed": true
+    },
+    {
+      "title": "Can't join online servers on Intel 10th-gen CPUs or higher",
+      "url": "https://www.pcgamingwiki.com/wiki/Titanfall_2#Can't_join_online_servers_on_Intel_10th-gen_CPUs_or_higher",
+      "fixed": true
+    },
+    {
+      "title": "Steam version is stuck validating files on launch",
+      "url": "https://www.pcgamingwiki.com/wiki/Titanfall_2#Steam_version_is_stuck_validating_files_on_launch",
+      "fixed": true
+    }
+  ]
+}

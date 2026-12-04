@@ -1,0 +1,87 @@
+{
+  "id": "v-rising",
+  "slug": "v-rising",
+  "name": {
+    "zh": "夜族崛起",
+    "en": "V Rising"
+  },
+  "summary": "作为一只吸血鬼醒来。在附近的定居点狩猎鲜血，恢复力量。避开致命阳光的炙烤。建设您的城堡，在这个充满谜团，不断变化的开放世界里蓬勃发展。在线上寻觅友军，征服生者的土地。",
+  "summaryEn": "Awaken as a Vampire. Hunt for blood in nearby settlements to regain your strength and evade the scorching sun to survive.",
+  "genres": [
+    "action",
+    "adventure",
+    "mmo"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1604030/",
+      "priceNote": "参考价 ¥ 108.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1604030,
+  "developers": [
+    "Stunlock Studios"
+  ],
+  "publishers": [
+    "Stunlock Studios"
+  ],
+  "releaseDate": "2024 年 5 月 8 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64 bit\n处理器: Intel® Core™ i5\n内存: 12 GB RAM\n显卡: NVIDIA GeForce GTX 770 or equivalent\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 19 GB 可用空间\n附注事项: Minimum System Requirements might change in the future",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64 bit\n处理器: Intel Core i5-11600K, 3.9 GHz or AMD Ryzen 5 5600X, 3.7 GHz\n内存: 12 GB RAM\n显卡: NVIDIA GeForce GTX 1070, 8 GB or AMD Radeon RX 590, 8 GB\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 19 GB 可用空间\n附注事项: Recommended System Requirements might change in the future"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64 bit\nProcessor: Intel Core i5-6600, 3.3 GHz or AMD Ryzen 5 1500X, 3.5 GHz\nMemory: 12 GB RAM\nGraphics: NVIDIA GeForce GTX 750 Ti (Maxwell or newer), 2 GB or AMD Radeon R7 360, 2 GB\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 19 GB available space\nAdditional Notes: Minimum System Requirements might change in the future",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64 bit\nProcessor: Intel Core i5-11600K, 3.9 GHz or AMD Ryzen 5 5600X, 3.7 GHz\nMemory: 12 GB RAM\nGraphics: NVIDIA GeForce GTX 1070, 8 GB or AMD Radeon RX 590, 8 GB\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 19 GB available space\nAdditional Notes: Recommended System Requirements might change in the future"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1604030/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/V_Rising"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:02:01.764Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:40.804Z",
+      "page": "V Rising"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Stunlock Studios\\VRising\\CloudSaves\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Stunlock Studios\\VRising\\Settings\\",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Stunlock Studios\\VRising\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

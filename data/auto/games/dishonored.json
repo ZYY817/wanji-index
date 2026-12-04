@@ -1,0 +1,132 @@
+{
+  "id": "dishonored",
+  "slug": "dishonored",
+  "name": {
+    "zh": "Dishonored"
+  },
+  "summary": "Dishonored is an immersive first-person action game that casts you as a supernatural assassin driven by revenge.",
+  "summaryEn": "Dishonored is an immersive first-person action game that casts you as a supernatural assassin driven by revenge.",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/205100/",
+      "priceNote": "参考价 ¥ 41.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 205100,
+  "developers": [
+    "Arkane Studios"
+  ],
+  "publishers": [
+    "Bethesda Softworks"
+  ],
+  "releaseDate": "2012 年 10 月 9 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "Minimum:\nOS *: Windows Vista / Windows 7\nProcessor: 3.0 GHz dual core or better\nMemory: 3 GB system RAM\nHard Disk Space: 9 GB\nVideo Card: DirectX 9 compatible with 512 MB video RAM or better (NVIDIA GeForce GTX 460 / ATI Radeon HD 5850)\nSound: Windows compatible sound card",
+    "recommended": "Recommended:\nOS *: Windows Vista / Windows 7 (enhanced for 64-bit OS)\nProcessor: 2.4 GHz quad core or better (enhanced for multi-core processors)\nMemory: 4 GB system RAM\nHard Disk Space: 9 GB\nVideo Card: DirectX 9 compatible with 768 MB video RAM or better (NVIDIA GeForce GTX 460 / ATI Radeon HD 5850)\nSound: Windows compatible sound card"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows Vista / Windows 7\nProcessor: 3.0 GHz dual core or better\nMemory: 3 GB system RAM\nHard Disk Space: 9 GB\nVideo Card: DirectX 9 compatible with 512 MB video RAM or better (NVIDIA GeForce GTX 460 / ATI Radeon HD 5850)\nSound: Windows compatible sound card",
+    "recommended": "Recommended:\nOS *: Windows Vista / Windows 7 (enhanced for 64-bit OS)\nProcessor: 2.4 GHz quad core or better (enhanced for multi-core processors)\nMemory: 4 GB system RAM\nHard Disk Space: 9 GB\nVideo Card: DirectX 9 compatible with 768 MB video RAM or better (NVIDIA GeForce GTX 460 / ATI Radeon HD 5850)\nSound: Windows compatible sound card"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/205100/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T10:59:53.085Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:28.811Z",
+      "page": "Dishonored"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\Dishonored\\DishonoredGame\\SaveData",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\Dishonored\\DishonoredGame\\Config\\",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Arkane\\Dishonored\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "The Knife of Dunwall: Low resolution textures on butchers",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored#The_Knife_of_Dunwall%3A_Low_resolution_textures_on_butchers",
+      "fixed": false
+    },
+    {
+      "title": "The Knife of Dunwall: Missing 2D image files",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored#The_Knife_of_Dunwall%3A_Missing_2D_image_files",
+      "fixed": false
+    },
+    {
+      "title": "Game disables \"Changing keyboard layout\" to the different language once it starts",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored#Game_disables_%22Changing_keyboard_layout%22_to_the_different_language_once_it_starts",
+      "fixed": false
+    },
+    {
+      "title": "\"Fatal Error!\" crash",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored#%22Fatal_Error!%22_crash",
+      "fixed": true
+    },
+    {
+      "title": "\"First time setup\" runs every time game is started",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored#%22First_time_setup%22_runs_every_time_game_is_started",
+      "fixed": true
+    },
+    {
+      "title": "Controller hotplugging does not work",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored#Controller_hotplugging_does_not_work",
+      "fixed": true
+    },
+    {
+      "title": "Game options cannot be saved or loaded when using a controller",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored#Game_options_cannot_be_saved_or_loaded_when_using_a_controller",
+      "fixed": true
+    },
+    {
+      "title": "\"High Overseer Campbell\" meeting chamber bug",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored#%22High_Overseer_Campbell%22_meeting_chamber_bug",
+      "fixed": true
+    },
+    {
+      "title": "\"Creating a Safe Haven\" side objective doesn't complete",
+      "url": "https://www.pcgamingwiki.com/wiki/Dishonored#%22Creating_a_Safe_Haven%22_side_objective_doesn't_complete",
+      "fixed": true
+    }
+  ]
+}

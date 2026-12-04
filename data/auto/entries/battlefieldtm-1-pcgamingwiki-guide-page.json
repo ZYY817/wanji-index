@@ -1,0 +1,15 @@
+{
+  "id": "battlefieldtm-1-pcgamingwiki-guide-page",
+  "name": "Battlefield 1 技术资料页",
+  "nameEn": "Battlefield 1 on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "battlefieldtm-1",
+  "url": "https://www.pcgamingwiki.com/wiki/Battlefield_1",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

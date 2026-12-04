@@ -1,0 +1,110 @@
+{
+  "id": "ftl-faster-than-light",
+  "slug": "ftl-faster-than-light",
+  "name": {
+    "zh": "FTL: Faster Than Light"
+  },
+  "summary": "在这款“类rogue太空船模拟”游戏中，你将驾驶飞船，与船员一起在一个随机生成的银河系里展开冒险，体验光荣的胜利与痛苦的失败。",
+  "summaryEn": "This \"spaceship simulation roguelike-like\" allows you to take your ship and crew on an adventure through a randomly generated galaxy filled …",
+  "genres": [
+    "indie",
+    "simulation",
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/212680/",
+      "priceNote": "参考价 ¥ 13.94",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 212680,
+  "developers": [
+    "Subset Games"
+  ],
+  "publishers": [
+    "Subset Games"
+  ],
+  "releaseDate": "2012 年 9 月 14 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置：\n操作系统：Windows XP / Vista / 7\n处理器：2 GHz \n内存：1 GB RAM\n图形：最低分辨率1280x720, 支持OpenGL 2.0，推荐使用拥有128MB RAM显存的独立显卡。\n存储空间：需要175 MB可用空间\n部分Intel HD集成显卡可以运行本游戏，但并不受官方支持",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *:Windows XP / Vista / 7\nProcessor:2 GHz \nMemory:1 GB RAM\nGraphics:1280x720 minimum resolution, OpenGL 2.0 Support, and recommended dedicated graphics card with 128 MB of RAM\nHard Drive:175 MB HD space\nSome integrated Intel HD graphics cards have been known to work but are not officially supported.",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/212680/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/FTL%3A_Faster_Than_Light"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:06.472Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:35.037Z",
+      "page": "FTL: Faster Than Light"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\FasterThanLight\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%APPDATA%\\FasterThanLight\\settings.ini",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Performance issues",
+      "url": "https://www.pcgamingwiki.com/wiki/FTL%3A_Faster_Than_Light#Performance_issues",
+      "fixed": true
+    },
+    {
+      "title": "Mouse Lag on Nvidia Graphics",
+      "url": "https://www.pcgamingwiki.com/wiki/FTL%3A_Faster_Than_Light#Mouse_Lag_on_Nvidia_Graphics",
+      "fixed": true
+    },
+    {
+      "title": "Ubuntu logs off at game startup",
+      "url": "https://www.pcgamingwiki.com/wiki/FTL%3A_Faster_Than_Light#Ubuntu_logs_off_at_game_startup",
+      "fixed": true
+    },
+    {
+      "title": "Pixelated Graphics (Windows)",
+      "url": "https://www.pcgamingwiki.com/wiki/FTL%3A_Faster_Than_Light#Pixelated_Graphics_(Windows)",
+      "fixed": true
+    },
+    {
+      "title": "Game is permanently zoomed in and cannot be played",
+      "url": "https://www.pcgamingwiki.com/wiki/FTL%3A_Faster_Than_Light#Game_is_permanently_zoomed_in_and_cannot_be_played",
+      "fixed": true
+    }
+  ]
+}

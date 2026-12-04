@@ -1,0 +1,15 @@
+{
+  "id": "monster-hunter-rise-nexus-mods-mod",
+  "name": "MONSTER HUNTER RISE Nexus Mods 专区",
+  "nameEn": "MONSTER HUNTER RISE on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "monster-hunter-rise",
+  "url": "https://www.nexusmods.com/monsterhunterrise",
+  "note": "Nexus 上的 MOD 专区，共 3,369 个 MOD",
+  "noteEn": "Nexus Mods hub with 3,369 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

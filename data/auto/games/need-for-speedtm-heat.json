@@ -1,0 +1,110 @@
+{
+  "id": "need-for-speedtm-heat",
+  "slug": "need-for-speedtm-heat",
+  "name": {
+    "zh": "《Need for Speed Heat",
+    "en": "Need for Speed Heat"
+  },
+  "summary": "白天的喧嚣，夜晚的狂欢，尽在《Need for Speed™ Heat》豪华版，这是一款惊险刺激的街头赛车游戏，随着太阳落山，法律的界限也将逐渐模糊。",
+  "summaryEn": "Hustle by day and risk it all at night in Need for Speed™ Heat Deluxe Edition, a white-knuckle street racer, where the lines of the law fade…",
+  "genres": [
+    "action",
+    "adventure",
+    "racing",
+    "sports"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1222680/",
+      "priceNote": "参考价 ¥ 288.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1222680,
+  "developers": [
+    "Ghost Games"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "releaseDate": "2020 年 6 月 4 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: FX-6350 or Equivalent; Core i5-3570 or Equivalent\n内存: 8 GB RAM\n显卡: AMD: Radeon 7970/Radeon R9 280x or Equivalent; NVIDIA: GeForce GTX 760 or Equivalent\nDirectX 版本: 11\n存储空间: 需要 50 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Ryzen 3 1300X or Equivalent; Core i7-4790 or Equivalent\n内存: 16 GB RAM\n显卡: AMD: Radeon RX 480 or Equivalent; NVIDIA: GeForce GTX 1060 or Equivalent\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 50 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: FX-6350 or Equivalent; Core i5-3570 or Equivalent\nMemory: 8 GB RAM\nGraphics: AMD: Radeon 7970/Radeon R9 280x or Equivalent; NVIDIA: GeForce GTX 760 or Equivalent\nDirectX: Version 11\nStorage: 50 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Ryzen 3 1300X or Equivalent; Core i7-4790 or Equivalent\nMemory: 16 GB RAM\nGraphics: AMD: Radeon RX 480 or Equivalent; NVIDIA: GeForce GTX 1060 or Equivalent\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 50 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1222680/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Heat"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:16.791Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:53.666Z",
+      "page": "Need for Speed Heat"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Need for Speed Heat\\SaveGame\\savegame\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Need for Speed Heat\\settings\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Pre-rendered cutscenes stutter",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Heat#Pre-rendered_cutscenes_stutter",
+      "fixed": true
+    },
+    {
+      "title": "High CPU usage",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Heat#High_CPU_usage",
+      "fixed": true
+    },
+    {
+      "title": "HDR does not work on Dolby Vision capable displays",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Heat#HDR_does_not_work_on_Dolby_Vision_capable_displays",
+      "fixed": true
+    },
+    {
+      "title": "Loading forever",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Heat#Loading_forever",
+      "fixed": true
+    },
+    {
+      "title": "Black screen on launch and broken controller bindings",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Heat#Black_screen_on_launch_and_broken_controller_bindings",
+      "fixed": true
+    }
+  ]
+}

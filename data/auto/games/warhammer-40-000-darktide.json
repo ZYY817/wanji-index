@@ -1,0 +1,85 @@
+{
+  "id": "warhammer-40-000-darktide",
+  "slug": "warhammer-40-000-darktide",
+  "name": {
+    "zh": "战锤40K：暗潮",
+    "en": "Warhammer 40,000: Darktide"
+  },
+  "summary": "枪林弹雨，血雨腥风。在这款激烈残酷的动作射击游戏中，你将击杀无数嗜血凶恶的敌人，夺回巢都特提恩。《战锤40K：暗潮》是一款全新多人合作游戏，由曾开发《战锤：末世鼠疫》系列、屡获殊荣的团队——肥鲨（Fatshark）倾力打造，将带给你全新的游戏体验！",
+  "summaryEn": "Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter.",
+  "genres": [
+    "action",
+    "adventure",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1361210/",
+      "priceNote": "参考价 ¥ 47.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1361210,
+  "developers": [
+    "Fatshark"
+  ],
+  "publishers": [
+    "Fatshark"
+  ],
+  "releaseDate": "2022 年 11 月 30 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64 bit) / Windows 11 (64 bit)\n处理器: Intel i5-6600 (3.30GHz) OR AMD Ryzen 2400G (3.6 GHz)\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 970 OR AMD Radeon RX 570\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 100 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64 bit) / Windows 11 (64 bit)\n处理器: Intel i7-9700K (3.70GHz) OR AMD Ryzen 5 3600 (4.2GHz)\n内存: 16 GB RAM\n显卡: NVIDIA GeForce RTX 3060 / RTX 2060 OR AMD Radeon RX 5700 XT\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 100 GB 可用空间\n附注事项: An SSD storage device is highly recommended"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 (64 bit) / Windows 11 (64 bit)\nProcessor: Intel i5-6600 (3.30GHz) OR AMD Ryzen 2400G (3.6 GHz)\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 970 OR AMD Radeon RX 570\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 100 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 (64 bit) / Windows 11 (64 bit)\nProcessor: Intel i7-9700K (3.70GHz) OR AMD Ryzen 5 3600 (4.2GHz)\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce RTX 3060 / RTX 2060 OR AMD Radeon RX 5700 XT\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 100 GB available space\nAdditional Notes: An SSD storage device is highly recommended"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1361210/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Warhammer_40%2C000%3A_Darktide"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:02:55.332Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:42.389Z",
+      "page": "Warhammer 40,000: Darktide"
+    }
+  },
+  "issues": [
+    {
+      "title": "Hitches when moving around in the game",
+      "url": "https://www.pcgamingwiki.com/wiki/Warhammer_40%2C000%3A_Darktide#Hitches_when_moving_around_in_the_game",
+      "fixed": false
+    },
+    {
+      "title": "Issue",
+      "url": "https://www.pcgamingwiki.com/wiki/Warhammer_40%2C000%3A_Darktide#Issue",
+      "fixed": true
+    },
+    {
+      "title": "Middleware",
+      "url": "https://www.pcgamingwiki.com/wiki/Warhammer_40%2C000%3A_Darktide#Middleware",
+      "fixed": true
+    }
+  ]
+}

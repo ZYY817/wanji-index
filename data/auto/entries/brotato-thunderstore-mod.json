@@ -1,0 +1,15 @@
+{
+  "id": "brotato-thunderstore-mod",
+  "name": "土豆兄弟(Brotato) Thunderstore 社区 MOD",
+  "nameEn": "Brotato on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "brotato",
+  "url": "https://thunderstore.io/c/brotato/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

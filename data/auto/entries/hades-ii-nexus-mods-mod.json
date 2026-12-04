@@ -1,0 +1,15 @@
+{
+  "id": "hades-ii-nexus-mods-mod",
+  "name": "Hades II Nexus Mods 专区",
+  "nameEn": "Hades II on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "hades-ii",
+  "url": "https://www.nexusmods.com/hades2",
+  "note": "Nexus 上的 MOD 专区，共 105 个 MOD",
+  "noteEn": "Nexus Mods hub with 105 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

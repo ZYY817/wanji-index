@@ -1,0 +1,109 @@
+{
+  "id": "saints-row-iv-re-elected",
+  "slug": "saints-row-iv-re-elected",
+  "name": {
+    "zh": "Saints Row IV: Re-Elected"
+  },
+  "summary": "体验《黑街圣徒 IV》的疯狂行径。圣徒们一路从豪华公寓到成功入主白宫——但地球已经被入侵了，在这款有史以来最狂野的开放世界游戏中，你要运用一整个军火库的超能力与怪异武器来拯救地球。",
+  "summaryEn": "Experience the insane antics of Saints Row IV. The Saints have gone from the Penthouse to the White House - but Earth has been invaded and i…",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows",
+    "linux"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/206420/",
+      "priceNote": "参考价 ¥ 73.98",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 206420,
+  "demoAppId": 242590,
+  "developers": [
+    "Deep Silver Volition"
+  ],
+  "publishers": [
+    "Deep Silver"
+  ],
+  "releaseDate": "2013 年 8 月 22 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows Vista (x86 or x64)\n处理器: Intel Core 2 Quad Q6600 | AMD Athlon II x3\n内存: 4 GB RAM\n显卡: NVIDIA GTX 260 | AMD Radeon HD 5800 series\nDirectX 版本: 10\n存储空间: 需要 10 GB 可用空间",
+    "recommended": "推荐配置:\n操作系统 *: Windows 7 (x86 or x64)\n处理器: Intel i3 2100T | AMD Phenom II x4 or higher\n内存: 4 GB RAM\n显卡: NVIDIA GTX 560 | AMD Radeon HD 6800 series or higher\nDirectX 版本: 11\n存储空间: 需要 10 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows Vista (x86 or x64)\nProcessor: Intel Core 2 Quad Q6600 | AMD Athlon II x3\nMemory: 4 GB RAM\nGraphics: NVIDIA GTX 260 | AMD Radeon HD 5800 series\nDirectX: Version 10\nStorage: 10 GB available space",
+    "recommended": "Recommended:\nOS *: Windows 7 (x86 or x64)\nProcessor: Intel i3 2100T | AMD Phenom II x4 or higher\nMemory: 4 GB RAM\nGraphics: NVIDIA GTX 560 | AMD Radeon HD 6800 series or higher\nDirectX: Version 11\nStorage: 10 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/206420/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Saints_Row_IV"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T10:59:56.424Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:08.507Z",
+      "page": "Saints Row IV"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\_saves\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>/display.ini",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Frame rate locked at 30 FPS after beating the game",
+      "url": "https://www.pcgamingwiki.com/wiki/Saints_Row_IV#Frame_rate_locked_at_30_FPS_after_beating_the_game",
+      "fixed": false
+    },
+    {
+      "title": "Cannot get past \"The Real World\" mission",
+      "url": "https://www.pcgamingwiki.com/wiki/Saints_Row_IV#Cannot_get_past_%22The_Real_World%22_mission",
+      "fixed": true
+    },
+    {
+      "title": "The Kinzie Gambit: All Hands on Deck",
+      "url": "https://www.pcgamingwiki.com/wiki/Saints_Row_IV#The_Kinzie_Gambit%3A_All_Hands_on_Deck",
+      "fixed": true
+    },
+    {
+      "title": "Stuttering caused by My Steelport service shutdown",
+      "url": "https://www.pcgamingwiki.com/wiki/Saints_Row_IV#Stuttering_caused_by_My_Steelport_service_shutdown",
+      "fixed": true
+    },
+    {
+      "title": "Ultra-wide Cutscene Fix",
+      "url": "https://www.pcgamingwiki.com/wiki/Saints_Row_IV#Ultra-wide_Cutscene_Fix",
+      "fixed": true
+    }
+  ]
+}

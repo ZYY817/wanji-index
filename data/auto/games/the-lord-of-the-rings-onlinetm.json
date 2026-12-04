@@ -1,0 +1,82 @@
+{
+  "id": "the-lord-of-the-rings-onlinetm",
+  "slug": "the-lord-of-the-rings-onlinetm",
+  "name": {
+    "zh": "The Lord of the Rings Online"
+  },
+  "summary": "Join the world’s greatest fellowship of players in the award-winning online re-creation of J. R. R. Tolkien’s legendary Middle-earth.",
+  "summaryEn": "Join the world’s greatest fellowship of players in the award-winning online re-creation of J. R. R. Tolkien’s legendary Middle-earth.",
+  "genres": [
+    "action",
+    "adventure",
+    "mmo",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/212500/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 212500,
+  "developers": [
+    "Standing Stone Games"
+  ],
+  "publishers": [
+    "Daybreak Game Company LLC"
+  ],
+  "releaseDate": "2012 年 6 月 6 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "Minimum:\nOS *: Windows 7 (64bit recommended for high resolution)\nProcessor: Core 2 Duo / AMD Athlon II or better\nMemory: 2GB\nHard Disk Space: 32GB for high resolution*\n(Allow for additional +3GB for international builds)\nVideo Card: GeForce 7XXX / ATI Radeon HD 3000 series\nwith 512MB or more of dedicated video memory\nDirectX®: 9.0c \nInternet Connection: Cable or DSL Connection",
+    "recommended": "Recommended:\nOS: Windows 10 \nProcessor: Core i7 / AMD FX-8100 or better\nMemory: 4GB minimum\nHard Disk Space: 32GB for high resolution\n(Allow for additional +3GB for international builds)\nVideo Card: Nvidia Geforce 8XXX / AMD Radeon HD 6### series or newer with 1GB or more of dedicated video memory\nDirectX®: 9.0c \nInternet Connection: Cable or better"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows 7 (64bit recommended for high resolution)\nProcessor: Core 2 Duo / AMD Athlon II or better\nMemory: 2GB\nHard Disk Space: 32GB for high resolution*\n(Allow for additional +3GB for international builds)\nVideo Card: GeForce 7XXX / ATI Radeon HD 3000 series\nwith 512MB or more of dedicated video memory\nDirectX®: 9.0c \nInternet Connection: Cable or DSL Connection",
+    "recommended": "Recommended:\nOS: Windows 10 \nProcessor: Core i7 / AMD FX-8100 or better\nMemory: 4GB minimum\nHard Disk Space: 32GB for high resolution\n(Allow for additional +3GB for international builds)\nVideo Card: Nvidia Geforce 8XXX / AMD Radeon HD 6### series or newer with 1GB or more of dedicated video memory\nDirectX®: 9.0c \nInternet Connection: Cable or better"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/212500/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Lord_of_the_Rings_Online"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:03.137Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:33.500Z",
+      "page": "The Lord of the Rings Online"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\The Lord of the Rings Online\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "The username entered does not have an active \"LOTRO\" subscription",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Lord_of_the_Rings_Online#The_username_entered_does_not_have_an_active_%22LOTRO%22_subscription",
+      "fixed": true
+    }
+  ]
+}

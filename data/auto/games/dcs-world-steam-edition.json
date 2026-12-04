@@ -1,0 +1,61 @@
+{
+  "id": "dcs-world-steam-edition",
+  "slug": "dcs-world-steam-edition",
+  "name": {
+    "zh": "DCS World Steam Edition"
+  },
+  "summary": "About This Game: 在数字战斗模拟世界(DCS世界)中免费感受驾驶Su-25T\"蛙足\"攻击机和TF-51D\"野马\"的快感！ DCS世界是由一个富有灵感的开发团队创造的一个载具战斗模拟游戏。DCS世界采用了强大的引擎，并提供逼真的游戏体验。",
+  "summaryEn": "Feel the excitement of flying the Su-25T \"Frogfoot\" attack jet and the TF-51D \"Mustang\" in the free-to-play Digital Combat Simulator World!",
+  "genres": [
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/223750/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 223750,
+  "developers": [
+    "Eagle Dynamics SA"
+  ],
+  "publishers": [
+    "Eagle Dynamics SA"
+  ],
+  "releaseDate": "2013 年 8 月 2 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10, 11\n处理器: Intel or AMD 3.0Ghz+ with 4+ cores\n内存: 16 GB RAM\n显卡: Discrete AMD or NVIDIA 8GB+\nDirectX 版本: 11\n存储空间: 需要 200 GB 可用空间\n支持 VR: SteamVR, Oculus VR\n附注事项: Input: Keyboard / Mouse / Joystick",
+    "recommended": "推荐配置:\n操作系统: Windows 10, 11\n处理器: Intel or AMD 4.5Ghz+ with 8+ cores\n内存: 32 GB RAM\n显卡: Discrete AMD or NVIDIA 8GB+\nDirectX 版本: 11\n存储空间: 需要 500 GB 可用空间\n支持 VR: SteamVR, Oculus VR, OpenXR\n附注事项: Input: Joystick / Pedals / VR / Track IR / Haptic Gloves"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10, 11\nProcessor: Intel or AMD 3.0Ghz+ with 4+ cores\nMemory: 16 GB RAM\nGraphics: Discrete AMD or NVIDIA 8GB+\nDirectX: Version 11\nStorage: 200 GB available space\nVR Support: SteamVR, Oculus VR\nAdditional Notes: Input: Keyboard / Mouse / Joystick",
+    "recommended": "Recommended:\nOS: Windows 10, 11\nProcessor: Intel or AMD 4.5Ghz+ with 8+ cores\nMemory: 32 GB RAM\nGraphics: Discrete AMD or NVIDIA 8GB+\nDirectX: Version 11\nStorage: 500 GB available space\nVR Support: SteamVR, Oculus VR, OpenXR\nAdditional Notes: Input: Joystick / Pedals / VR / Track IR / Haptic Gloves"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/223750/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:26.558Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:25.682Z",
+      "page": null
+    }
+  }
+}

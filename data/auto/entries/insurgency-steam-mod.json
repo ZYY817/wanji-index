@@ -1,0 +1,15 @@
+{
+  "id": "insurgency-steam-mod",
+  "name": "Insurgency 创意工坊",
+  "nameEn": "Insurgency Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "insurgency",
+  "url": "https://steamcommunity.com/app/222880/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

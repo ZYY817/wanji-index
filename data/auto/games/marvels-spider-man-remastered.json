@@ -1,0 +1,119 @@
+{
+  "id": "marvels-spider-man-remastered",
+  "slug": "marvels-spider-man-remastered",
+  "name": {
+    "zh": "Marvel’s Spider-Man Remastered"
+  },
+  "summary": "在《Marvel’s Spider-Man Remastered》中，彼得·帕克和蜘蛛侠的世界在动作火爆的原创剧情中碰撞交织。扮演身经百战的彼得·帕克，在漫威宇宙纽约中打击猖獗犯罪，对抗经典反派。蛛丝摆荡，穿梭于充满活力的街区，以炫酷动作把反派打个落花流水。",
+  "summaryEn": "In Marvel’s Spider-Man Remastered, the worlds of Peter Parker and Spider-Man collide in an original action-packed story.",
+  "genres": [
+    "action",
+    "adventure",
+    "casual"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1817070/",
+      "priceNote": "参考价 ¥ 414.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1817070,
+  "developers": [
+    "Insomniac Games",
+    "Nixxes Software"
+  ],
+  "publishers": [
+    "PlayStation Publishing LLC"
+  ],
+  "releaseDate": "2022 年 8 月 12 日",
+  "zhSupport": "traditional",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bit\n处理器: Intel Core i3-4160, 3.6 GHz or AMD equivalent\n内存: 8 GB RAM\n显卡: NVIDIA GTX 950 or AMD Radeon RX 470\nDirectX 版本: 12\n存储空间: 需要 75 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bit\n处理器: Intel Core i5-4670, 3.4 Ghz or AMD Ryzen5 1600, 3.2 Ghz\n内存: 16 GB RAM\n显卡: NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB\nDirectX 版本: 12\n存储空间: 需要 75 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit\nProcessor: Intel Core i3-4160, 3.6 GHz or AMD equivalent\nMemory: 8 GB RAM\nGraphics: NVIDIA GTX 950 or AMD Radeon RX 470\nDirectX: Version 12\nStorage: 75 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit\nProcessor: Intel Core i5-4670, 3.4 Ghz or AMD Ryzen5 1600, 3.2 Ghz\nMemory: 16 GB RAM\nGraphics: NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB\nDirectX: Version 12\nStorage: 75 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1817070/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Marvel's_Spider-Man_Remastered"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:02:10.059Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:47.410Z",
+      "page": "Marvel's Spider-Man Remastered"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Marvel's Spider-Man Remastered\\<用户 ID>\\slot*.save",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%APPDATA%\\Insomniac Games\\Marvel's Spider-Man Remastered\\crs\\settings.dat",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Marvel's Spider-Man Remastered\\<用户 ID>\\-userprefs.save",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Insomniac Games\\Marvel's Spider-Man Remastered\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "SMT and HT causing inconsistent CPU usage",
+      "url": "https://www.pcgamingwiki.com/wiki/Marvel's_Spider-Man_Remastered#SMT_and_HT_causing_inconsistent_CPU_usage",
+      "fixed": false
+    },
+    {
+      "title": "Textures not loading in at full resolution or only really late",
+      "url": "https://www.pcgamingwiki.com/wiki/Marvel's_Spider-Man_Remastered#Textures_not_loading_in_at_full_resolution_or_only_really_late",
+      "fixed": false
+    },
+    {
+      "title": "Can't progress after playing the side mission Aiding a Human in Silver Lining DLC",
+      "url": "https://www.pcgamingwiki.com/wiki/Marvel's_Spider-Man_Remastered#Can't_progress_after_playing_the_side_mission_Aiding_a_Human_in_Silver_Lining_DLC",
+      "fixed": false
+    },
+    {
+      "title": "Unable to take a photo of the Empire State Building on Intel GPU",
+      "url": "https://www.pcgamingwiki.com/wiki/Marvel's_Spider-Man_Remastered#Unable_to_take_a_photo_of_the_Empire_State_Building_on_Intel_GPU",
+      "fixed": false
+    },
+    {
+      "title": "Broken native DualSense Edge support over USB",
+      "url": "https://www.pcgamingwiki.com/wiki/Marvel's_Spider-Man_Remastered#Broken_native_DualSense_Edge_support_over_USB",
+      "fixed": false
+    }
+  ]
+}

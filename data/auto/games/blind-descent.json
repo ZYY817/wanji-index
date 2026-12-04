@@ -1,0 +1,67 @@
+{
+  "id": "blind-descent",
+  "slug": "blind-descent",
+  "name": {
+    "zh": "无光绝境",
+    "en": "Blind Descent"
+  },
+  "summary": "《无光绝境》是一款基于开放世界的生存冒险游戏，它将带你探索火星深处的谜团。你可以单人游玩，也可以与朋友进行最多4人的联机合作，共同搜寻失踪的探险队。因地制宜，定制工具，升级基地，甚至可能要接纳变异，从而在这个怪诞的外星世界生存下去。",
+  "summaryEn": "Blind Descent is an open-world survival adventure into the mysteries of the Martian depths.",
+  "genres": [
+    "action",
+    "adventure",
+    "casual",
+    "indie",
+    "rpg",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1209970/",
+      "priceNote": "参考价 ¥ 56.70",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1209970,
+  "developers": [
+    "Pokuch"
+  ],
+  "publishers": [
+    "META Publishing"
+  ],
+  "releaseDate": "2026 年 12 月 2 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 11 64 Bit\n处理器: Intel Core i3\n内存: 16 GB RAM\n显卡: DirectX12 Compatible GPU with 4 GB Video RAM\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 42 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 11 64 Bit\n处理器: i5 or higher\n内存: 32 GB RAM\n显卡: DirectX12 Compatible GPU with 6 GB Video RAM\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 42 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 11 64 Bit\nProcessor: Intel Core i3\nMemory: 16 GB RAM\nGraphics: DirectX12 Compatible GPU with 4 GB Video RAM\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 42 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 11 64 Bit\nProcessor: i5 or higher\nMemory: 32 GB RAM\nGraphics: DirectX12 Compatible GPU with 6 GB Video RAM\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 42 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1209970/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:02:48.504Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:13.340Z",
+      "page": null
+    }
+  }
+}

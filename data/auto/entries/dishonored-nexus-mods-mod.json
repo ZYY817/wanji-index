@@ -1,0 +1,15 @@
+{
+  "id": "dishonored-nexus-mods-mod",
+  "name": "Dishonored Nexus Mods 专区",
+  "nameEn": "Dishonored on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "dishonored",
+  "url": "https://www.nexusmods.com/dishonored",
+  "note": "Nexus 上的 MOD 专区，共 195 个 MOD",
+  "noteEn": "Nexus Mods hub with 195 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

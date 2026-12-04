@@ -1,0 +1,15 @@
+{
+  "id": "people-playground-steam-mod",
+  "name": "People Playground 创意工坊",
+  "nameEn": "People Playground Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "people-playground",
+  "url": "https://steamcommunity.com/app/1118200/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

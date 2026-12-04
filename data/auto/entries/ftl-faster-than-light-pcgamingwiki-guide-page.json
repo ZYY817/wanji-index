@@ -1,0 +1,15 @@
+{
+  "id": "ftl-faster-than-light-pcgamingwiki-guide-page",
+  "name": "FTL: Faster Than Light 技术资料页",
+  "nameEn": "FTL: Faster Than Light on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "ftl-faster-than-light",
+  "url": "https://www.pcgamingwiki.com/wiki/FTL%3A_Faster_Than_Light",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

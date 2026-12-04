@@ -1,0 +1,15 @@
+{
+  "id": "dcs-world-steam-edition-steamdb-other",
+  "name": "DCS World Steam Edition 价格与版本史",
+  "nameEn": "DCS World Steam Edition on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "dcs-world-steam-edition",
+  "url": "https://steamdb.info/app/223750/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "v-rising-thunderstore-mod",
+  "name": "夜族崛起 Thunderstore 社区 MOD",
+  "nameEn": "V Rising on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "v-rising",
+  "url": "https://thunderstore.io/c/v-rising/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

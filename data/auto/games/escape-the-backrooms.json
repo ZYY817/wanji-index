@@ -1,0 +1,98 @@
+{
+  "id": "escape-the-backrooms",
+  "slug": "escape-the-backrooms",
+  "name": {
+    "zh": "Escape the Backrooms"
+  },
+  "summary": "《逃离后室》是一款支持1至4名玩家联机的恐怖探索游戏。穿越30多个诡异的后室关卡，同时躲避各种异怪和其他危险。尝试逃离，但请谨记：生死难料。",
+  "summaryEn": "Escape the Backrooms is a 1-4 player co-op horror exploration game.",
+  "genres": [
+    "action",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1943950/",
+      "priceNote": "参考价 ¥ 37.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1943950,
+  "developers": [
+    "Fancy Games",
+    "Blackbird Interactive"
+  ],
+  "publishers": [
+    "Secret Mode"
+  ],
+  "releaseDate": "2025 年 10 月 23 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows 8 / 10 / 11 - 64 bit\n处理器: Intel Core i3\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 650\nDirectX 版本: 11\n存储空间: 需要 25 GB 可用空间\n声卡: Any\n附注事项: 要求可能在未来的更新中发生变化。",
+    "recommended": "推荐配置:\n操作系统: Windows 11 64-bit\n处理器: Intel Core i5-10400 / AMD Ryzen 5 3600\n内存: 16 GB RAM\n显卡: NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600\nDirectX 版本: 11\n存储空间: 需要 25 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10/11 64-bit\nProcessor: Quad-core Intel or AMD 2.5 GHz or superior\nMemory: 8 GB RAM\nGraphics: Any DirectX 11 or 12 compatible card \nDirectX: Version 11\nStorage: 25 GB available space\nSound Card: Any\nAdditional Notes:",
+    "recommended": "Recommended:\nOS: Windows 11 64-bit\nProcessor: Intel Core i5-10400 / AMD Ryzen 5 3600\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600\nDirectX: Version 11\nStorage: 25 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1943950/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Escape_the_Backrooms"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:02:25.107Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:31.953Z",
+      "page": "Escape the Backrooms"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\EscapeTheBackrooms\\Saved\\SaveGames\\*.sav",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\EscapeTheBackrooms\\Saved\\Config\\WindowsNoEditor",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\EscapeTheBackrooms\\Saved\\SaveGames\\GameSettings_SaveSlot.sav",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "No audio playback",
+      "url": "https://www.pcgamingwiki.com/wiki/Escape_the_Backrooms#No_audio_playback",
+      "fixed": false
+    },
+    {
+      "title": "The game starts SteamVR despite displaying on flatscreen",
+      "url": "https://www.pcgamingwiki.com/wiki/Escape_the_Backrooms#The_game_starts_SteamVR_despite_displaying_on_flatscreen",
+      "fixed": false
+    }
+  ]
+}

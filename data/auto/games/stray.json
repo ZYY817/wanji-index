@@ -1,0 +1,93 @@
+{
+  "id": "stray",
+  "slug": "stray",
+  "name": {
+    "zh": "Stray"
+  },
+  "summary": "一只孤身离群的流浪猫迷失在了一座被遗忘的网络城市里，它必须解开一个古老的谜团才能逃离出去，找到回家的路。",
+  "summaryEn": "Lost, alone and separated from family, a stray cat must untangle an ancient mystery to escape a long-forgotten cybercity and find their way …",
+  "genres": [
+    "adventure",
+    "indie"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1332010/",
+      "priceNote": "参考价 ¥ 49.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1332010,
+  "developers": [
+    "BlueTwelve Studio"
+  ],
+  "publishers": [
+    "Annapurna Interactive"
+  ],
+  "releaseDate": "2022 年 7 月 19 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel Core i5-2300 | AMD FX-6350\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB\nDirectX 版本: 12\n存储空间: 需要 10 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel Core i5-8400 | AMD Ryzen 5 2600\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 780, 3 GB | AMD Radeon R9 290X, 4 GB\nDirectX 版本: 12\n存储空间: 需要 10 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel Core i5-2300 | AMD FX-6350\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB\nDirectX: Version 12\nStorage: 10 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel Core i5-8400 | AMD Ryzen 5 2600\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 780, 3 GB | AMD Radeon R9 290X, 4 GB\nDirectX: Version 12\nStorage: 10 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1332010/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Stray"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:43.473Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:27.131Z",
+      "page": "Stray"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Hk_project\\Saved\\SaveGames\\<用户 ID>\\Slots\\Slot_*\\Data.sav",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Hk_project\\Saved\\Config\\WindowsNoEditor\\*.ini",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Cannot play in fullscreen if the resolution is different than native",
+      "url": "https://www.pcgamingwiki.com/wiki/Stray#Cannot_play_in_fullscreen_if_the_resolution_is_different_than_native",
+      "fixed": true
+    },
+    {
+      "title": "Alleviate shader compilation stutter",
+      "url": "https://www.pcgamingwiki.com/wiki/Stray#Alleviate_shader_compilation_stutter",
+      "fixed": true
+    }
+  ]
+}

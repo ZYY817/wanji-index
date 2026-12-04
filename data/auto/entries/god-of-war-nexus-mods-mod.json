@@ -1,0 +1,15 @@
+{
+  "id": "god-of-war-nexus-mods-mod",
+  "name": "God of War Nexus Mods 专区",
+  "nameEn": "God of War on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "god-of-war",
+  "url": "https://www.nexusmods.com/godofwar",
+  "note": "Nexus 上的 MOD 专区，共 250 个 MOD",
+  "noteEn": "Nexus Mods hub with 250 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

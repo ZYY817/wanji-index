@@ -1,0 +1,15 @@
+{
+  "id": "teardown-nexus-mods-mod",
+  "name": "Teardown Nexus Mods 专区",
+  "nameEn": "Teardown on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "teardown",
+  "url": "https://www.nexusmods.com/teardown",
+  "note": "Nexus 上的 MOD 专区，共 313 个 MOD",
+  "noteEn": "Nexus Mods hub with 313 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "just-causetm-3",
+  "slug": "just-causetm-3",
+  "name": {
+    "zh": "Just Cause 3"
+  },
+  "summary": "With over 1000 km² of complete freedom from sky to seabed, Rico Rodriguez returns to unleash chaos in the most creative and explosive ways i…",
+  "summaryEn": "With over 1000 km² of complete freedom from sky to seabed, Rico Rodriguez returns to unleash chaos in the most creative and explosive ways i…",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/225540/",
+      "priceNote": "参考价 ¥ 107.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 225540,
+  "developers": [
+    "Avalanche Studios"
+  ],
+  "publishers": [
+    "Square Enix"
+  ],
+  "releaseDate": "2015 年 11 月 30 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Vista SP2 / Windows 7.1 SP1 / Windows 8.1 (64-bit Operating System Required)\n处理器: Intel Core i5-2500k, 3.3GHz / AMD Phenom II X6 1075T 3GHz\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 670 (2GB) / AMD Radeon HD 7870 (2GB)\n存储空间: 需要 54 GB 可用空间",
+    "recommended": "推荐配置:\n操作系统 *: Vista SP2 / Windows 7.1 SP1 / Windows 8.1 (64-bit Operating System Required)\n处理器: Intel Core i7-3770, 3.4 GHz / AMD FX-8350, 4.0 GHz\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 780 (3GB) / AMD R9 290 (4GB)\n存储空间: 需要 54 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Vista SP2 / Windows 7.1 SP1 / Windows 8.1 (64-bit Operating System Required)\nProcessor: Intel Core i5-2500k, 3.3GHz / AMD Phenom II X6 1075T 3GHz\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 670 (2GB) / AMD Radeon HD 7870 (2GB)\nStorage: 54 GB available space",
+    "recommended": "Recommended:\nOS *: Vista SP2 / Windows 7.1 SP1 / Windows 8.1 (64-bit Operating System Required)\nProcessor: Intel Core i7-3770, 3.4 GHz / AMD FX-8350, 4.0 GHz\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 780 (3GB) / AMD R9 290 (4GB)\nStorage: 54 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/225540/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Just_Cause_3"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:30.001Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:42.896Z",
+      "page": "Just Cause 3"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Square Enix\\Just Cause 3\\Saves\\<用户 ID>\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Square Enix\\Just Cause 3\\Saves\\0\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Transparent eDEN drones and cargo planes",
+      "url": "https://www.pcgamingwiki.com/wiki/Just_Cause_3#Transparent_eDEN_drones_and_cargo_planes",
+      "fixed": true
+    },
+    {
+      "title": "Resolution change causes the game to crash",
+      "url": "https://www.pcgamingwiki.com/wiki/Just_Cause_3#Resolution_change_causes_the_game_to_crash",
+      "fixed": true
+    },
+    {
+      "title": "Lock-on missiles not working",
+      "url": "https://www.pcgamingwiki.com/wiki/Just_Cause_3#Lock-on_missiles_not_working",
+      "fixed": true
+    },
+    {
+      "title": "Stuttering observed when using a controller with Steam",
+      "url": "https://www.pcgamingwiki.com/wiki/Just_Cause_3#Stuttering_observed_when_using_a_controller_with_Steam",
+      "fixed": true
+    },
+    {
+      "title": "Grapple hook on the Rico's hand reverts to the old one",
+      "url": "https://www.pcgamingwiki.com/wiki/Just_Cause_3#Grapple_hook_on_the_Rico's_hand_reverts_to_the_old_one",
+      "fixed": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "days-gone-nexus-mods-mod",
+  "name": "Days Gone Nexus Mods 专区",
+  "nameEn": "Days Gone on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "days-gone",
+  "url": "https://www.nexusmods.com/daysgone",
+  "note": "Nexus 上的 MOD 专区，共 820 个 MOD",
+  "noteEn": "Nexus Mods hub with 820 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

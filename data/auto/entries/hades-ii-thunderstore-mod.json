@@ -1,0 +1,15 @@
+{
+  "id": "hades-ii-thunderstore-mod",
+  "name": "Hades II Thunderstore 社区 MOD",
+  "nameEn": "Hades II on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "hades-ii",
+  "url": "https://thunderstore.io/c/hades-ii/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

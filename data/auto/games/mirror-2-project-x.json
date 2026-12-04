@@ -1,0 +1,81 @@
+{
+  "id": "mirror-2-project-x",
+  "slug": "mirror-2-project-x",
+  "name": {
+    "zh": "Mirror 2: Project X"
+  },
+  "summary": "这是一款基于UE4引擎打造的卡通渲染风格剧情×三消游戏。在游戏中，你将跟随着角色们前往一个个平行宇宙，你所做出的每个选择都将影响游戏的结局。",
+  "summaryEn": "Enter the parallel worlds enriched by the stories and match-3 games developed using cel-shading techniques powered by Unreal Engine 4.",
+  "genres": [
+    "adventure",
+    "indie",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1832640/",
+      "priceNote": "参考价 ¥ 11.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1832640,
+  "developers": [
+    "KAGAMI Ⅱ WORKs"
+  ],
+  "publishers": [
+    "NIJICO"
+  ],
+  "releaseDate": "2022 年 1 月 20 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel Core i5-3570K or AMD FX-8310\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 1050\nDirectX 版本: 11\n存储空间: 需要 10 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bit\n处理器: Intel Core i5-7700 or AMD Ryzen 2500X\n内存: 16 GB RAM\n显卡: NVIDIA GeForce GTX 1650\nDirectX 版本: 11\n存储空间: 需要 20 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel Core i5-3570K or AMD FX-8310\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 1050\nDirectX: Version 11\nStorage: 10 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit\nProcessor: Intel Core i5-7700 or AMD Ryzen 2500X\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce GTX 1650\nDirectX: Version 11\nStorage: 20 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1832640/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Mirror_2%3A_Project_X"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:02:13.381Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:48.988Z",
+      "page": "Mirror 2: Project X"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Mirror2\\Saved\\SaveGames",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Mirror2\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

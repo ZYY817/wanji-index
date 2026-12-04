@@ -1,0 +1,15 @@
+{
+  "id": "fallout-76-nexus-mods-mod",
+  "name": "Fallout 76 Nexus Mods 专区",
+  "nameEn": "Fallout 76 on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "fallout-76",
+  "url": "https://www.nexusmods.com/fallout76",
+  "note": "Nexus 上的 MOD 专区，共 3,362 个 MOD",
+  "noteEn": "Nexus Mods hub with 3,362 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "batmantm-arkham-knight-pcgamingwiki-guide-page",
+  "name": "Batman: Arkham Knight 技术资料页",
+  "nameEn": "Batman: Arkham Knight on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "batmantm-arkham-knight",
+  "url": "https://www.pcgamingwiki.com/wiki/Batman%3A_Arkham_Knight",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hotline-miami-steamdb-other",
+  "name": "火线迈阿密 价格与版本史",
+  "nameEn": "Hotline Miami on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "hotline-miami",
+  "url": "https://steamdb.info/app/219150/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

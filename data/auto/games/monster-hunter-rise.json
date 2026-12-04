@@ -1,0 +1,97 @@
+{
+  "id": "monster-hunter-rise",
+  "slug": "monster-hunter-rise",
+  "name": {
+    "zh": "MONSTER HUNTER RISE"
+  },
+  "summary": "蓬勃跃动的狩猎本能！ 为狩猎掀起全新风潮、无拘无束尽情跃动的动作；可随心所欲四下驰骋的全新原野；以及能带来未知的兴奋与惊喜的全新怪物。 前所未有的狩猎体验正在《MONSTER HUNTER RISE》中等候各位猎人的到来！",
+  "summaryEn": "Rise to the challenge and join the hunt! In Monster Hunter Rise, the latest installment in the award-winning and top-selling Monster Hunter …",
+  "genres": [
+    "action"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1446780/",
+      "priceNote": "参考价 ¥ 39.60",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1446780,
+  "demoAppId": 1836450,
+  "developers": [
+    "CAPCOM Co., Ltd."
+  ],
+  "publishers": [
+    "CAPCOM Co., Ltd."
+  ],
+  "releaseDate": "2022 年 1 月 12 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64-bit)\n处理器: Intel Core i3-4130 / Intel Core i5-3470 / AMD FX-6100\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GT 1030 (DDR4) / AMD Radeon RX 550\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 36 GB 可用空间\n附注事项: 1080p/30fps when graphics settings are set to \"Low\".",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64-bit) / Windows 11\n处理器: Intel Core i5-4460 / AMD FX-8300\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 1060 (VRAM 3GB) / AMD Radeon RX 570 (VRAM 4GB)\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 36 GB 可用空间\n附注事项: 1080p/30fps when graphics settings are set to \"Average\". If you are using Windows 11, please ensure that your system meets the Windows 11 system requirements."
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 (64-bit)\nProcessor: Intel Core i3-4130 / Intel Core i5-3470 / AMD FX-6100\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GT 1030 (DDR4) / AMD Radeon RX 550\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 36 GB available space\nAdditional Notes: 1080p/30fps when graphics settings are set to \"Low\".",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 (64-bit) / Windows 11\nProcessor: Intel Core i5-4460 / AMD FX-8300\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 1060 (VRAM 3GB) / AMD Radeon RX 570 (VRAM 4GB)\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 36 GB available space\nAdditional Notes: 1080p/30fps when graphics settings are set to \"Average\". If you are using Windows 11, please ensure that your system meets the Windows 11 system requirements."
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1446780/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Monster_Hunter_Rise"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:53.434Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:51.911Z",
+      "page": "Monster Hunter Rise"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<Steam 安装目录>\\userdata\\<用户 ID>\\1446780\\remote\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\config.ini",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Random crashing, particularly during third-party DLL injection",
+      "url": "https://www.pcgamingwiki.com/wiki/Monster_Hunter_Rise#Random_crashing%2C_particularly_during_third-party_DLL_injection",
+      "fixed": true
+    },
+    {
+      "title": "Stuttering when non-controller devices are removed or inserted",
+      "url": "https://www.pcgamingwiki.com/wiki/Monster_Hunter_Rise#Stuttering_when_non-controller_devices_are_removed_or_inserted",
+      "fixed": true
+    },
+    {
+      "title": "Game is more difficult at higher frame rates",
+      "url": "https://www.pcgamingwiki.com/wiki/Monster_Hunter_Rise#Game_is_more_difficult_at_higher_frame_rates",
+      "fixed": true
+    }
+  ]
+}

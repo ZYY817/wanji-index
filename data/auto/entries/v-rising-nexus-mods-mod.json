@@ -1,0 +1,15 @@
+{
+  "id": "v-rising-nexus-mods-mod",
+  "name": "夜族崛起 Nexus Mods 专区",
+  "nameEn": "V Rising on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "v-rising",
+  "url": "https://www.nexusmods.com/vrising",
+  "note": "Nexus 上的 MOD 专区，共 42 个 MOD",
+  "noteEn": "Nexus Mods hub with 42 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

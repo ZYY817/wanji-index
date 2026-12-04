@@ -1,0 +1,15 @@
+{
+  "id": "dyson-sphere-program-thunderstore-mod",
+  "name": "戴森球计划 Thunderstore 社区 MOD",
+  "nameEn": "Dyson Sphere Program on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "dyson-sphere-program",
+  "url": "https://thunderstore.io/c/dyson-sphere-program/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

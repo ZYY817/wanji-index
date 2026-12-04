@@ -1,0 +1,15 @@
+{
+  "id": "resident-evil-village-pcgamingwiki-guide-page",
+  "name": "Resident Evil Village 技术资料页",
+  "nameEn": "Resident Evil Village on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "resident-evil-village",
+  "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Village",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

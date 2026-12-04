@@ -1,17 +1,17 @@
 {
   "id": "auto-f2p-552990",
-  "gameTitle": "World of Warships 战舰世界",
-  "titleZh": "战舰世界",
+  "gameTitle": "World of Warships",
   "type": "permanent",
   "platform": "steam",
   "url": "https://store.steampowered.com/app/552990/",
-  "claimNote": "免费开玩",
-  "claimNoteEn": "Free to play",
+  "claimNote": "免费开玩 · Steam 在玩人数前 100",
+  "claimNoteEn": "Free to play · in Steam’s top 100 by players",
   "steamAppId": "552990",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-04",
   "linkHealth": "ok",
-  "note": "来自站内目录收录游戏的商店页信息（含付费转免费），自动更新；游戏内可能有付费内容",
+  "note": "来自 Steam 官方「当前最多人玩」榜单，自动更新；游戏内可能有付费内容",
   "createdAt": "2026-11-25",
-  "updatedAt": "2026-11-25",
-  "publishStatus": "published"
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "titleZh": "战舰世界"
 }

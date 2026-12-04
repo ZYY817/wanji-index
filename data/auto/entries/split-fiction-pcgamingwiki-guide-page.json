@@ -1,0 +1,15 @@
+{
+  "id": "split-fiction-pcgamingwiki-guide-page",
+  "name": "双影奇境 技术资料页",
+  "nameEn": "Split Fiction on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "split-fiction",
+  "url": "https://www.pcgamingwiki.com/wiki/Split_Fiction",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

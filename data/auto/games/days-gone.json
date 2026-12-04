@@ -1,0 +1,97 @@
+{
+  "id": "days-gone",
+  "slug": "days-gone",
+  "name": {
+    "zh": "Days Gone"
+  },
+  "summary": "Ride and fight into a deadly, post pandemic America. Play as Deacon St.",
+  "summaryEn": "Ride and fight into a deadly, post pandemic America. Play as Deacon St.",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1259420/",
+      "priceNote": "参考价 ¥ 276.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1259420,
+  "developers": [
+    "Bend Studio"
+  ],
+  "publishers": [
+    "PlayStation Publishing LLC"
+  ],
+  "releaseDate": "2021 年 5 月 17 日",
+  "zhSupport": "traditional",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bits\n处理器: Intel Core i5-2500K@3.3GHz or AMD FX 6300@3.5GHz\n内存: 8 GB RAM\n显卡: Nvidia GeForce GTX 780 (3 GB) or AMD Radeon R9 290 (4 GB)\nDirectX 版本: 11\n存储空间: 需要 70 GB 可用空间\n附注事项: Though not required, SSD for storage and 16 GB of memory is recommended",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bits\n处理器: Intel Core i7-4770K@3.5GHz or Ryzen 5 1500X@3.5GHz\n内存: 16 GB RAM\n显卡: Nvidia GeForce GTX 1060 (6 GB) or AMD Radeon RX 580 (8 GB)\nDirectX 版本: 11\n存储空间: 需要 70 GB 可用空间\n附注事项: Though not required, SSD for storage is recommended"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bits\nProcessor: Intel Core i5-2500K@3.3GHz or AMD FX 6300@3.5GHz\nMemory: 8 GB RAM\nGraphics: Nvidia GeForce GTX 780 (3 GB) or AMD Radeon R9 290 (4 GB)\nDirectX: Version 11\nStorage: 70 GB available space\nAdditional Notes: Though not required, SSD for storage and 16 GB of memory is recommended",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bits\nProcessor: Intel Core i7-4770K@3.5GHz or Ryzen 5 1500X@3.5GHz\nMemory: 16 GB RAM\nGraphics: Nvidia GeForce GTX 1060 (6 GB) or AMD Radeon RX 580 (8 GB)\nDirectX: Version 11\nStorage: 70 GB available space\nAdditional Notes: Though not required, SSD for storage is recommended"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1259420/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Days_Gone"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:28.462Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:24.089Z",
+      "page": "Days Gone"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\BendGame\\Saved\\<用户 ID>\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\BendGame\\Saved\\Config\\WindowsNoEditor\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Known issues",
+      "url": "https://www.pcgamingwiki.com/wiki/Days_Gone#Known_issues",
+      "fixed": false
+    },
+    {
+      "title": "Fluctuating game speed during gameplay",
+      "url": "https://www.pcgamingwiki.com/wiki/Days_Gone#Fluctuating_game_speed_during_gameplay",
+      "fixed": false
+    },
+    {
+      "title": "Steam always shows game as \"running\" even after quit",
+      "url": "https://www.pcgamingwiki.com/wiki/Days_Gone#Steam_always_shows_game_as_%22running%22_even_after_quit",
+      "fixed": true
+    }
+  ]
+}

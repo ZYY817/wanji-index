@@ -1,0 +1,89 @@
+{
+  "id": "raccoin-coin-pusher-roguelike",
+  "slug": "raccoin-coin-pusher-roguelike",
+  "name": {
+    "zh": "浣熊推币机",
+    "en": "RACCOIN: Coin Pusher Roguelike"
+  },
+  "summary": "《浣熊推币机》是一款让人多巴胺狂飙、欲罢不能的萌系推币机游戏！将经典街机推币机的混乱乐趣，与肉鸽卡组构建元素巧妙融合。组合各种特殊硬币与强力道具，触发爽度爆表的加乘效果。准备好被金币淹没，踏上这场停不下来的多巴胺派对吧～！",
+  "summaryEn": "A coin-pushing dopamine machine. RACCOIN is a roguelike deckbuilder where you combine special coins with powerful items to trigger wildly sa…",
+  "genres": [
+    "casual",
+    "indie",
+    "simulation",
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/3784030/",
+      "priceNote": "参考价 ¥ 31.50",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 3784030,
+  "developers": [
+    "Doraccoon "
+  ],
+  "publishers": [
+    "Playstack"
+  ],
+  "releaseDate": "2026 年 3 月 31 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10, 11 \n处理器: Intel Core i5-7500, AMD Ryzen 5 3600\n内存: 8 GB RAM\n显卡: Nvidia GeForce GTX 1060 3gb, AMD Radeon R9 Fury\n存储空间: 需要 1 GB 可用空间",
+    "recommended": "推荐配置:\n操作系统: Windows10, 11\n处理器: Intel Core i5-7500, AMD Ryzen 5 3600 or better\n内存: 8 GB RAM\n显卡: Nvidia GeForce RTX 2060，AMD Radeon 5600XT or better\n存储空间: 需要 1 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10, 11 \nProcessor: Intel Core i5-7500, AMD Ryzen 5 3600\nMemory: 8 GB RAM\nGraphics: Nvidia GeForce GTX 1060 3gb, AMD Radeon R9 Fury\nStorage: 1 GB available space",
+    "recommended": "Recommended:\nOS: Windows10, 11\nProcessor: Intel Core i5-7500, AMD Ryzen 5 3600 or better\nMemory: 8 GB RAM\nGraphics: Nvidia GeForce RTX 2060，AMD Radeon 5600XT or better\nStorage: 1 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/3784030/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/RACCOIN%3A_Coin_Pusher_Roguelike"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:03:05.379Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:03.584Z",
+      "page": "RACCOIN: Coin Pusher Roguelike"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\DoraccoonGames\\RACCOIN\\SaveData\\<用户 ID>\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\DoraccoonGames\\RACCOIN\\SaveData\\<用户 ID>\\commonData.json",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\DoraccoonGames\\RACCOIN\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

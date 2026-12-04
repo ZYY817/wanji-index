@@ -1,0 +1,101 @@
+{
+  "id": "s-t-a-l-k-e-r-2-heart-of-chornobyl",
+  "slug": "s-t-a-l-k-e-r-2-heart-of-chornobyl",
+  "name": {
+    "zh": "潜行者2：切尔诺贝利之心",
+    "en": "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
+  },
+  "summary": "进入切尔诺贝利异常区域——这是一个广袤的开放世界，特异点、变异体和对手都将成为你的阻碍。探索、搜刮，尽量在残酷而危险的土地上活下去。每次更新它都会不断演化，如今改头换面，正式来到了 2.0 版本。",
+  "summaryEn": "Enter the Chornobyl Anomalous Zone — a vast open world where anomalies, mutants, and rivals stand in your way.",
+  "genres": [
+    "action",
+    "adventure",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1643320/",
+      "priceNote": "参考价 ¥ 160.80",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1643320,
+  "developers": [
+    "GSC Game World"
+  ],
+  "publishers": [
+    "GSC Game World (worldwide)",
+    "SEGA (Japan)",
+    "4Divinity (China and South East Asia)"
+  ],
+  "releaseDate": "2024 年 11 月 20 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10 x64 / Windows 11 x64\n处理器: Intel Core i7-7700K / AMD Ryzen 5 1600X\n内存: 16 GB RAM\n显卡: Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB / Intel Arc A750\n存储空间: 需要 160 GB 可用空间\n附注事项: Graphics Preset: LOW / Resolution: 1080p / Target FPS: 30. 16 GB Dual Channel RAM. SSD required. The listed specifications were evaluated using TSR and comparable technologies.",
+    "recommended": "推荐配置:\n操作系统: Windows 10 x64 / Windows 11 x64\n处理器: Intel Core i7-11700 / AMD Ryzen 7 5800X\n内存: 32 GB RAM\n显卡: Nvidia GeForce RTX 3070 Ti / Nvidia GeForce RTX 4070 / AMD Radeon RX 6800 XT\n存储空间: 需要 160 GB 可用空间\n附注事项: Graphics Preset: HIGH / Resolution: 1440p / Target FPS: 60. 32 GB Dual Channel RAM. SSD required. The above specifications were tested with TSR, DLSS, FSR and XeSS."
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10 x64 / Windows 11 x64\nProcessor: Intel Core i7-7700K / AMD Ryzen 5 1600X\nMemory: 16 GB RAM\nGraphics: Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB / Intel Arc A750\nStorage: 160 GB available space\nAdditional Notes: Graphics Preset: LOW / Resolution: 1080p / Target FPS: 30. 16 GB Dual Channel RAM. SSD required. The listed specifications were evaluated using TSR and comparable technologies.",
+    "recommended": "Recommended:\nOS: Windows 10 x64 / Windows 11 x64\nProcessor: Intel Core i7-11700 / AMD Ryzen 7 5800X\nMemory: 32 GB RAM\nGraphics: Nvidia GeForce RTX 3070 Ti / Nvidia GeForce RTX 4070 / AMD Radeon RX 6800 XT\nStorage: 160 GB available space\nAdditional Notes: Graphics Preset: HIGH / Resolution: 1440p / Target FPS: 60. 32 GB Dual Channel RAM. SSD required. The above specifications were tested with TSR, DLSS, FSR and XeSS."
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1643320/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/S.T.A.L.K.E.R._2%3A_Heart_of_Chornobyl"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:03:02.020Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:06.862Z",
+      "page": "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Stalker2\\Saved\\SaveGames",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Stalker2\\Saved\\Config\\Windows\\",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Stalker2\\Saved\\GameSettings\\AppliedSettings.cfg",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Stalker2\\Saved\\CustomizeControls.cfg",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Massive framerate drops after playing for a period",
+      "url": "https://www.pcgamingwiki.com/wiki/S.T.A.L.K.E.R._2%3A_Heart_of_Chornobyl#Massive_framerate_drops_after_playing_for_a_period",
+      "fixed": false
+    }
+  ]
+}

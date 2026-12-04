@@ -1,0 +1,15 @@
+{
+  "id": "raccoin-coin-pusher-roguelike-pcgamingwiki-guide-page",
+  "name": "浣熊推币机 技术资料页",
+  "nameEn": "RACCOIN: Coin Pusher Roguelike on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "raccoin-coin-pusher-roguelike",
+  "url": "https://www.pcgamingwiki.com/wiki/RACCOIN%3A_Coin_Pusher_Roguelike",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

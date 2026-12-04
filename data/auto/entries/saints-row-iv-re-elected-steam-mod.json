@@ -1,0 +1,15 @@
+{
+  "id": "saints-row-iv-re-elected-steam-mod",
+  "name": "Saints Row IV: Re-Elected 创意工坊",
+  "nameEn": "Saints Row IV: Re-Elected Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "saints-row-iv-re-elected",
+  "url": "https://steamcommunity.com/app/206420/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

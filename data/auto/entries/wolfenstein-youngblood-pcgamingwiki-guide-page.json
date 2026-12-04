@@ -1,0 +1,15 @@
+{
+  "id": "wolfenstein-youngblood-pcgamingwiki-guide-page",
+  "name": "Wolfenstein: Youngblood 技术资料页",
+  "nameEn": "Wolfenstein: Youngblood on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "wolfenstein-youngblood",
+  "url": "https://www.pcgamingwiki.com/wiki/Wolfenstein%3A_Youngblood",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

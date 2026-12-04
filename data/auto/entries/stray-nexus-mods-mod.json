@@ -1,0 +1,15 @@
+{
+  "id": "stray-nexus-mods-mod",
+  "name": "Stray Nexus Mods 专区",
+  "nameEn": "Stray on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "stray",
+  "url": "https://www.nexusmods.com/stray",
+  "note": "Nexus 上的 MOD 专区，共 356 个 MOD",
+  "noteEn": "Nexus Mods hub with 356 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

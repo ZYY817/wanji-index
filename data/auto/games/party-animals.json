@@ -1,0 +1,64 @@
+{
+  "id": "party-animals",
+  "slug": "party-animals",
+  "name": {
+    "zh": "猛兽派对",
+    "en": "Party Animals"
+  },
+  "summary": "这是一款基于物理的多人派对游戏。选择你喜欢的小动物角色，和朋友们一起挑战其他玩家，或者展开激烈的对决吧！看到毛绒绒的小动物们你还不心动吗？",
+  "summaryEn": "Fight your friends as puppies, kittens and other fuzzy creatures in PARTY ANIMALS! Paw it out with your friends remotely, or huddle together…",
+  "genres": [
+    "action",
+    "casual",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1260320/",
+      "priceNote": "参考价 ¥ 98.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1260320,
+  "developers": [
+    "Recreate Games"
+  ],
+  "publishers": [
+    "Source Technology"
+  ],
+  "releaseDate": "2023 年 9 月 20 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: 支持 64 位 Windows 10、64 位 Windows 11\n处理器: Intel Core i5 或 AMD 同等配置\n内存: 8 GB RAM\n显卡: NVIDIA GTX 750-Ti 或 AMD RX 550, 2GB VRam\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 12 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: 支持 64 位 Windows 10、64 位 Windows 11\n处理器: Intel Core i5 7500K 或 AMD 同等配置\n内存: 16 GB RAM\n显卡: NVIDIA GTX 1060 或 AMD RX 580, 4GB VRam 或 Intel Arc A380\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 12 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10, 64-bit / Windows 11, 64-bit\nProcessor: Intel Core i5 / AMD equivalent\nMemory: 8 GB RAM\nGraphics: NVIDIA GTX 750-Ti / AMD RX 550, 2GB VRam\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 12 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10, 64-bit / Windows 11, 64-bit\nProcessor: Intel Core i5 7500K / AMD equivalent\nMemory: 16 GB RAM\nGraphics: NVIDIA GTX 1060 / AMD RX 580, 4GB VRam / Intel Arc A380\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 12 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1260320/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:31.842Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:00.270Z",
+      "page": null
+    }
+  }
+}

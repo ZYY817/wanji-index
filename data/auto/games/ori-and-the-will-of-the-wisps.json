@@ -1,0 +1,101 @@
+{
+  "id": "ori-and-the-will-of-the-wisps",
+  "slug": "ori-and-the-will-of-the-wisps",
+  "name": {
+    "zh": "Ori and the Will of the Wisps"
+  },
+  "summary": "在充满异域风情的广大世界中开启全新旅程，征服强大的敌人，解开极具挑战性的难题，在一次次任务中，揭开奥里的命运。",
+  "summaryEn": "Play the critically acclaimed masterpiece. Embark on a new journey in a vast, exotic world where you’ll encounter towering enemies and chall…",
+  "genres": [
+    "action"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1057090/",
+      "priceNote": "参考价 ¥ 90.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1057090,
+  "developers": [
+    "Moon Studios GmbH"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releaseDate": "2020 年 3 月 10 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10 Version 18362.0 or higher\n处理器: AMD Athlon X4 | Intel Core i5 4460\n内存: 8 GB RAM\n显卡: Nvidia GTX 950 | AMD R7 370\nDirectX 版本: 11\n存储空间: 需要 20 GB 可用空间",
+    "recommended": "推荐配置:\n操作系统: Windows 10 Version 18362.0 or higher\n处理器: AMD Ryzen 3 | Intel i5 Skylake\n内存: 8 GB RAM\n显卡: Nvidia GTX 970 | AMD RX 570\nDirectX 版本: 11\n存储空间: 需要 20 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10 Version 18362.0 or higher\nProcessor: AMD Athlon X4 | Intel Core i5 4460\nMemory: 8 GB RAM\nGraphics: Nvidia GTX 950 | AMD R7 370\nDirectX: Version 11\nStorage: 20 GB available space",
+    "recommended": "Recommended:\nOS: Windows 10 Version 18362.0 or higher\nProcessor: AMD Ryzen 3 | Intel i5 Skylake\nMemory: 8 GB RAM\nGraphics: Nvidia GTX 970 | AMD RX 570\nDirectX: Version 11\nStorage: 20 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1057090/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Ori_and_the_Will_of_the_Wisps"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:41.743Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:55.362Z",
+      "page": "Ori and the Will of the Wisps"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Ori and the Will of The Wisps\\*.bindata",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Ori and the Will of The Wisps\\*.uberstate",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Moon Studios\\OriAndTheWilloftheWisps\\",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Ori and the Will of The Wisps\\*.txt",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Ori and the Will of The Wisps\\settings.bin",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Cannot see friends' times on My Friends leaderboards",
+      "url": "https://www.pcgamingwiki.com/wiki/Ori_and_the_Will_of_the_Wisps#Cannot_see_friends'_times_on_My_Friends_leaderboards",
+      "fixed": true
+    }
+  ]
+}

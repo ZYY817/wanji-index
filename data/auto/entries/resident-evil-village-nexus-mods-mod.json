@@ -1,0 +1,15 @@
+{
+  "id": "resident-evil-village-nexus-mods-mod",
+  "name": "Resident Evil Village Nexus Mods 专区",
+  "nameEn": "Resident Evil Village on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "resident-evil-village",
+  "url": "https://www.nexusmods.com/residentevilvillage",
+  "note": "Nexus 上的 MOD 专区，共 633 个 MOD",
+  "noteEn": "Nexus Mods hub with 633 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

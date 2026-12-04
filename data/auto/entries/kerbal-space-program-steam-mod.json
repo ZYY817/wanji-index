@@ -1,0 +1,15 @@
+{
+  "id": "kerbal-space-program-steam-mod",
+  "name": "Kerbal Space Program 创意工坊",
+  "nameEn": "Kerbal Space Program Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "kerbal-space-program",
+  "url": "https://steamcommunity.com/app/220200/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "star-warstm-the-old-republictm-nexus-mods-mod",
+  "name": "STAR WARS: The Old Republic Nexus Mods 专区",
+  "nameEn": "STAR WARS: The Old Republic on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "star-warstm-the-old-republictm",
+  "url": "https://www.nexusmods.com/starwarstheoldrepublic",
+  "note": "Nexus 上的 MOD 专区，共 30 个 MOD",
+  "noteEn": "Nexus Mods hub with 30 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

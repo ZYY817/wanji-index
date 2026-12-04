@@ -1,0 +1,15 @@
+{
+  "id": "crosshair-x-steamdb-other",
+  "name": "Crosshair X 价格与版本史",
+  "nameEn": "Crosshair X on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "crosshair-x",
+  "url": "https://steamdb.info/app/1366800/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

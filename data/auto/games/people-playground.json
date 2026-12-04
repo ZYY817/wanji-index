@@ -1,0 +1,93 @@
+{
+  "id": "people-playground",
+  "slug": "people-playground",
+  "name": {
+    "zh": "People Playground"
+  },
+  "summary": "Shoot, stab, burn, poison, tear, vaporise, or crush ragdolls in a large open space.",
+  "summaryEn": "Shoot, stab, burn, poison, tear, vaporise, or crush ragdolls in a large open space.",
+  "genres": [
+    "action",
+    "casual",
+    "indie",
+    "simulation"
+  ],
+  "os": [
+    "windows",
+    "linux"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1118200/",
+      "priceNote": "参考价 ¥ 37.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1118200,
+  "developers": [
+    "mestiez"
+  ],
+  "publishers": [
+    "Studio Minus"
+  ],
+  "releaseDate": "2019 年 7 月 23 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows 7 SP2+\n处理器: 2 GHz\n内存: 4 GB RAM\n显卡: Graphics card with DX10 (shader model 4.0) capabilities\nDirectX 版本: 10\n存储空间: 需要 500 MB 可用空间",
+    "recommended": "推荐配置:\n操作系统: Windows 10\n处理器: 3 GHz\n内存: 8 GB RAM\n显卡: Graphics card with DX10 (shader model 4.0) capabilities\nDirectX 版本: 12\n存储空间: 需要 5 GB 可用空间\n附注事项: This game offers enough freedom to be able to slow down any computer. The better your processor, the more you can do."
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows 7 SP2+\nProcessor: 2 GHz\nMemory: 4 GB RAM\nGraphics: Graphics card with DX10 (shader model 4.0) capabilities\nDirectX: Version 10\nStorage: 500 MB available space",
+    "recommended": "Recommended:\nOS: Windows 10\nProcessor: 3 GHz\nMemory: 8 GB RAM\nGraphics: Graphics card with DX10 (shader model 4.0) capabilities\nDirectX: Version 12\nStorage: 5 GB available space\nAdditional Notes: This game offers enough freedom to be able to slow down any computer. The better your processor, the more you can do."
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1118200/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/People_Playground"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:45.088Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:01.852Z",
+      "page": "People Playground"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\Contraptions\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\config.json",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\ControlScheme.json",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\stats",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

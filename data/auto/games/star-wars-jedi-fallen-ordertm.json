@@ -1,0 +1,113 @@
+{
+  "id": "star-wars-jedi-fallen-ordertm",
+  "slug": "star-wars-jedi-fallen-ordertm",
+  "name": {
+    "zh": "星球大战 绝地：陨落的武士团",
+    "en": "STAR WARS Jedi: Fallen Order"
+  },
+  "summary": "在由Respawn Entertainment出品的第三人称动作冒险游戏《星球大战 绝地：陨落的武士团™》中，一场贯穿整个银河系的冒险正在酝酿。一名被抛弃的绝地学徒必须完成他的修行，习得强大的新原力技能，纯熟掌握光剑的使用 - 同时还要步步抢在帝国的前面。",
+  "summaryEn": "A galaxy-spanning adventure awaits in Star Wars Jedi: Fallen Order, a 3rd person action-adventure title from Respawn.",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1172380/",
+      "priceNote": "参考价 ¥ 198.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1172380,
+  "developers": [
+    "Respawn Entertainment"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "releaseDate": "2019 年 11 月 14 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: 64-bit Windows 7/8.1/10\n处理器: AMD FX-6100/Intel i3-3220 or Equivalent\n内存: 8 GB RAM\n显卡: AMD Radeon HD 7750, NVIDIA GeForce GTX 650 or Equivalent\nDirectX 版本: 11\n存储空间: 需要 55 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统 *: 64-bit Windows 7/8.1/10\n处理器: AMD Ryzen 7 1700/Intel i7-6700K or Equivalent\n内存: 16 GB RAM\n显卡: AMD RX Vega 56, Nvidia GTX 1070/GTX1660Ti or Equivalent\nDirectX 版本: 11\n存储空间: 需要 55 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: 64-bit Windows 7/8.1/10\nProcessor: AMD FX-6100/Intel i3-3220 or Equivalent\nMemory: 8 GB RAM\nGraphics: AMD Radeon HD 7750, NVIDIA GeForce GTX 650 or Equivalent\nDirectX: Version 11\nStorage: 55 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS *: 64-bit Windows 7/8.1/10\nProcessor: AMD Ryzen 7 1700/Intel i7-6700K or Equivalent\nMemory: 16 GB RAM\nGraphics: AMD RX Vega 56, Nvidia GTX 1070/GTX1660Ti or Equivalent\nDirectX: Version 11\nStorage: 55 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1172380/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Jedi%3A_Fallen_Order"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:03.554Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:14.510Z",
+      "page": "Star Wars Jedi: Fallen Order"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Saved Games\\Respawn\\JediFallenOrder\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\SwGame\\Saved\\Config\\WindowsNoEditor\\GameUserSettings.ini",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Saved Games\\Respawn\\JediFallenOrder\\GameUserSettings.sav",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Motion blur not disabled",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Jedi%3A_Fallen_Order#Motion_blur_not_disabled",
+      "fixed": true
+    },
+    {
+      "title": "Shader compilation stutter",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Jedi%3A_Fallen_Order#Shader_compilation_stutter",
+      "fixed": true
+    },
+    {
+      "title": "Corrupt save game",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Jedi%3A_Fallen_Order#Corrupt_save_game",
+      "fixed": true
+    },
+    {
+      "title": "High CPU usage or stuttering",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Jedi%3A_Fallen_Order#High_CPU_usage_or_stuttering",
+      "fixed": true
+    },
+    {
+      "title": "Missing voice-over audio (Steam)",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Jedi%3A_Fallen_Order#Missing_voice-over_audio_(Steam)",
+      "fixed": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "sven-co-op",
+  "slug": "sven-co-op",
+  "name": {
+    "zh": "Sven Co-op"
+  },
+  "summary": "Sven Co-op is a co-operative game originally based around Valve Software's Half-Life.",
+  "summaryEn": "Sven Co-op is a co-operative game originally based around Valve Software's Half-Life.",
+  "genres": [
+    "action",
+    "casual",
+    "indie"
+  ],
+  "os": [
+    "windows",
+    "linux"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/225840/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 225840,
+  "developers": [
+    "Sven Co-op team"
+  ],
+  "publishers": [
+    "Sven Co-op team"
+  ],
+  "releaseDate": "2016 年 1 月 22 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows® 7 (32 or 64 bit)\n处理器: 1 GHz single core processor, x86 architecture\n内存: 512 MB RAM\n显卡: 64MB video card capable of using OpenGL 2.1 in immediate mode\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 2 GB 可用空间\n声卡: Any DirectSound or WASAPI compatible sound output.\n附注事项: Some additional tools require .NET framework 3.5 or later. 3rd party content will require varying additional disk space. Steam system requirements, current and future, will always be a factor. (Lowest common denominator.)",
+    "recommended": "推荐配置:\n操作系统: Windows® 10/11 (32 or 64 bit)\n处理器: 2 GHz dual or more core processor, x86 architecture (SMT is acceptable)\n内存: 2 GB RAM\n显卡: 256MB video card with pixel shaders and great OpenGL 2.1 support, particularly in immediate mode\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 4 GB 可用空间\n声卡: Any DirectSound or WASAPI compatible sound output with high definition support.\n附注事项: Dual core processor will improve performance of the sound, particle, and networking features. Steam system requirements, current and future, will always be a factor. (Lowest common denominator.)"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows® 7 (32 or 64 bit)\nProcessor: 1 GHz single core processor, x86 architecture\nMemory: 512 MB RAM\nGraphics: 64MB video card capable of using OpenGL 2.1 in immediate mode\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 2 GB available space\nSound Card: Any DirectSound or WASAPI compatible sound output.\nAdditional Notes: Some additional tools require .NET framework 3.5 or later. 3rd party content will require varying additional disk space. Steam system requirements, current and future, will always be a factor. (Lowest common denominator.)",
+    "recommended": "Recommended:\nOS: Windows® 10/11 (32 or 64 bit)\nProcessor: 2 GHz dual or more core processor, x86 architecture (SMT is acceptable)\nMemory: 2 GB RAM\nGraphics: 256MB video card with pixel shaders and great OpenGL 2.1 support, particularly in immediate mode\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 4 GB available space\nSound Card: Any DirectSound or WASAPI compatible sound output with high definition support.\nAdditional Notes: Dual core processor will improve performance of the sound, particle, and networking features. Steam system requirements, current and future, will always be a factor. (Lowest common denominator.)"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/225840/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Sven_Co-op"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:33.348Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:30.062Z",
+      "page": "Sven Co-op"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\svencoop\\*.cfg",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

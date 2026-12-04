@@ -1,0 +1,15 @@
+{
+  "id": "sven-co-op-steamdb-other",
+  "name": "Sven Co-op 价格与版本史",
+  "nameEn": "Sven Co-op on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "sven-co-op",
+  "url": "https://steamdb.info/app/225840/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

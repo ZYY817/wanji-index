@@ -1,0 +1,89 @@
+{
+  "id": "cry-of-fear",
+  "slug": "cry-of-fear",
+  "name": {
+    "zh": "Cry of Fear"
+  },
+  "summary": "Cry of Fear is a psychological single-player and co-op horror game set in a deserted town filled with horrific creatures and nightmarish del…",
+  "summaryEn": "Cry of Fear is a psychological single-player and co-op horror game set in a deserted town filled with horrific creatures and nightmarish del…",
+  "genres": [
+    "action",
+    "adventure",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/223710/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 223710,
+  "developers": [
+    "Team Psykskallar"
+  ],
+  "publishers": [
+    "Team Psykskallar"
+  ],
+  "releaseDate": "2013 年 4 月 25 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "Minimum:\nOS *:Windows® 7 (32/64-bit)/Vista/XP\nProcessor:1 ghz\nMemory:1024 MB RAM\nGraphics:128MB Video Card with OpenGL support\nHard Drive:5 GB HD space\nAdditional:Microsoft .NET Framework 4 Required",
+    "recommended": "Recommended:\nOS *:Windows® 7 (32/64-bit)/Vista/XP\nProcessor:2 ghz\nMemory:2048 MB RAM\nGraphics:512MB Video Card with OpenGL support\nHard Drive:7 GB HD space\nAdditional:Microsoft .NET Framework 4 Required"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *:Windows® 7 (32/64-bit)/Vista/XP\nProcessor:1 ghz\nMemory:1024 MB RAM\nGraphics:128MB Video Card with OpenGL support\nHard Drive:5 GB HD space\nAdditional:Microsoft .NET Framework 4 Required",
+    "recommended": "Recommended:\nOS *:Windows® 7 (32/64-bit)/Vista/XP\nProcessor:2 ghz\nMemory:2048 MB RAM\nGraphics:512MB Video Card with OpenGL support\nHard Drive:7 GB HD space\nAdditional:Microsoft .NET Framework 4 Required"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/223710/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Cry_of_Fear"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:23.224Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:03:18.206Z",
+      "page": "Cry of Fear"
+    }
+  },
+  "issues": [
+    {
+      "title": "Game zoomed in at 1920x1080 or higher",
+      "url": "https://www.pcgamingwiki.com/wiki/Cry_of_Fear#Game_zoomed_in_at_1920x1080_or_higher",
+      "fixed": true
+    },
+    {
+      "title": "Disable Mouse Acceleration",
+      "url": "https://www.pcgamingwiki.com/wiki/Cry_of_Fear#Disable_Mouse_Acceleration",
+      "fixed": true
+    },
+    {
+      "title": "Crashing on Door Transition Load Screens",
+      "url": "https://www.pcgamingwiki.com/wiki/Cry_of_Fear#Crashing_on_Door_Transition_Load_Screens",
+      "fixed": true
+    },
+    {
+      "title": "Flickering night vision in \"Doctor's story\" unlockable",
+      "url": "https://www.pcgamingwiki.com/wiki/Cry_of_Fear#Flickering_night_vision_in_%22Doctor's_story%22_unlockable",
+      "fixed": true
+    }
+  ]
+}

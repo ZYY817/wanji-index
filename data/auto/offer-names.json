@@ -29,6 +29,21 @@
       "strategy"
     ]
   },
+  "auto-f2p-1180380": {
+    "steamAppId": "1180380",
+    "genres": [
+      "action",
+      "indie",
+      "mmo"
+    ]
+  },
+  "auto-f2p-1286830": {
+    "steamAppId": "1286830",
+    "genres": [
+      "mmo",
+      "rpg"
+    ]
+  },
   "auto-f2p-1491000": {
     "steamAppId": "1491000",
     "genres": [
@@ -72,6 +87,14 @@
       "sports"
     ]
   },
+  "auto-f2p-212500": {
+    "steamAppId": "212500",
+    "genres": [
+      "action",
+      "adventure",
+      "mmo"
+    ]
+  },
   "auto-f2p-218230": {
     "steamAppId": "218230",
     "genres": [
@@ -79,10 +102,32 @@
       "mmo"
     ]
   },
+  "auto-f2p-223710": {
+    "steamAppId": "223710",
+    "genres": [
+      "action",
+      "adventure",
+      "indie"
+    ]
+  },
+  "auto-f2p-223750": {
+    "steamAppId": "223750",
+    "genres": [
+      "simulation"
+    ]
+  },
   "auto-f2p-224260": {
     "steamAppId": "224260",
     "genres": [
       "action",
+      "indie"
+    ]
+  },
+  "auto-f2p-225840": {
+    "steamAppId": "225840",
+    "genres": [
+      "action",
+      "casual",
       "indie"
     ]
   },
@@ -310,8 +355,20 @@
       "strategy"
     ]
   },
+  "auto-trial-1056960": {
+    "steamAppId": "1056960",
+    "genres": [
+      "action"
+    ]
+  },
   "auto-trial-10680": {
     "steamAppId": "10680",
+    "genres": [
+      "action"
+    ]
+  },
+  "auto-trial-1196590": {
+    "steamAppId": "1196590",
     "genres": [
       "action"
     ]
@@ -327,6 +384,12 @@
     "steamAppId": "12900",
     "genres": [
       "indie"
+    ]
+  },
+  "auto-trial-1446780": {
+    "steamAppId": "1446780",
+    "genres": [
+      "action"
     ]
   },
   "auto-trial-1700": {
@@ -353,6 +416,13 @@
   },
   "auto-trial-2050650": {
     "steamAppId": "2050650",
+    "genres": [
+      "action",
+      "adventure"
+    ]
+  },
+  "auto-trial-206420": {
+    "steamAppId": "206420",
     "genres": [
       "action",
       "adventure"
@@ -464,6 +534,14 @@
       "adventure",
       "indie",
       "rpg"
+    ]
+  },
+  "auto-wknd-212680": {
+    "steamAppId": "212680",
+    "genres": [
+      "indie",
+      "simulation",
+      "strategy"
     ]
   },
   "auto-wknd-2210": {

@@ -1,0 +1,15 @@
+{
+  "id": "kerbal-space-program-nexus-mods-mod",
+  "name": "Kerbal Space Program Nexus Mods 专区",
+  "nameEn": "Kerbal Space Program on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "kerbal-space-program",
+  "url": "https://www.nexusmods.com/kerbalspaceprogram",
+  "note": "Nexus 上的 MOD 专区，共 25 个 MOD",
+  "noteEn": "Nexus Mods hub with 25 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

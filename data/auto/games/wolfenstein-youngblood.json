@@ -1,0 +1,93 @@
+{
+  "id": "wolfenstein-youngblood",
+  "slug": "wolfenstein-youngblood",
+  "name": {
+    "zh": "Wolfenstein: Youngblood"
+  },
+  "summary": "《Wolfenstein: Youngblood》是首款当代《Wolfenstein》合作冒险游戏。 化身为B·J·布拉柯威兹的双胞胎女儿之一，使用大量的全新武器、工具和动力装甲战斗，与朋友组队歼敌，或者单打独斗，从纳粹手中解放巴黎。",
+  "summaryEn": "Wolfenstein: Youngblood is the first modern co-op Wolfenstein adventure.",
+  "genres": [
+    "action"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1056960/",
+      "priceNote": "参考价 ¥ 83.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1056960,
+  "demoAppId": 1106040,
+  "developers": [
+    "MachineGames",
+    "Arkane Studios"
+  ],
+  "publishers": [
+    "Bethesda Softworks"
+  ],
+  "releaseDate": "2019 年 7 月 25 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Win7, 8.1, or 10 (64-Bit versions)\n处理器: AMD FX-8350/Ryzen 5 1400 or Intel Core i5-3570/i7-3770\n内存: 8 GB RAM\n显卡: Nvidia GTX 770 4GB (Current available GPU GTX1650) or AMD equivalent\n存储空间: 需要 40 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统 *: Win7, 8.1, or 10 64-Bit\n处理器: AMD FX-9370/Ryzen 5 1600X or Intel Core i7-4770\n内存: 16 GB RAM\n显卡: Nvidia GTX 1060 6GB (Current available GPU RTX2060) or AMD equivalent\n存储空间: 需要 40 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Win7, 8.1, or 10 (64-Bit versions)\nProcessor: AMD FX-8350/Ryzen 5 1400 or Intel Core i5-3570/i7-3770\nMemory: 8 GB RAM\nGraphics: Nvidia GTX 770 4GB (Current available GPU GTX1650) or AMD equivalent\nStorage: 40 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS *: Win7, 8.1, or 10 64-Bit\nProcessor: AMD FX-9370/Ryzen 5 1600X or Intel Core i7-4770\nMemory: 16 GB RAM\nGraphics: Nvidia GTX 1060 6GB (Current available GPU RTX2060) or AMD equivalent\nStorage: 40 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1056960/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Wolfenstein%3A_Youngblood"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:00:38.421Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:43.946Z",
+      "page": "Wolfenstein: Youngblood"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Saved Games\\MachineGames\\Wolfenstein Youngblood\\base\\savegame.user\\<用户 ID>\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Saved Games\\MachineGames\\Wolfenstein Youngblood\\base",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Game is not displaying properly in Windows",
+      "url": "https://www.pcgamingwiki.com/wiki/Wolfenstein%3A_Youngblood#Game_is_not_displaying_properly_in_Windows",
+      "fixed": true
+    },
+    {
+      "title": "Game does not launch on Windows 8.1 on PCs with latest AMD drivers",
+      "url": "https://www.pcgamingwiki.com/wiki/Wolfenstein%3A_Youngblood#Game_does_not_launch_on_Windows_8.1_on_PCs_with_latest_AMD_drivers",
+      "fixed": true
+    }
+  ]
+}

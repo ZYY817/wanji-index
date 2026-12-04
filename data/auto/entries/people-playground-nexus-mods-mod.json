@@ -1,0 +1,15 @@
+{
+  "id": "people-playground-nexus-mods-mod",
+  "name": "People Playground Nexus Mods 专区",
+  "nameEn": "People Playground on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "people-playground",
+  "url": "https://www.nexusmods.com/peopleplayground",
+  "note": "Nexus 上的 MOD 专区，共 163 个 MOD",
+  "noteEn": "Nexus Mods hub with 163 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

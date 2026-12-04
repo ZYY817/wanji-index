@@ -1,0 +1,15 @@
+{
+  "id": "brotato-steam-mod",
+  "name": "土豆兄弟(Brotato) 创意工坊",
+  "nameEn": "Brotato Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "brotato",
+  "url": "https://steamcommunity.com/app/1942280/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

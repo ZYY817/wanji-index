@@ -1,0 +1,80 @@
+{
+  "id": "starship-troopers-extermination",
+  "slug": "starship-troopers-extermination",
+  "name": {
+    "zh": "Starship Troopers: Extermination"
+  },
+  "summary": "《星河舰队：灭绝》是一款16人合作的第一人称射击游戏，在与虫子全面作战的遥远前线上，集合，拿起你的步枪，尽你的一份力量！加入精英汇集的深空探索部队，准备夺回被阿拉奇虫族威胁的行星！",
+  "summaryEn": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bu…",
+  "genres": [
+    "action",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1268750/",
+      "priceNote": "参考价 ¥ 35.64",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1268750,
+  "developers": [
+    "Offworld"
+  ],
+  "publishers": [
+    "Offworld"
+  ],
+  "releaseDate": "2024 年 10 月 10 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bit\n处理器: Intel Core i3-8100 or AMD Ryzen 3 3300X\n内存: 12 GB RAM\n显卡: Nvidia GTX 970 or AMD RX 570\nDirectX 版本: 12\n存储空间: 需要 20 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bit\n处理器: Intel i7-8700K or AMD Ryzen 5 3600\n内存: 16 GB RAM\n显卡: Nvidia GTX 1070 8 GB or AMD Equivalent\nDirectX 版本: 12\n存储空间: 需要 20 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit\nProcessor: Intel Core i3-8100 or AMD Ryzen 3 3300X\nMemory: 12 GB RAM\nGraphics: Nvidia GTX 970 or AMD RX 570\nDirectX: Version 12\nStorage: 20 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit\nProcessor: Intel i7-8700K or AMD Ryzen 5 3600\nMemory: 16 GB RAM\nGraphics: Nvidia GTX 1070 8 GB or AMD Equivalent\nDirectX: Version 12\nStorage: 20 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1268750/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Starship_Troopers%3A_Extermination"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:02:51.831Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:23.500Z",
+      "page": "Starship Troopers: Extermination"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Yakisoba\\Saved\\SaveGames\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Yakisoba\\Saved\\Config\\Windows",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

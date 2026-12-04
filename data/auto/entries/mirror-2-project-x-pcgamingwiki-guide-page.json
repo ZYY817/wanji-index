@@ -1,0 +1,15 @@
+{
+  "id": "mirror-2-project-x-pcgamingwiki-guide-page",
+  "name": "Mirror 2: Project X 技术资料页",
+  "nameEn": "Mirror 2: Project X on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "mirror-2-project-x",
+  "url": "https://www.pcgamingwiki.com/wiki/Mirror_2%3A_Project_X",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

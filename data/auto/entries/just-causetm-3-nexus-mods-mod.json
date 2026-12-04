@@ -1,0 +1,15 @@
+{
+  "id": "just-causetm-3-nexus-mods-mod",
+  "name": "Just Cause 3 Nexus Mods 专区",
+  "nameEn": "Just Cause 3 on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "just-causetm-3",
+  "url": "https://www.nexusmods.com/justcause3",
+  "note": "Nexus 上的 MOD 专区，共 33 个 MOD",
+  "noteEn": "Nexus Mods hub with 33 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

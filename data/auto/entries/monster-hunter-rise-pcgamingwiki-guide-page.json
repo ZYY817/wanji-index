@@ -1,0 +1,15 @@
+{
+  "id": "monster-hunter-rise-pcgamingwiki-guide-page",
+  "name": "MONSTER HUNTER RISE 技术资料页",
+  "nameEn": "MONSTER HUNTER RISE on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "monster-hunter-rise",
+  "url": "https://www.pcgamingwiki.com/wiki/Monster_Hunter_Rise",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-04",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

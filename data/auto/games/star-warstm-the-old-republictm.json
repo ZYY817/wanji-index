@@ -1,0 +1,62 @@
+{
+  "id": "star-warstm-the-old-republictm",
+  "slug": "star-warstm-the-old-republictm",
+  "name": {
+    "zh": "STAR WARS: The Old Republic"
+  },
+  "summary": "STAR WARS™: The Old Republic™是一款免费游戏，让您成为自己故事的情节驱动人物。选择绝地武士、西斯、赏金猎人，或者其他众多经典 Star Wars 角色之一，活在经典《星球大战》系列影片诞生3000年前。",
+  "summaryEn": "STAR WARS™: The Old Republic™ is a free-to-play MMORPG that puts you at the center of your own story-driven saga.",
+  "genres": [
+    "mmo",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/1286830/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "steamAppId": 1286830,
+  "developers": [
+    "Broadsword"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "releaseDate": "2020 年 7 月 21 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10 or later – 64-bit\n处理器: AMD Athlon 64 X2 Dual-Core 4000+ or better / Intel Core 2 Duo 2.0GHz or better\n内存: 6 GB RAM\n显卡: Star Wars: The Old Republic requires a video card that has a minimum of 1 GB of on-board RAM as well as support for Shader 3.0 or better. Examples include: Intel HD 3000 or better/AMD Radeon HD 7450/Nvidia GeForce 610\n网络: 宽带互联网连接\n存储空间: 需要 75 GB 可用空间",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10 or later – 64-bit\nProcessor: AMD Athlon 64 X2 Dual-Core 4000+ or better / Intel Core 2 Duo 2.0GHz or better\nMemory: 6 GB RAM\nGraphics: Star Wars: The Old Republic requires a video card that has a minimum of 1 GB of on-board RAM as well as support for Shader 3.0 or better. Examples include: Intel HD 3000 or better/AMD Radeon HD 7450/Nvidia GeForce 610\nNetwork: Broadband Internet connection\nStorage: 75 GB available space",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1286830/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-04",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-04T11:01:35.189Z",
+    "pcgw": {
+      "syncedAt": "2026-12-04T11:05:21.905Z",
+      "page": null
+    }
+  }
+}
