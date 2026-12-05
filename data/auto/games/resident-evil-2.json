@@ -1,0 +1,147 @@
+{
+  "id": "resident-evil-2",
+  "slug": "resident-evil-2",
+  "name": {
+    "zh": "Resident Evil 2"
+  },
+  "summary": "一切都凌驾于玩家的想像之上。 一场生化灾难於1998年9月袭击了浣熊市，从残害幸存者的丧尸地狱中生还吧。 无尽的刺激、引人入胜的故事和无法想像的恐怖正在等候你。 见证系列首屈一指的杰作──《Resident Evil 2》的重生吧。 別被这场惨剧吞噬。",
+  "summaryEn": "A deadly virus engulfs the residents of Raccoon City in September of 1998, plunging the city into chaos as flesh eating zombies roam the str…",
+  "genres": [
+    "action"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/883710/",
+      "priceNote": "参考价 ¥ 39.60",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-05"
+    }
+  ],
+  "steamAppId": 883710,
+  "demoAppId": 1168280,
+  "developers": [
+    "CAPCOM Co., Ltd."
+  ],
+  "publishers": [
+    "CAPCOM Co., Ltd."
+  ],
+  "releaseDate": "2019 年 1 月 24 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: WINDOWS® 10 (64-BIT Required)\n处理器: Intel® Core™ i5-4460 or AMD FX™-6300 or better\n内存: 8 GB RAM\n显卡: NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460\nDirectX 版本: 12\n存储空间: 需要 26 GB 可用空间\n附注事项: This game is expected to run at 1080p/30 FPS. If you have don't have enough graphics memory to run the game at your selected texture quality, you must go to Options > Graphics and lower the texture quality or shadow quality, or decrease the resolution. An internet connection is required for product activation. (Network connectivity uses Steam® developed by Valve® Corporation.)",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: WINDOWS® 10 (64-BIT Required)\n处理器: Intel® Core™ i7-3770 or AMD FX™-9590 or better\n内存: 8 GB RAM\n显卡: NVIDIA® GeForce® GTX 1060 or AMD Radeon™ RX 480 with 3GB VRAM\nDirectX 版本: 12\n存储空间: 需要 26 GB 可用空间\n附注事项: This game is expected to run at 1080p/60 FPS. An internet connection is required for product activation. (Network connectivity uses Steam® developed by Valve® Corporation.)"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: WINDOWS® 10 (64-BIT Required)\nProcessor: Intel® Core™ i5-4460 or AMD FX™-6300 or better\nMemory: 8 GB RAM\nGraphics: NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460\nDirectX: Version 12\nStorage: 26 GB available space\nAdditional Notes: This game is expected to run at 1080p/30 FPS. If you have don't have enough graphics memory to run the game at your selected texture quality, you must go to Options > Graphics and lower the texture quality or shadow quality, or decrease the resolution. An internet connection is required for product activation. (Network connectivity uses Steam® developed by Valve® Corporation.)",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: WINDOWS® 10 (64-BIT Required)\nProcessor: Intel® Core™ i7-3770 or AMD FX™-9590 or better\nMemory: 8 GB RAM\nGraphics: NVIDIA® GeForce® GTX 1060 or AMD Radeon™ RX 480 with 3GB VRAM\nDirectX: Version 12\nStorage: 26 GB available space\nAdditional Notes: This game is expected to run at 1080p/60 FPS. An internet connection is required for product activation. (Network connectivity uses Steam® developed by Valve® Corporation.)"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/883710/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-05",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-05T03:29:40.600Z",
+    "pcgw": {
+      "syncedAt": "2026-12-05T03:29:57.417Z",
+      "page": "Resident Evil 2 (2019)"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<Steam 安装目录>\\userdata\\<用户 ID>\\883710\\remote\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\re2_config.ini",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Knife damage is tied to frame rate",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Knife_damage_is_tied_to_frame_rate",
+      "fixed": false
+    },
+    {
+      "title": "Multimedia keys, Windows key and taking screenshots don't work",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Multimedia_keys%2C_Windows_key_and_taking_screenshots_don't_work",
+      "fixed": true
+    },
+    {
+      "title": "Mouse sensitivity issues",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Mouse_sensitivity_issues",
+      "fixed": true
+    },
+    {
+      "title": "Motion blur toggle",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Motion_blur_toggle",
+      "fixed": true
+    },
+    {
+      "title": "Graphics menu displays incorrect amount of VRAM",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Graphics_menu_displays_incorrect_amount_of_VRAM",
+      "fixed": true
+    },
+    {
+      "title": "Error: \"This extra save data is not compatible and cannot be used\"",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Error%3A_%22This_extra_save_data_is_not_compatible_and_cannot_be_used%22",
+      "fixed": true
+    },
+    {
+      "title": "The game becomes too dark/bright at times",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#The_game_becomes_too_dark%2Fbright_at_times",
+      "fixed": true
+    },
+    {
+      "title": "Stutters",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Stutters",
+      "fixed": true
+    },
+    {
+      "title": "Autosave Stutters",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Autosave_Stutters",
+      "fixed": true
+    },
+    {
+      "title": "The game fails to launch (Windows 10 users)",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#The_game_fails_to_launch_(Windows_10_users)",
+      "fixed": true
+    },
+    {
+      "title": "The game fails to launch (ASUS motherboard users)",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#The_game_fails_to_launch_(ASUS_motherboard_users)",
+      "fixed": true
+    },
+    {
+      "title": "Mouse/keyboard stops working",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Mouse%2Fkeyboard_stops_working",
+      "fixed": true
+    },
+    {
+      "title": "Cutscene playback issues",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)#Cutscene_playback_issues",
+      "fixed": true
+    }
+  ]
+}

@@ -496,6 +496,12 @@
       "adventure"
     ]
   },
+  "auto-trial-883710": {
+    "steamAppId": "883710",
+    "genres": [
+      "action"
+    ]
+  },
   "auto-wknd-10680": {
     "steamAppId": "10680",
     "genres": [
@@ -588,6 +594,12 @@
     "genres": [
       "indie",
       "strategy"
+    ]
+  },
+  "auto-wknd-883710": {
+    "steamAppId": "883710",
+    "genres": [
+      "action"
     ]
   },
   "auto-wknd-8980": {
