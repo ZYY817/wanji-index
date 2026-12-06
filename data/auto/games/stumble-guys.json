@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/1677740/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-28"
+      "checkedAt": "2026-12-06"
     }
   ],
   "steamAppId": 1677740,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-12-06",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-06",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-28T03:49:21.973Z",
+    "syncedAt": "2026-12-06T03:07:36.096Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:52.050Z",
       "page": "Stumble Guys"

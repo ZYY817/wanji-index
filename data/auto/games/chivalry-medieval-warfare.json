@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/219640/",
       "priceNote": "参考价 ¥ 78.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-28"
+      "checkedAt": "2026-12-06"
     }
   ],
   "steamAppId": 219640,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-12-06",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-06",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-28T03:48:50.210Z",
+    "syncedAt": "2026-12-06T03:06:58.708Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:44.981Z",
       "page": "Chivalry: Medieval Warfare"

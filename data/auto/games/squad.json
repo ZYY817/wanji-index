@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/393380/",
       "priceNote": "参考价 ¥ 94.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-28"
+      "checkedAt": "2026-12-06"
     }
   ],
   "steamAppId": 393380,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-12-06",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-06",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-28T03:49:08.059Z",
+    "syncedAt": "2026-12-06T03:07:32.627Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:50.605Z",
       "page": "Squad"

@@ -24,7 +24,7 @@
       "url": "https://store.steampowered.com/app/1782210/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-28"
+      "checkedAt": "2026-12-06"
     }
   ],
   "steamAppId": 1782210,
@@ -55,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-12-06",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-06",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-28T03:49:25.497Z",
+    "syncedAt": "2026-12-06T03:07:02.057Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:46.358Z",
       "page": "Crab Game"
