@@ -589,6 +589,12 @@
       "action"
     ]
   },
+  "auto-wknd-60": {
+    "steamAppId": "60",
+    "genres": [
+      "action"
+    ]
+  },
   "auto-wknd-646570": {
     "steamAppId": "646570",
     "genres": [
