@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/370910/",
       "priceNote": "参考价 ¥ 42.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-08"
     }
   ],
   "steamAppId": 370910,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-08",
   "createdAt": "2026-11-16",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-08",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-11-30T03:14:58.668Z",
+    "syncedAt": "2026-12-08T07:29:35.644Z",
     "pcgw": {
       "syncedAt": "2026-11-16T01:43:57.176Z",
       "page": "Kathy Rain"

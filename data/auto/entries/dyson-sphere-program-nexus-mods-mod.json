@@ -1,0 +1,15 @@
+{
+  "id": "dyson-sphere-program-nexus-mods-mod",
+  "name": "戴森球计划 Nexus Mods 专区",
+  "nameEn": "Dyson Sphere Program on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "dyson-sphere-program",
+  "url": "https://www.nexusmods.com/dysonsphereprogram",
+  "note": "Nexus 上的 MOD 专区，共 21 个 MOD",
+  "noteEn": "Nexus Mods hub with 21 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-08",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -570,6 +570,14 @@
       "action"
     ]
   },
+  "auto-wknd-4139890": {
+    "steamAppId": "4139890",
+    "genres": [
+      "action",
+      "adventure",
+      "indie"
+    ]
+  },
   "auto-wknd-4500": {
     "steamAppId": "4500",
     "genres": [

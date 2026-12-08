@@ -6,12 +6,12 @@
   "url": "https://store.steampowered.com/app/500/",
   "claimNote": "Steam 限时免费游玩，期限内可完整体验；结束后需购买才能继续",
   "claimNoteEn": "Free to play on Steam for a limited time — purchase required to keep playing after it ends",
-  "endDate": "2026-12-07T18:00:00.000Z",
+  "endDate": "2026-12-14T18:00:00.000Z",
   "steamAppId": "500",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "linkHealth": "ok",
   "note": "来自 Steam 商店页周免信息（目录渠道发现），自动更新；截止时间以商店页为准",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "publishStatus": "published"
 }
