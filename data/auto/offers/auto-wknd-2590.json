@@ -1,0 +1,17 @@
+{
+  "id": "auto-wknd-2590",
+  "gameTitle": "Alpha Prime",
+  "type": "weekend",
+  "platform": "steam",
+  "url": "https://store.steampowered.com/app/2590/",
+  "claimNote": "Steam 限时免费游玩，期限内可完整体验；结束后需购买才能继续",
+  "claimNoteEn": "Free to play on Steam for a limited time — purchase required to keep playing after it ends",
+  "endDate": "2026-12-14T18:00:00.000Z",
+  "steamAppId": "2590",
+  "checkedAt": "2026-12-09",
+  "linkHealth": "ok",
+  "note": "来自 Steam 商店页周免信息（目录渠道发现），自动更新；截止时间以商店页为准",
+  "createdAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "publishStatus": "published"
+}

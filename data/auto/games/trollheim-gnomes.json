@@ -1,0 +1,66 @@
+{
+  "id": "trollheim-gnomes",
+  "slug": "trollheim-gnomes",
+  "name": {
+    "zh": "TROLLHEIM: GNOMES"
+  },
+  "summary": "化身小小的地精，踏入古老而生机盎然的森林。在这款以北欧民间传说为灵感的PVE合作生存游戏中，收集物资、制作物品、在树冠之间建造家园，还可以探索森林，邂逅神秘的异灵。请注意，它们有的友善亲人，有的却潜藏危机。你可以独自踏上旅程，也能与好友组队同行，最多支持 8 人联机游玩。",
+  "summaryEn": "Explore an ancient, living forest as a tiny gnome in this co-op PVE survival crafting adventure inspired by Nordic folklore.",
+  "genres": [
+    "action",
+    "adventure",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/4139890/",
+      "priceNote": "参考价 ¥ 70.40",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-09"
+    }
+  ],
+  "steamAppId": 4139890,
+  "demoAppId": 5573960,
+  "developers": [
+    "Trollheim ",
+    "Off-leash Interactive "
+  ],
+  "publishers": [
+    "Trollheim ",
+    "Fireshine Games"
+  ],
+  "releaseDate": "2026 年 12 月 7 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: 10 64-bit\n处理器: Intel Core i7-3770K or AMD Ryzen 5 1500X\n内存: 16 GB RAM\n显卡: NVIDIA GeForce RTX 2070 or AMD RAdeon RX 5700 XT\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 15 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: 11 64-bit\n处理器: Intel Core i7-10700K or AMD Ryzen 7 5800X\n内存: 32 GB RAM\n显卡: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 15 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: 10 64-bit\nProcessor: Intel Core i7-3770K or AMD Ryzen 5 1500X\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce RTX 2070 or AMD RAdeon RX 5700 XT\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 15 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: 11 64-bit\nProcessor: Intel Core i7-10700K or AMD Ryzen 7 5800X\nMemory: 32 GB RAM\nGraphics: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 15 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/4139890/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-09",
+  "createdAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-09T06:33:27.137Z",
+    "pcgw": {
+      "syncedAt": "2026-12-09T06:33:28.756Z",
+      "page": null
+    }
+  }
+}

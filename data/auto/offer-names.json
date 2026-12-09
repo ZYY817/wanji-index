@@ -225,14 +225,6 @@
       "rpg"
     ]
   },
-  "auto-gp-1294": {
-    "steamAppId": "433170",
-    "genres": [
-      "action",
-      "adventure",
-      "indie"
-    ]
-  },
   "auto-gp-2204": {
     "steamAppId": "2299730",
     "genres": [
@@ -481,6 +473,14 @@
       "indie"
     ]
   },
+  "auto-trial-4139890": {
+    "steamAppId": "4139890",
+    "genres": [
+      "action",
+      "adventure",
+      "indie"
+    ]
+  },
   "auto-trial-6220": {
     "steamAppId": "6220",
     "genres": [
@@ -498,6 +498,12 @@
   },
   "auto-trial-883710": {
     "steamAppId": "883710",
+    "genres": [
+      "action"
+    ]
+  },
+  "auto-wknd-1056960": {
+    "steamAppId": "1056960",
     "genres": [
       "action"
     ]
@@ -521,6 +527,12 @@
       "indie"
     ]
   },
+  "auto-wknd-1237970": {
+    "steamAppId": "1237970",
+    "genres": [
+      "action"
+    ]
+  },
   "auto-wknd-1250": {
     "steamAppId": "1250",
     "genres": [
@@ -542,6 +554,12 @@
       "rpg"
     ]
   },
+  "auto-wknd-20": {
+    "steamAppId": "20",
+    "genres": [
+      "action"
+    ]
+  },
   "auto-wknd-212680": {
     "steamAppId": "212680",
     "genres": [
@@ -561,6 +579,19 @@
     "genres": [
       "action",
       "adventure",
+      "mmo"
+    ]
+  },
+  "auto-wknd-2590": {
+    "steamAppId": "2590",
+    "genres": [
+      "action"
+    ]
+  },
+  "auto-wknd-291480": {
+    "steamAppId": "291480",
+    "genres": [
+      "action",
       "mmo"
     ]
   },

@@ -150,7 +150,7 @@
   font-display: swap;
   font-weight: 100 900;
   src: url(./sans/sans-52.woff2) format('woff2-variations');
-  unicode-range: U+7634;
+  unicode-range: U+7634,U+76ce;
 }
 
 @font-face {
@@ -384,7 +384,7 @@
   font-display: swap;
   font-weight: 100 900;
   src: url(./sans/sans-104.woff2) format('woff2-variations');
-  unicode-range: U+2193,U+4ea8,U+4ed7,U+5492,U+56a3,U+574e,U+5c61,U+5d0e,U+5f0a,U+608d,U+63fd,U+65bc,U+6656,U+67c4,U+68cd,U+6a71,U+6c70,U+6ca6,U+7115,U+7272,U+7280,U+7504,U+754f,U+778e,U+7a83,U+7f00,U+8086,U+8165,U+829c,U+83f1,U+86d9,U+86db,U+8be1,U+8d50,U+9965,U+ff05,U+ff0b;
+  unicode-range: U+2193,U+4ea8,U+4ed7,U+5492,U+56a3,U+574e,U+5c61,U+5d0e,U+5f0a,U+608d,U+63fd,U+65bc,U+6656,U+67c4,U+68cd,U+6c70,U+6ca6,U+7115,U+7272,U+7280,U+7504,U+754f,U+778e,U+7a83,U+7f00,U+8086,U+8165,U+829c,U+83f1,U+86d9,U+86db,U+8be1,U+8d50,U+9965,U+ff05,U+ff0b;
 }
 
 @font-face {
