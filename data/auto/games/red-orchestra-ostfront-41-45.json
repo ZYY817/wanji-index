@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1200/",
       "priceNote": "参考价 ¥ 22.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 1200,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:26:40.407Z",
+    "syncedAt": "2026-12-10T10:21:44.385Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:55:26.719Z",
       "page": "Red Orchestra: Ostfront 41-45"

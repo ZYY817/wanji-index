@@ -1,0 +1,15 @@
+{
+  "id": "marathon-steamdb-other",
+  "name": "失落星船：马拉松 价格与版本史",
+  "nameEn": "Marathon on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "marathon",
+  "url": "https://steamdb.info/app/3065800/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-10",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/1086940/",
       "priceNote": "参考价 ¥ 268.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 1086940,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-10-30",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:20:53.927Z",
+    "syncedAt": "2026-12-10T10:16:00.727Z",
     "pcgw": {
       "syncedAt": "2026-11-30T03:15:20.975Z",
       "page": "Baldur's Gate 3"

@@ -18,9 +18,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/4570/",
-      "priceNote": "参考价 ¥ 53.00",
+      "priceNote": "参考价 ¥ 34.98",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 4570,
@@ -47,13 +47,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:27:51.131Z",
+    "syncedAt": "2026-12-10T10:22:55.083Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:57:04.153Z",
       "page": null

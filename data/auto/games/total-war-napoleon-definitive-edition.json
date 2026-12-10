@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/34030/",
       "priceNote": "参考价 ¥ 68.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 34030,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:27:40.858Z",
+    "syncedAt": "2026-12-10T10:22:44.814Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:56:58.537Z",
       "page": null

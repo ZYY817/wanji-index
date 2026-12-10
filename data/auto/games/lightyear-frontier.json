@@ -17,7 +17,7 @@
       "url": "https://store.steampowered.com/app/1677110/",
       "priceNote": "参考价 ¥ 89.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 1677110,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:25:53.157Z",
+    "syncedAt": "2026-12-10T10:20:57.395Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:55:01.795Z",
       "page": "Lightyear Frontier"

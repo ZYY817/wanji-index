@@ -1,0 +1,15 @@
+{
+  "id": "far-far-west-nexus-mods-mod",
+  "name": "遥遥西土 Far Far West Nexus Mods 专区",
+  "nameEn": "Far Far West on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "far-far-west",
+  "url": "https://www.nexusmods.com/farfarwest",
+  "note": "Nexus 上的 MOD 专区，共 99 个 MOD",
+  "noteEn": "Nexus Mods hub with 99 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-10",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

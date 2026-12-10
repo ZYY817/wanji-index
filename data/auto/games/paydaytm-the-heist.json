@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/24240/",
       "priceNote": "参考价 ¥ 11.55",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 24240,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:26:03.191Z",
+    "syncedAt": "2026-12-10T10:21:07.487Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:55:06.433Z",
       "page": "Payday: The Heist"

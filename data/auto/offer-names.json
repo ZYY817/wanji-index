@@ -75,6 +75,14 @@
       "indie"
     ]
   },
+  "auto-f2p-1818450": {
+    "steamAppId": "1818450",
+    "genres": [
+      "action",
+      "mmo",
+      "rpg"
+    ]
+  },
   "auto-f2p-1840": {
     "steamAppId": "1840",
     "genres": []
@@ -329,6 +337,12 @@
     "genres": [
       "adventure",
       "indie"
+    ]
+  },
+  "auto-steam-204450-20261210": {
+    "steamAppId": "204450",
+    "genres": [
+      "action"
     ]
   },
   "auto-steam-785890-20261030": {
@@ -599,6 +613,14 @@
     "steamAppId": "3020",
     "genres": [
       "action"
+    ]
+  },
+  "auto-wknd-393380": {
+    "steamAppId": "393380",
+    "genres": [
+      "action",
+      "indie",
+      "mmo"
     ]
   },
   "auto-wknd-4139890": {

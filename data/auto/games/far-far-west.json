@@ -1,0 +1,82 @@
+{
+  "id": "far-far-west",
+  "slug": "far-far-west",
+  "name": {
+    "zh": "遥遥西土 Far Far West",
+    "en": "Far Far West"
+  },
+  "summary": "大吼咿哈快上马，西部牛仔英姿飒！《遥遥西土》是一款热闹非凡的4人合作射击游戏，你将踏上西行旅途，一路斩妖杀怪、施法念咒、完成任务、领取赏金。召集队友，完成任务，然后趁你还活着（大多数时候）赶紧拿钱走人。",
+  "summaryEn": "Yee-haw, Cowboys! Team up in this chaotic 1-4 player co-op shooter.",
+  "genres": [
+    "action",
+    "adventure",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/3124540/",
+      "priceNote": "参考价 ¥ 57.60",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-10"
+    }
+  ],
+  "steamAppId": 3124540,
+  "developers": [
+    "Evil Raptor"
+  ],
+  "publishers": [
+    "Fireshine Games"
+  ],
+  "releaseDate": "2026 年 4 月 28 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统:  Windows 10 (64-BIT Required)\n处理器: Intel Core i5-7600K or AMD Ryzen 5 1600 \n内存: 8 GB RAM\n显卡: Nvidia GeForce GTX 1660 or AMD Radeon RX 590 \nDirectX 版本: 12\n存储空间: 需要 10 GB 可用空间\n附注事项: SSD Recommended",
+    "recommended": "推荐配置:\n操作系统: Windows 11 (64-BIT Required)\n处理器: Intel Core i5-10600KF or AMD Ryzen 5 3600X \n内存: 16 GB RAM\n显卡: Nvidia GeForce RTX 2060 or AMD Radeon RX 5600XT \nDirectX 版本: 12\n存储空间: 需要 10 GB 可用空间\n附注事项: SSD Recommended"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS:  Windows 10 (64-BIT Required)\nProcessor: Intel Core i5-7600K or AMD Ryzen 5 1600 \nMemory: 8 GB RAM\nGraphics: Nvidia GeForce GTX 1660 or AMD Radeon RX 590 \nDirectX: Version 12\nStorage: 10 GB available space\nAdditional Notes: SSD Recommended",
+    "recommended": "Recommended:\nOS: Windows 11 (64-BIT Required)\nProcessor: Intel Core i5-10600KF or AMD Ryzen 5 3600X \nMemory: 16 GB RAM\nGraphics: Nvidia GeForce RTX 2060 or AMD Radeon RX 5600XT \nDirectX: Version 12\nStorage: 10 GB available space\nAdditional Notes: SSD Recommended"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/3124540/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Far_Far_West"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-10",
+  "createdAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-10T10:23:40.353Z",
+    "pcgw": {
+      "syncedAt": "2026-12-10T10:23:42.083Z",
+      "page": "Far Far West"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\FarFarWest\\Saved\\SaveGames\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\FarFarWest\\Saved\\Config\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

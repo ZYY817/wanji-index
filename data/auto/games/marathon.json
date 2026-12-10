@@ -1,0 +1,62 @@
+{
+  "id": "marathon",
+  "slug": "marathon",
+  "name": {
+    "zh": "失落星船：马拉松",
+    "en": "Marathon"
+  },
+  "summary": "一个超越生命与自我的世界。在Bungie的多人科幻射击游戏中，将你的意识下载至生物神经控制外壳。通过组队或单人来战斗、探索，并直面天仓五IV的恐怖威胁。每次疾行都是超越你上一具躯体极限的机会。",
+  "summaryEn": "A world beyond life and self. Download your consciousness into a bio-cybernetic shell in Bungie’s multiplayer sci-fi shooter.",
+  "genres": [
+    "action"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/3065800/",
+      "priceNote": "参考价 ¥ 84.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-10"
+    }
+  ],
+  "steamAppId": 3065800,
+  "developers": [
+    "Bungie"
+  ],
+  "publishers": [
+    "Bungie"
+  ],
+  "releaseDate": "2026 年 3 月 5 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bit (latest Service Pack)\n处理器: Intel Core i5-6600 / AMD Ryzen 5 2600\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 1050 Ti (4 GB) / AMD Radeon RX 5500 XT (4 GB) / Intel Arc A580 (8 GB, with ReBAR on)\nDirectX 版本: 12\n网络: 宽带互联网连接",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bit (latest Service Pack)\n处理器: Intel Core i5-10400 / AMD Ryzen 5 3500\n内存: 16 GB RAM\n显卡: NVIDIA GeForce RTX 2060 (6 GB) / AMD Radeon RX 5700 XT (8 GB) / Intel Arc A770 (16 GB, with ReBAR on)\nDirectX 版本: 12\n网络: 宽带互联网连接"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit (latest Service Pack)\nProcessor: Intel Core i5-6600 / AMD Ryzen 5 2600\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 1050 Ti (4 GB) / AMD Radeon RX 5500 XT (4 GB) / Intel Arc A580 (8 GB, with ReBAR on)\nDirectX: Version 12\nNetwork: Broadband Internet connection",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit (latest Service Pack)\nProcessor: Intel Core i5-10400 / AMD Ryzen 5 3500\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce RTX 2060 (6 GB) / AMD Radeon RX 5700 XT (8 GB) / Intel Arc A770 (16 GB, with ReBAR on)\nDirectX: Version 12\nNetwork: Broadband Internet connection"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/3065800/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-10",
+  "createdAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-10T10:23:36.968Z",
+    "pcgw": {
+      "syncedAt": "2026-12-10T10:23:49.045Z",
+      "page": null
+    }
+  }
+}

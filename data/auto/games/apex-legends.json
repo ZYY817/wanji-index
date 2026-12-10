@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1172470/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 1172470,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:22:35.516Z",
+    "syncedAt": "2026-12-10T10:17:42.434Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:01:42.428Z",
       "page": "Apex Legends"

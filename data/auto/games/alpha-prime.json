@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/2590/",
       "priceNote": "参考价 ¥ 24.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 2590,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:22:25.249Z",
+    "syncedAt": "2026-12-10T10:17:32.343Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:52:49.368Z",
       "page": "Alpha Prime"

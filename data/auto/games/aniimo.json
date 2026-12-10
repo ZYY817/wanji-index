@@ -16,7 +16,8 @@
     "strategy"
   ],
   "os": [
-    "windows"
+    "windows",
+    "macos"
   ],
   "channels": [
     {
@@ -25,7 +26,7 @@
       "url": "https://store.steampowered.com/app/4126040/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 4126040,
@@ -56,13 +57,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:22:32.082Z",
+    "syncedAt": "2026-12-10T10:17:39.072Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:39.200Z",
       "page": "Aniimo"

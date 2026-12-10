@@ -17,9 +17,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/3130/",
-      "priceNote": "参考价 ¥ 22.00",
+      "priceNote": "参考价 ¥ 3.30",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 3130,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:25:59.831Z",
+    "syncedAt": "2026-12-10T10:21:04.137Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:55:04.929Z",
       "page": "Men of War: Red Tide"

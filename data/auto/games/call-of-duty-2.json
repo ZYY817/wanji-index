@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/2630/",
       "priceNote": "参考价 ¥ 98.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-10"
     }
   ],
   "steamAppId": 2630,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-02T17:23:54.514Z",
+    "syncedAt": "2026-12-10T10:18:59.794Z",
     "pcgw": {
       "syncedAt": "2026-11-11T01:53:11.518Z",
       "page": "Call of Duty 2"
