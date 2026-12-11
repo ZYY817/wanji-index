@@ -5,7 +5,7 @@
     "zh": "Wallpaper Engine：壁纸引擎",
     "en": "Wallpaper Engine"
   },
-  "summary": "您可以在桌面上使用惊艳的动态壁纸。可以将您自己的图片制成动画以创建新壁纸，或导入视频/网站并在 Steam 创意工坊上分享！",
+  "summary": "您可以在桌面上使用令人惊艳的动态壁纸。将您自己的图片制成动画以创建新壁纸，或导入视频/网站并在 Steam 创意工坊上分享！",
   "summaryEn": "Use stunning live wallpapers on your desktop. Animate your own images to create new wallpapers or import videos/websites and share them on t…",
   "genres": [
     "casual",
@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/431960/",
       "priceNote": "参考价 ¥ 22.90",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 431960,
@@ -48,13 +48,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-03T21:29:30.285Z",
+    "syncedAt": "2026-12-11T11:35:57.872Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:06:11.267Z",
       "page": null

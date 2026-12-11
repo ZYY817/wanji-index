@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/550/",
       "priceNote": "参考价 ¥ 35.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 550,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-03T21:27:19.591Z",
+    "syncedAt": "2026-12-11T11:31:51.180Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:04:03.035Z",
       "page": "Left 4 Dead 2"

@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/1151340/",
       "priceNote": "参考价 ¥ 33.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1151340,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:00:56.873Z",
+    "syncedAt": "2026-12-11T11:30:18.072Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:33.538Z",
       "page": "Fallout 76"

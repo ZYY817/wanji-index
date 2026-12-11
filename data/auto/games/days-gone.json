@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/1259420/",
       "priceNote": "参考价 ¥ 276.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1259420,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:01:28.462Z",
+    "syncedAt": "2026-12-11T11:29:05.748Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:24.089Z",
       "page": "Days Gone"

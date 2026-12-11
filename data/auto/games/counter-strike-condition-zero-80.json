@@ -54,13 +54,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-10T10:19:19.951Z",
     "pcgw": {
-      "syncedAt": "2026-11-11T01:53:17.355Z",
+      "syncedAt": "2026-12-11T11:37:45.963Z",
       "page": "Counter-Strike: Condition Zero"
     }
   },

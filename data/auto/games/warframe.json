@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/230410/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 230410,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-03T21:29:44.069Z",
+    "syncedAt": "2026-12-11T11:36:15.321Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:06:17.073Z",
       "page": "Warframe"

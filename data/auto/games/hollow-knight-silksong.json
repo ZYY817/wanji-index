@@ -21,9 +21,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1030300/",
-      "priceNote": "参考价 ¥ 76.00",
+      "priceNote": "参考价 ¥ 57.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1030300,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-03T21:30:18.505Z",
+    "syncedAt": "2026-12-11T11:31:23.634Z",
     "pcgw": {
       "syncedAt": "2026-12-03T21:30:32.084Z",
       "page": "Hollow Knight: Silksong"

@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1180380/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1180380,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:01:06.849Z",
+    "syncedAt": "2026-12-11T11:34:48.284Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:25.672Z",
       "page": "Stay Out"

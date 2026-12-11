@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/250900/",
       "priceNote": "参考价 ¥ 48.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 250900,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T10:59:36.464Z",
+    "syncedAt": "2026-12-11T11:35:16.141Z",
     "pcgw": {
       "syncedAt": "2026-11-13T02:31:08.630Z",
       "page": "The Binding of Isaac: Rebirth"

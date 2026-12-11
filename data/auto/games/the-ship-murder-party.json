@@ -50,13 +50,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-10",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-10T10:22:31.343Z",
     "pcgw": {
-      "syncedAt": "2026-11-11T01:56:50.268Z",
+      "syncedAt": "2026-12-11T11:41:14.305Z",
       "page": null
     }
   }

@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/206420/",
       "priceNote": "参考价 ¥ 73.98",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 206420,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T10:59:56.424Z",
+    "syncedAt": "2026-12-11T11:34:02.688Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:08.507Z",
       "page": "Saints Row IV"

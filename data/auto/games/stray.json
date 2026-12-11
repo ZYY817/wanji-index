@@ -19,9 +19,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1332010/",
-      "priceNote": "参考价 ¥ 49.00",
+      "priceNote": "参考价 ¥ 98.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1332010,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:01:43.473Z",
+    "syncedAt": "2026-12-11T11:34:51.840Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:27.131Z",
       "page": "Stray"

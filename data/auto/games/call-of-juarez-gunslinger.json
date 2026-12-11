@@ -1,0 +1,91 @@
+{
+  "id": "call-of-juarez-gunslinger",
+  "slug": "call-of-juarez-gunslinger",
+  "name": {
+    "zh": "Call of Juarez: Gunslinger"
+  },
+  "summary": "从金矿的尘土到酒馆的泥土，《Call of Juarez® Gunslinger》是对狂野西部轶事致敬的作品。玩家将扮演一名冷酷无情的赏金猎人，踏上充满暴力元素的史诗级旅程，追捕西部最恶名昭彰的法外之徒。",
+  "summaryEn": "From the dust of a gold mine to the dirt of a saloon, Call of Juarez® Gunslinger is a real homage to the Wild West tales.",
+  "genres": [
+    "action"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/204450/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-11"
+    }
+  ],
+  "steamAppId": 204450,
+  "developers": [
+    "Techland"
+  ],
+  "publishers": [
+    "Techland Publishing"
+  ],
+  "releaseDate": "2013 年 5 月 22 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "Minimum:\nOS *:Windows® XP (SP3) / Windows Vista® (SP2) / Windows® 7 (SP1) / Windows® 8\nProcessor:2 GHz Intel® Core™2 Duo or 2 GHz AMD Athlon™ 64 X2\nMemory:2 GB RAM\nGraphics:512 MB DirectX® 9.0c–compliant\nDirectX®:9.0c\nHard Drive:5 GB HD space\nSound:DirectX 9.0c–compliant\nAdditional:Peripherals Supported: Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)",
+    "recommended": "Recommended:\nOS *:Windows® 7 (SP1)\nProcessor:3 GHz Intel® Core™2 Duo or 3 GHz AMD Athlon™ 64 X2 or better\nMemory:4 GB RAM\nGraphics:1024 MB DirectX 10–compliant or higher\nDirectX®:10\nHard Drive:5 GB HD space\nSound:5.1 surround sound\nAdditional:Peripherals Supported: Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *:Windows® XP (SP3) / Windows Vista® (SP2) / Windows® 7 (SP1) / Windows® 8\nProcessor:2 GHz Intel® Core™2 Duo or 2 GHz AMD Athlon™ 64 X2\nMemory:2 GB RAM\nGraphics:512 MB DirectX® 9.0c–compliant\nDirectX®:9.0c\nHard Drive:5 GB HD space\nSound:DirectX 9.0c–compliant\nAdditional:Peripherals Supported: Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)",
+    "recommended": "Recommended:\nOS *:Windows® 7 (SP1)\nProcessor:3 GHz Intel® Core™2 Duo or 3 GHz AMD Athlon™ 64 X2 or better\nMemory:4 GB RAM\nGraphics:1024 MB DirectX 10–compliant or higher\nDirectX®:10\nHard Drive:5 GB HD space\nSound:5.1 surround sound\nAdditional:Peripherals Supported: Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/204450/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Juarez%3A_Gunslinger"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-11",
+  "createdAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-11T11:37:13.049Z",
+    "pcgw": {
+      "syncedAt": "2026-12-11T11:37:43.066Z",
+      "page": "Call of Juarez: Gunslinger"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\techland\\cojgunslinger\\out\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\techland\\cojgunslinger\\out\\Settings\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Low FPS with CPUs with more than four cores",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Juarez%3A_Gunslinger#Low_FPS_with_CPUs_with_more_than_four_cores",
+      "fixed": true
+    },
+    {
+      "title": "(Steam Version) Refusing to launch with CPUs with more than 10 cores",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Juarez%3A_Gunslinger#(Steam_Version)_Refusing_to_launch_with_CPUs_with_more_than_10_cores",
+      "fixed": true
+    }
+  ]
+}

@@ -1,19 +1,4 @@
 {
-  "auto-epic-alien-isolation-20261119": {
-    "steamAppId": "214490",
-    "genres": [
-      "action"
-    ]
-  },
-  "auto-epic-mark-of-the-deep-f7dc08-20261119": {
-    "steamAppId": "1933370",
-    "zh": "深渊之印",
-    "genres": [
-      "action",
-      "adventure",
-      "indie"
-    ]
-  },
   "auto-epic-strange-antiquities-e37660-20261203": {
     "steamAppId": "2885870",
     "genres": [
@@ -86,6 +71,12 @@
   "auto-f2p-1840": {
     "steamAppId": "1840",
     "genres": []
+  },
+  "auto-f2p-204450": {
+    "steamAppId": "204450",
+    "genres": [
+      "action"
+    ]
   },
   "auto-f2p-211500": {
     "steamAppId": "211500",
@@ -345,6 +336,12 @@
       "action"
     ]
   },
+  "auto-steam-204450-20261211": {
+    "steamAppId": "204450",
+    "genres": [
+      "action"
+    ]
+  },
   "auto-steam-785890-20261030": {
     "steamAppId": "785890",
     "genres": [
@@ -516,6 +513,14 @@
       "action"
     ]
   },
+  "auto-wknd-105600": {
+    "steamAppId": "105600",
+    "genres": [
+      "action",
+      "adventure",
+      "indie"
+    ]
+  },
   "auto-wknd-1056960": {
     "steamAppId": "1056960",
     "genres": [
@@ -532,6 +537,20 @@
     "steamAppId": "1151340",
     "genres": [
       "rpg"
+    ]
+  },
+  "auto-wknd-1172620": {
+    "steamAppId": "1172620",
+    "genres": [
+      "action",
+      "adventure"
+    ]
+  },
+  "auto-wknd-12210": {
+    "steamAppId": "12210",
+    "genres": [
+      "action",
+      "adventure"
     ]
   },
   "auto-wknd-1229490": {
@@ -553,6 +572,13 @@
       "action"
     ]
   },
+  "auto-wknd-1259420": {
+    "steamAppId": "1259420",
+    "genres": [
+      "action",
+      "adventure"
+    ]
+  },
   "auto-wknd-1268750": {
     "steamAppId": "1268750",
     "genres": [
@@ -568,10 +594,29 @@
       "rpg"
     ]
   },
+  "auto-wknd-1527950": {
+    "steamAppId": "1527950",
+    "genres": [
+      "adventure",
+      "indie",
+      "rpg"
+    ]
+  },
+  "auto-wknd-1677110": {
+    "steamAppId": "1677110",
+    "genres": []
+  },
   "auto-wknd-20": {
     "steamAppId": "20",
     "genres": [
       "action"
+    ]
+  },
+  "auto-wknd-206420": {
+    "steamAppId": "206420",
+    "genres": [
+      "action",
+      "adventure"
     ]
   },
   "auto-wknd-212680": {
@@ -580,6 +625,13 @@
       "indie",
       "simulation",
       "strategy"
+    ]
+  },
+  "auto-wknd-21690": {
+    "steamAppId": "21690",
+    "genres": [
+      "action",
+      "adventure"
     ]
   },
   "auto-wknd-2210": {
@@ -594,6 +646,13 @@
       "action",
       "adventure",
       "mmo"
+    ]
+  },
+  "auto-wknd-225540": {
+    "steamAppId": "225540",
+    "genres": [
+      "action",
+      "adventure"
     ]
   },
   "auto-wknd-2590": {
@@ -615,12 +674,35 @@
       "action"
     ]
   },
+  "auto-wknd-3164500": {
+    "steamAppId": "3164500",
+    "genres": [
+      "action",
+      "indie",
+      "simulation"
+    ]
+  },
+  "auto-wknd-361420": {
+    "steamAppId": "361420",
+    "genres": [
+      "adventure",
+      "indie"
+    ]
+  },
   "auto-wknd-393380": {
     "steamAppId": "393380",
     "genres": [
       "action",
       "indie",
       "mmo"
+    ]
+  },
+  "auto-wknd-413150": {
+    "steamAppId": "413150",
+    "genres": [
+      "indie",
+      "rpg",
+      "simulation"
     ]
   },
   "auto-wknd-4139890": {
@@ -661,6 +743,13 @@
     "genres": [
       "indie",
       "strategy"
+    ]
+  },
+  "auto-wknd-8190": {
+    "steamAppId": "8190",
+    "genres": [
+      "action",
+      "adventure"
     ]
   },
   "auto-wknd-883710": {

@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1127400/",
       "priceNote": "参考价 ¥ 37.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1127400,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-03T21:27:36.673Z",
+    "syncedAt": "2026-12-11T11:32:11.657Z",
     "pcgw": {
       "syncedAt": "2026-11-29T02:56:01.430Z",
       "page": "Mindustry"

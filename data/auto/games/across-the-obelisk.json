@@ -24,7 +24,7 @@
       "url": "https://store.steampowered.com/app/1385380/",
       "priceNote": "参考价 ¥ 34.30",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1385380,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:02:58.666Z",
+    "syncedAt": "2026-12-11T11:28:27.330Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:07.217Z",
       "page": "Across the Obelisk"

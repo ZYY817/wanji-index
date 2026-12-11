@@ -22,9 +22,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/108600/",
-      "priceNote": "参考价 ¥ 93.00",
+      "priceNote": "参考价 ¥ 55.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 108600,
@@ -55,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-03T21:28:17.982Z",
+    "syncedAt": "2026-12-11T11:33:27.643Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:04:27.195Z",
       "page": "Project Zomboid"

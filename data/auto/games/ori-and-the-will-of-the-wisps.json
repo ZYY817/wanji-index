@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/1057090/",
       "priceNote": "参考价 ¥ 90.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1057090,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:00:41.743Z",
+    "syncedAt": "2026-12-11T11:32:56.334Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:55.362Z",
       "page": "Ori and the Will of the Wisps"

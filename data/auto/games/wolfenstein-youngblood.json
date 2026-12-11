@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/1056960/",
       "priceNote": "参考价 ¥ 83.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1056960,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:00:38.421Z",
+    "syncedAt": "2026-12-11T11:36:29.239Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:43.946Z",
       "page": "Wolfenstein: Youngblood"

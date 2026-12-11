@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/218230/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 218230,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T10:59:23.159Z",
+    "syncedAt": "2026-12-11T11:33:20.649Z",
     "pcgw": {
       "syncedAt": "2026-11-13T02:31:00.965Z",
       "page": "PlanetSide 2"

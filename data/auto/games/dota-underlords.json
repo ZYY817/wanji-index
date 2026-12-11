@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1046930/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1046930,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T10:58:53.182Z",
+    "syncedAt": "2026-12-11T11:29:43.498Z",
     "pcgw": {
       "syncedAt": "2026-11-13T02:30:48.480Z",
       "page": "Dota Underlords"

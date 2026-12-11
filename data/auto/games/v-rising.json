@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1604030/",
       "priceNote": "参考价 ¥ 108.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1604030,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:02:01.764Z",
+    "syncedAt": "2026-12-11T11:35:47.419Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:40.804Z",
       "page": "V Rising"

@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/219150/",
       "priceNote": "参考价 ¥ 42.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 219150,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:00:09.883Z",
+    "syncedAt": "2026-12-11T11:31:27.081Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:39.765Z",
       "page": "Hotline Miami"

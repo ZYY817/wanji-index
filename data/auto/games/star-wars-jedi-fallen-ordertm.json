@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1172380/",
       "priceNote": "参考价 ¥ 198.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1172380,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:01:03.554Z",
+    "syncedAt": "2026-12-11T11:34:37.947Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:14.510Z",
       "page": "Star Wars Jedi: Fallen Order"

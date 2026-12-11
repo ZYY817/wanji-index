@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/1196590/",
       "priceNote": "参考价 ¥ 49.50",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1196590,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:01:10.169Z",
+    "syncedAt": "2026-12-11T11:33:48.627Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:05.198Z",
       "page": "Resident Evil Village"

@@ -9,6 +9,7 @@
   "genres": [
     "action",
     "indie",
+    "racing",
     "simulation",
     "strategy"
   ],
@@ -20,9 +21,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1167630/",
-      "priceNote": "参考价 ¥ 119.00",
+      "priceNote": "参考价 ¥ 59.50",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1167630,
@@ -53,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:01:00.230Z",
+    "syncedAt": "2026-12-11T11:35:12.712Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:31.648Z",
       "page": "Teardown"

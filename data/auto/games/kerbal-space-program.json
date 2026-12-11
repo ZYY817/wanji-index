@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/220200/",
       "priceNote": "参考价 ¥ 148.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 220200,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:00:13.195Z",
+    "syncedAt": "2026-12-11T11:31:44.278Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:44.493Z",
       "page": "Kerbal Space Program"

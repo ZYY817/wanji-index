@@ -27,7 +27,7 @@
       "url": "https://store.steampowered.com/app/386360/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 386360,
@@ -58,13 +58,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-03T21:28:55.848Z",
+    "syncedAt": "2026-12-11T11:34:27.277Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:05:54.013Z",
       "page": "Smite"

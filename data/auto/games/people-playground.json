@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/1118200/",
       "priceNote": "参考价 ¥ 37.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-11"
     }
   ],
   "steamAppId": 1118200,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-04T11:00:45.088Z",
+    "syncedAt": "2026-12-11T11:33:10.226Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:01.852Z",
       "page": "People Playground"
