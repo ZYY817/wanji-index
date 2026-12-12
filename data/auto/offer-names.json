@@ -224,6 +224,13 @@
       "rpg"
     ]
   },
+  "auto-gp-1482": {
+    "steamAppId": "640890",
+    "genres": [
+      "action",
+      "indie"
+    ]
+  },
   "auto-gp-2204": {
     "steamAppId": "2299730",
     "genres": [
@@ -594,6 +601,12 @@
       "rpg"
     ]
   },
+  "auto-wknd-1446780": {
+    "steamAppId": "1446780",
+    "genres": [
+      "action"
+    ]
+  },
   "auto-wknd-1527950": {
     "steamAppId": "1527950",
     "genres": [
@@ -711,6 +724,12 @@
       "action",
       "adventure",
       "indie"
+    ]
+  },
+  "auto-wknd-4356430": {
+    "steamAppId": "4356430",
+    "genres": [
+      "sports"
     ]
   },
   "auto-wknd-4500": {

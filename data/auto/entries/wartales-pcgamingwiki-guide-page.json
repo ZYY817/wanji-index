@@ -1,0 +1,15 @@
+{
+  "id": "wartales-pcgamingwiki-guide-page",
+  "name": "Wartales 技术资料页",
+  "nameEn": "Wartales on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "wartales",
+  "url": "https://www.pcgamingwiki.com/wiki/Wartales",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

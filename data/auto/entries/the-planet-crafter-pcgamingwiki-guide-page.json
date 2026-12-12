@@ -1,0 +1,15 @@
+{
+  "id": "the-planet-crafter-pcgamingwiki-guide-page",
+  "name": "星球工匠 技术资料页",
+  "nameEn": "The Planet Crafter on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "the-planet-crafter",
+  "url": "https://www.pcgamingwiki.com/wiki/The_Planet_Crafter",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

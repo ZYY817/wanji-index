@@ -1,0 +1,15 @@
+{
+  "id": "astroneer-thunderstore-mod",
+  "name": "ASTRONEER Thunderstore 社区 MOD",
+  "nameEn": "ASTRONEER on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "astroneer",
+  "url": "https://thunderstore.io/c/astroneer/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

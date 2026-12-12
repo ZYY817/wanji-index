@@ -1,0 +1,81 @@
+{
+  "id": "the-planet-crafter",
+  "slug": "the-planet-crafter",
+  "name": {
+    "zh": "星球工匠",
+    "en": "The Planet Crafter"
+  },
+  "summary": "这是一款既可单人玩，也可与多达10名玩家共同探索建造的外星生存开放世界建造游戏。你将收集资源、建设自己的基地、生存并改变荒芜星球的生态系统，让其能供给氧气、提升热量和大气压，打造全新的生物圈，变得适合人类生存。",
+  "summaryEn": "A space survival open world terraforming crafting game, designed for 1 to 10 players.",
+  "genres": [
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1284190/",
+      "priceNote": "参考价 ¥ 44.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "steamAppId": 1284190,
+  "demoAppId": 1754850,
+  "developers": [
+    "Miju Games"
+  ],
+  "publishers": [
+    "Miju Games"
+  ],
+  "releaseDate": "2024 年 4 月 10 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10 - 64-bit\n处理器: 英特尔酷睿双核 2.4GHz 或同等性能\n内存: 4 GB RAM\n显卡: 3GB VRAM\n存储空间: 需要 4 GB 可用空间",
+    "recommended": "推荐配置:\n操作系统: Windows 11 - 64-bit\n处理器: 英特尔 HD 显卡 5000 或以上，需支持 OpenGL\n内存: 8 GB RAM\n显卡: 6GB VRAM\n存储空间: 需要 4 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10 - 64-bit\nProcessor: Intel Core2 Duo 2.4GHz or equivalent\nMemory: 4 GB RAM\nGraphics: 3GB VRAM\nStorage: 4 GB available space",
+    "recommended": "Recommended:\nOS: Windows 11 - 64-bit\nProcessor: Intel HD Graphics 5000 or better, OpenGL Support required\nMemory: 8 GB RAM\nGraphics: 6GB VRAM\nStorage: 4 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1284190/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Planet_Crafter"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-12",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-12T11:47:32.156Z",
+    "pcgw": {
+      "syncedAt": "2026-12-12T11:48:07.668Z",
+      "page": "The Planet Crafter"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\MijuGames\\Planet Crafter\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<HKEY_CURRENT_USER>\\Software\\MijuGames\\Planet Crafter",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

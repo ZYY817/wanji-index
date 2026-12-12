@@ -1,0 +1,15 @@
+{
+  "id": "how-to-fish-thunderstore-mod",
+  "name": "渔力全开 Thunderstore 社区 MOD",
+  "nameEn": "How to Fish on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "how-to-fish",
+  "url": "https://thunderstore.io/c/how-to-fish/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

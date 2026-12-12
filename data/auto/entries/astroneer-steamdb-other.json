@@ -1,0 +1,15 @@
+{
+  "id": "astroneer-steamdb-other",
+  "name": "ASTRONEER 价格与版本史",
+  "nameEn": "ASTRONEER on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "astroneer",
+  "url": "https://steamdb.info/app/361420/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "dumpster-gang",
+  "slug": "dumpster-gang",
+  "name": {
+    "zh": "浣熊模拟器 / Dumpster Gang",
+    "en": "Dumpster Gang"
+  },
+  "summary": "至多4人联机，满城作案！翻垃圾桶、顺零食、薅到就是赚到。沙雕物理全程整活，离谱委托接不停——只要小心被抓。今晚，当一只不讲武德的浣熊吧！",
+  "summaryEn": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players.",
+  "genres": [
+    "action",
+    "casual",
+    "indie",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/2870790/",
+      "priceNote": "参考价 ¥ 29.75",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "steamAppId": 2870790,
+  "demoAppId": 4895870,
+  "developers": [
+    "Coyote House Games"
+  ],
+  "publishers": [
+    "Curve Games"
+  ],
+  "releaseDate": "2026 年 12 月 3 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n处理器: Intel Core i5-4670K (4 * 3400) AMD FX-8350 (4 * 4000)\n内存: 8192 MB RAM\n显卡: GeForce GTX 1050 (2048 MB) Radeon RX 550 (4096 MB)\nDirectX 版本: 12",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n处理器: Intel Core i5-10600K (6 * 4100) AMD Ryzen 5 2600 (6 * 3400)\n内存: 12288 MB RAM\n显卡: GeForce GTX 1660 Ti (6144 MB) Radeon RX 5700 (8192 MB)\nDirectX 版本: 12"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nProcessor: Intel Core i5-4670K (4 * 3400) AMD FX-8350 (4 * 4000)\nMemory: 8192 MB RAM\nGraphics: GeForce GTX 1050 (2048 MB) Radeon RX 550 (4096 MB)\nDirectX: Version 12",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nProcessor: Intel Core i5-10600K (6 * 4100) AMD Ryzen 5 2600 (6 * 3400)\nMemory: 12288 MB RAM\nGraphics: GeForce GTX 1660 Ti (6144 MB) Radeon RX 5700 (8192 MB)\nDirectX: Version 12"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/2870790/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-12",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-12T11:47:49.427Z",
+    "pcgw": {
+      "syncedAt": "2026-12-12T11:48:03.278Z",
+      "page": "Dumpster Gang"
+    }
+  }
+}

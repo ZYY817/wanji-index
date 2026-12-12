@@ -1,0 +1,84 @@
+{
+  "id": "runescape-dragonwilds",
+  "slug": "runescape-dragonwilds",
+  "name": {
+    "zh": "RuneScape: Dragonwilds 符文世界：龙之荒野",
+    "en": "RuneScape: Dragonwilds"
+  },
+  "summary": "在《符文世界》被遗忘的大陆——烬落之地，龙族已然苏醒。在这款多人合作生存冒险游戏中，收集资源、建造家园、修炼技能、打造道具。唯有精通生存之道、揭开远古秘辛，才有资格直面凶残的龙之女王。",
+  "summaryEn": "On RuneScape's forgotten continent of Ashenfall, dragons have awoken.",
+  "genres": [
+    "action",
+    "adventure",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1374490/",
+      "priceNote": "参考价 ¥ 82.60",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "steamAppId": 1374490,
+  "developers": [
+    "Jagex Ltd"
+  ],
+  "publishers": [
+    "Jagex Ltd",
+    "H2 Interactive Co., Ltd.",
+    "Graph"
+  ],
+  "releaseDate": "2026 年 9 月 15 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel Core i3-8100或AMD Ryzen 5 1600\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 1060（6GB）、AMD Radeon RX 5600XT或Intel Arc A750（8GB）\nDirectX 版本: 12\n存储空间: 需要 50 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel core i5-10600或AMD Ryzen 5 3600\n内存: 16 GB RAM\n显卡: NVIDIA GeForce RTX 2070, 6GB或AMD Radeon RX 5700 XT, 8GB\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 50 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel Core i3-8100 or AMD Ryzen 5 1600\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 1060, 6GB, AMD Radeon RX 5600XT or Intel Arc A750, 8GB\nDirectX: Version 12\nStorage: 50 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel core i5-10600 or AMD Ryzen 5 3600\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce RTX 2070, 6GB or AMD Radeon RX 5700 XT, 8GB\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 50 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1374490/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/RuneScape%3A_Dragonwilds"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-12",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-12T11:47:35.650Z",
+    "pcgw": {
+      "syncedAt": "2026-12-12T11:48:06.139Z",
+      "page": "RuneScape: Dragonwilds"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\RSDragonwilds\\Saved",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\RSDragonwilds\\Saved\\Config\\Windows",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ark-survival-ascended-pcgamingwiki-guide-page",
+  "name": "方舟: 生存飞升 技术资料页",
+  "nameEn": "ARK: Survival Ascended on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "ark-survival-ascended",
+  "url": "https://www.pcgamingwiki.com/wiki/ARK%3A_Survival_Ascended",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

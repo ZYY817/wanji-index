@@ -1,0 +1,83 @@
+{
+  "id": "how-to-fish",
+  "slug": "how-to-fish",
+  "name": {
+    "zh": "渔力全开",
+    "en": "How to Fish"
+  },
+  "summary": "《How to Fish》（渔力全开）是一款物力交互的钓鱼模拟游戏，支持 1 至 4 名玩家。喝着酒，驾着船，你突然撞上了一座小岛。为了能安全回家，你必须学会​​钓鱼。",
+  "summaryEn": "A 1-4 player physics based fishing simulator. While drinking and boating you suddenly crash into a small island.",
+  "genres": [
+    "action",
+    "casual",
+    "indie",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/4001890/",
+      "priceNote": "参考价 ¥ 20.46",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "steamAppId": 4001890,
+  "developers": [
+    "Dazed Games"
+  ],
+  "publishers": [
+    "Dazed Games"
+  ],
+  "releaseDate": "2026 年 8 月 20 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10+\n处理器: Intel Core i5-5257U, AMD Ryzen 3 1200 or equivalent\n内存: 8 GB RAM\n显卡: GeForce GTX 1050, AMD RX 460 or equivalent\n网络: 宽带互联网连接\n存储空间: 需要 1 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10+\nProcessor: Intel Core i5-5257U, AMD Ryzen 3 1200 or equivalent\nMemory: 8 GB RAM\nGraphics: GeForce GTX 1050, AMD RX 460 or equivalent\nNetwork: Broadband Internet connection\nStorage: 1 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/4001890/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/How_to_Fish"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-12",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-12T11:47:56.323Z",
+    "pcgw": {
+      "syncedAt": "2026-12-12T11:48:04.731Z",
+      "page": "How to Fish"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves\\*.txt",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Dazed Games\\How to Fish\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

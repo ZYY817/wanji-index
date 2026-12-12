@@ -1,0 +1,15 @@
+{
+  "id": "wartales-nexus-mods-mod",
+  "name": "Wartales Nexus Mods 专区",
+  "nameEn": "Wartales on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "wartales",
+  "url": "https://www.nexusmods.com/wartales",
+  "note": "Nexus 上的 MOD 专区，共 126 个 MOD",
+  "noteEn": "Nexus Mods hub with 126 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

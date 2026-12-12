@@ -1,0 +1,65 @@
+{
+  "id": "tom-clancys-the-division-2",
+  "slug": "tom-clancys-the-division-2",
+  "name": {
+    "zh": "全境封锁2",
+    "en": "Tom Clancy’s The Division 2"
+  },
+  "summary": "在这个开放世界战术射击游戏中，加入国土战略局。投入紧张刺激的掩体战斗，与好友并肩作战，打造你的终极特工，拯救华盛顿特区。",
+  "summaryEn": "Join The Division in this open world tactical shooter. Engage in intense cover-based combat, team up with friends, and build your ultimate a…",
+  "genres": [
+    "action",
+    "adventure",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/2221490/",
+      "priceNote": "参考价 ¥ 32.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "steamAppId": 2221490,
+  "demoAppId": 3834150,
+  "developers": [
+    "Ubisoft"
+  ],
+  "publishers": [
+    "Ubisoft"
+  ],
+  "releaseDate": "2023 年 1 月 12 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Originally released for Windows 7, the game can be played on Windows 10 and Windows 11 OS\n处理器: AMD FX 6350, Intel Core i5-2500K, or better (SSE 4.2 and AVX support required)\n内存: 8 GB RAM\n显卡: AMD R9 280X (3 GB), NVIDIA GeForce GTX 780 (3 GB with Shader Model 5.0+), or better\nDirectX 版本: 11\n存储空间: 需要 77 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统 *: Originally released for Windows 7, the game can be played on Windows 10 and Windows 11 OS\n处理器: AMD Ryzen 5 1500x, Intel Core i7-4790, or better (SSE 4.2 and AVX support required)\n内存: 8 GB RAM\n显卡: AMD RX 480 (4 GB), NVIDIA GeForce GTX 970 (4 GB with Shader Model 6.0+), or better\nDirectX 版本: 12\n存储空间: 需要 77 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Originally released for Windows 7, the game can be played on Windows 10 and Windows 11 OS\nProcessor: AMD FX 6350, Intel Core i5-2500K, or better (SSE 4.2 and AVX support required)\nMemory: 8 GB RAM\nGraphics: AMD R9 280X (3 GB), NVIDIA GeForce GTX 780 (3 GB with Shader Model 5.0+), or better\nDirectX: Version 11\nStorage: 77 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS *: Originally released for Windows 7, the game can be played on Windows 10 and Windows 11 OS\nProcessor: AMD Ryzen 5 1500x, Intel Core i7-4790, or better (SSE 4.2 and AVX support required)\nMemory: 8 GB RAM\nGraphics: AMD RX 480 (4 GB), NVIDIA GeForce GTX 970 (4 GB with Shader Model 6.0+), or better\nDirectX: Version 12\nStorage: 77 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/2221490/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-12",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-12T11:47:42.556Z",
+    "pcgw": {
+      "syncedAt": "2026-12-12T11:48:10.365Z",
+      "page": null
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dumpster-gang-steamdb-other",
+  "name": "浣熊模拟器 / Dumpster Gang 价格与版本史",
+  "nameEn": "Dumpster Gang on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "dumpster-gang",
+  "url": "https://steamdb.info/app/2870790/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

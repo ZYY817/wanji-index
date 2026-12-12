@@ -4,13 +4,13 @@
   "type": "permanent",
   "platform": "steam",
   "url": "https://store.steampowered.com/app/204450/",
-  "claimNote": "免费开玩 · Steam 在玩人数前 100",
-  "claimNoteEn": "Free to play · in Steam’s top 100 by players",
+  "claimNote": "免费开玩",
+  "claimNoteEn": "Free to play",
   "steamAppId": "204450",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "linkHealth": "ok",
-  "note": "来自 Steam 官方「当前最多人玩」榜单，自动更新；游戏内可能有付费内容",
+  "note": "来自站内目录收录游戏的商店页信息（含付费转免费），自动更新；游戏内可能有付费内容",
   "createdAt": "2026-12-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "publishStatus": "published"
 }

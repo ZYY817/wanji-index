@@ -1,0 +1,15 @@
+{
+  "id": "the-planet-crafter-steamdb-other",
+  "name": "星球工匠 价格与版本史",
+  "nameEn": "The Planet Crafter on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "the-planet-crafter",
+  "url": "https://steamdb.info/app/1284190/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

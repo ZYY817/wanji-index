@@ -1,0 +1,15 @@
+{
+  "id": "astroneer-nexus-mods-mod",
+  "name": "ASTRONEER Nexus Mods 专区",
+  "nameEn": "ASTRONEER on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "astroneer",
+  "url": "https://www.nexusmods.com/astroneer",
+  "note": "Nexus 上的 MOD 专区，共 179 个 MOD",
+  "noteEn": "Nexus Mods hub with 179 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-12",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

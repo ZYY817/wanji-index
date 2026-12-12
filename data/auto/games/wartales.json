@@ -1,0 +1,75 @@
+{
+  "id": "wartales",
+  "slug": "wartales",
+  "name": {
+    "zh": "Wartales"
+  },
+  "summary": "《Wartales》是一款开放世界 RPG 游戏，你将带领一群雇佣兵在浩大的中世纪宇宙中进行探索，寻觅财富。探索世界，招募同伴，领取赏金，揭开先民之墓的秘密！",
+  "summaryEn": "Wartales is an open world RPG in which you lead a group of mercenaries in their search for wealth across a massive medieval universe.",
+  "genres": [
+    "adventure",
+    "indie",
+    "rpg",
+    "strategy"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1527950/",
+      "priceNote": "参考价 ¥ 48.16",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "steamAppId": 1527950,
+  "developers": [
+    "Shiro Games"
+  ],
+  "publishers": [
+    "Shiro Games"
+  ],
+  "releaseDate": "2023 年 4 月 12 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7 64bit\n处理器: Intel Core i5 2.5 GHz / AMD Ryzen 5\n内存: 8 GB RAM\n显卡: NVidia GTX 1050 / AMD RX550\nDirectX 版本: 10\n存储空间: 需要 30 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64bit\n处理器: Intel Core i7 2.8 GHz / AMD Ryzen 7\n内存: 16 GB RAM\n显卡: NVidia GTX 1080 / AMD RX 5600\nDirectX 版本: 10\n存储空间: 需要 30 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Windows 7 64bit\nProcessor: Intel Core i5 2.5 GHz / AMD Ryzen 5\nMemory: 8 GB RAM\nGraphics: NVidia GTX 1050 / AMD RX550\nDirectX: Version 10\nStorage: 30 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64bit\nProcessor: Intel Core i7 2.8 GHz / AMD Ryzen 7\nMemory: 16 GB RAM\nGraphics: NVidia GTX 1080 / AMD RX 5600\nDirectX: Version 10\nStorage: 30 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1527950/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Wartales"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-12",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-12T11:47:39.132Z",
+    "pcgw": {
+      "syncedAt": "2026-12-12T11:48:11.744Z",
+      "page": "Wartales"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\save",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "ark-survival-ascended",
+  "slug": "ark-survival-ascended",
+  "name": {
+    "zh": "方舟: 生存飞升",
+    "en": "ARK: Survival Ascended"
+  },
+  "summary": "《方舟》采用虚幻引擎 5 重新设计，并融入了下一代电子游戏技术！组建一个部落, 驯养和繁殖数百种恐龙和其他原始生物，探索、制作、建造，并一路进发至食物链的顶端. 快来加入这场新的冒险吧!",
+  "summaryEn": "ARK is reimagined from the ground-up into the next-generation of video game technology with Unreal Engine 5! Form a tribe, tame & breed hund…",
+  "genres": [
+    "action",
+    "adventure",
+    "indie",
+    "mmo",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/2399830/",
+      "priceNote": "参考价 ¥ 62.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-12"
+    }
+  ],
+  "steamAppId": 2399830,
+  "developers": [
+    "Studio Wildcard",
+    "Grove Street Games",
+    "Instinct Games"
+  ],
+  "publishers": [
+    "Studio Wildcard",
+    "Snail Games USA"
+  ],
+  "releaseDate": "2023 年 10 月 25 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10/11 with updates\n处理器: AMD Ryzen 5 2600X, Intel Core i7-6800K\n内存: 16 GB RAM\n显卡: AMD Radeon RX 5600 XT, NVIDIA GeForce 1080\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 180 GB 可用空间\n附注事项: SSD Required",
+    "recommended": "推荐配置:\n操作系统: Windows 10/11 with updates\n处理器: AMD Ryzen 5 3600X, Intel i5-10600K\n内存: 32 GB RAM\n显卡: AMD Radeon RX 6800, NVIDIA GeForce RTX 3080\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 180 GB 可用空间\n附注事项: SSD Required"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10/11 with updates\nProcessor: AMD Ryzen 5 2600X, Intel Core i7-6800K\nMemory: 16 GB RAM\nGraphics: AMD Radeon RX 5600 XT, NVIDIA GeForce 1080\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 180 GB available space\nAdditional Notes: SSD Required",
+    "recommended": "Recommended:\nOS: Windows 10/11 with updates\nProcessor: AMD Ryzen 5 3600X, Intel i5-10600K\nMemory: 32 GB RAM\nGraphics: AMD Radeon RX 6800, NVIDIA GeForce RTX 3080\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 180 GB available space\nAdditional Notes: SSD Required"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/2399830/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/ARK%3A_Survival_Ascended"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-12",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-12T11:47:46.000Z",
+    "pcgw": {
+      "syncedAt": "2026-12-12T11:47:57.873Z",
+      "page": "ARK: Survival Ascended"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\ShooterGame\\Saved\\SavedArksLocal\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\ShooterGame\\Saved\\Config\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}
