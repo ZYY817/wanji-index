@@ -48,13 +48,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-11",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-13",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-11T11:36:04.928Z",
     "pcgw": {
-      "syncedAt": "2026-11-13T02:31:10.053Z",
+      "syncedAt": "2026-12-13T09:32:48.298Z",
       "page": "War Robots"
     }
   }

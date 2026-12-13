@@ -1,0 +1,83 @@
+{
+  "id": "remnant-ii",
+  "slug": "remnant-ii",
+  "name": {
+    "zh": "遗迹2",
+    "en": "REMNANT II"
+  },
+  "summary": "《Remnant II®》是畅销游戏《Remnant: From the Ashes》的续作。在本作中，人类幸存者将再次深陷可怕的世界，对抗新的邪恶怪物和神一般的敌人头目。",
+  "summaryEn": "REMNANT II® pits survivors of humanity against new deadly creatures and god-like bosses across terrifying worlds.",
+  "genres": [
+    "action",
+    "adventure",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1282100/",
+      "priceNote": "参考价 ¥ 24.50",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-13"
+    }
+  ],
+  "steamAppId": 1282100,
+  "developers": [
+    "Gunfire Games"
+  ],
+  "publishers": [
+    "Arc Games",
+    "THQ Nordic"
+  ],
+  "releaseDate": "2023 年 7 月 25 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Win 10\n处理器: Intel Core i5-7600 / AMD Ryzen 5 2600\n内存: 16 GB RAM\n显卡: GeForce GTX 1650 / AMD Radeon RX 590\n存储空间: 需要 80 GB 可用空间",
+    "recommended": "推荐配置:\n操作系统: Win 10\n处理器: Intel i5-10600k / AMD R5 3600\n内存: 16 GB RAM\n显卡: GeForce RTX 2060 / AMD Radeon RX 5700\n存储空间: 需要 80 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Win 10\nProcessor: Intel Core i5-7600 / AMD Ryzen 5 2600\nMemory: 16 GB RAM\nGraphics: GeForce GTX 1650 / AMD Radeon RX 590\nStorage: 80 GB available space",
+    "recommended": "Recommended:\nOS: Win 10\nProcessor: Intel i5-10600k / AMD R5 3600\nMemory: 16 GB RAM\nGraphics: GeForce RTX 2060 / AMD Radeon RX 5700\nStorage: 80 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1282100/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Remnant_II"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-13",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-13T09:32:12.789Z",
+    "pcgw": {
+      "syncedAt": "2026-12-13T09:32:39.942Z",
+      "page": "Remnant II"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Saved Games\\Remnant2\\Steam\\<用户 ID>\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Remnant2\\Saved\\Config\\Windows\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

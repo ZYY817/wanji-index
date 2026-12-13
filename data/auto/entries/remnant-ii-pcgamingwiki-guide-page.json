@@ -1,0 +1,15 @@
+{
+  "id": "remnant-ii-pcgamingwiki-guide-page",
+  "name": "遗迹2 技术资料页",
+  "nameEn": "REMNANT II on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "remnant-ii",
+  "url": "https://www.pcgamingwiki.com/wiki/Remnant_II",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-13",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

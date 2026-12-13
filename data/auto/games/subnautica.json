@@ -55,13 +55,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-11",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-13",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-11T11:34:58.838Z",
     "pcgw": {
-      "syncedAt": "2026-11-13T02:31:07.154Z",
+      "syncedAt": "2026-12-13T09:32:45.348Z",
       "page": "Subnautica"
     }
   },

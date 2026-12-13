@@ -54,13 +54,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-11",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-13",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-11T11:33:13.656Z",
     "pcgw": {
-      "syncedAt": "2026-11-13T02:30:59.532Z",
+      "syncedAt": "2026-12-13T09:32:34.584Z",
       "page": "Phantom Blade Zero"
     }
   },
@@ -79,7 +79,7 @@
     },
     {
       "os": "windows",
-      "path": "<游戏安装目录>\\ProjectPBZ\\Saved\\",
+      "path": "<游戏安装目录>\\ProjectPBZ\\Saved\\*.sav",
       "note": "来源：PCGamingWiki"
     }
   ]

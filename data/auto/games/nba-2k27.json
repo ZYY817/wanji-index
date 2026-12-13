@@ -1,0 +1,72 @@
+{
+  "id": "nba-2k27",
+  "slug": "nba-2k27",
+  "name": {
+    "zh": "NBA 2K27"
+  },
+  "summary": "在《NBA 2K27》中，拼搏永不停歇，奔跑永无止境。 在 MyCAREER（辉煌生涯）、MyTEAM（梦幻球队）和 MyNBA（篮球联盟）模式中全天候追逐伟大，让你的篮球梦想照进现实。",
+  "summaryEn": "The hustle doesn’t stop and the run never ends in NBA 2K27. Chase greatness around the clock in MyCAREER, MyTEAM, and MyNBA, and make your h…",
+  "genres": [
+    "sports"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/4356430/",
+      "priceNote": "参考价 ¥ 184.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-13"
+    }
+  ],
+  "steamAppId": 4356430,
+  "developers": [
+    "Visual Concepts"
+  ],
+  "publishers": [
+    "2K"
+  ],
+  "releaseDate": "2026 年 9 月 3 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-Bit (latest update)\n处理器: Intel® Core™ i5-9400 or AMD Ryzen™ 5 1400\n内存: 8 GB RAM\n显卡: NVIDIA® GeForce® GTX 1060 5 GB or AMD Radeon™ RX 5500 XT 4 GB or Intel® Arc™ A580\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 110 GB 可用空间\n附注事项: SSD Required. Dual-analog Gamepad recommended. Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include DirectX and Visual C++ Redistributable 2019. In order to play NBA 2K27 on PC, you need a processor capable of supporting AVX2 and a graphics card capable of supporting DirectX feature level 12.0.",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 11 64-Bit (latest update)\n处理器: Intel® Core™ i5-10600 or AMD Ryzen™ 5 3600X\n内存: 16 GB RAM\n显卡: NVIDIA® GeForce® RTX 2070 8 GB or AMD Radeon™ RX 5700 8 GB or Intel® Arc™ A770\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 110 GB 可用空间\n附注事项: SSD Required. Dual-analog Gamepad recommended. Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include DirectX and Visual C++ Redistributable 2019. In order to play NBA 2K27 on PC, you need a processor capable of supporting AVX2 and a graphics card capable of supporting DirectX feature level 12.0."
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-Bit (latest update)\nProcessor: Intel® Core™ i5-9400 or AMD Ryzen™ 5 1400\nMemory: 8 GB RAM\nGraphics: NVIDIA® GeForce® GTX 1060 5 GB or AMD Radeon™ RX 5500 XT 4 GB or Intel® Arc™ A580\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 110 GB available space\nAdditional Notes: SSD Required. Dual-analog Gamepad recommended. Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include DirectX and Visual C++ Redistributable 2019. In order to play NBA 2K27 on PC, you need a processor capable of supporting AVX2 and a graphics card capable of supporting DirectX feature level 12.0.",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 11 64-Bit (latest update)\nProcessor: Intel® Core™ i5-10600 or AMD Ryzen™ 5 3600X\nMemory: 16 GB RAM\nGraphics: NVIDIA® GeForce® RTX 2070 8 GB or AMD Radeon™ RX 5700 8 GB or Intel® Arc™ A770\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 110 GB available space\nAdditional Notes: SSD Required. Dual-analog Gamepad recommended. Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include DirectX and Visual C++ Redistributable 2019. In order to play NBA 2K27 on PC, you need a processor capable of supporting AVX2 and a graphics card capable of supporting DirectX feature level 12.0."
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/4356430/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/NBA_2K27"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-13",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-13T09:32:16.210Z",
+    "pcgw": {
+      "syncedAt": "2026-12-13T09:32:31.747Z",
+      "page": "NBA 2K27"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\2K Sports\\NBA 2K27\\VideoSettings.cfg",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

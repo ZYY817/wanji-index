@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/391540/",
       "priceNote": "参考价 ¥ 7.20",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-13"
     }
   ],
   "steamAppId": 391540,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-13",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-13",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-06T03:07:39.482Z",
+    "syncedAt": "2026-12-13T09:31:47.249Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:53.461Z",
       "page": "Undertale"

@@ -1,0 +1,15 @@
+{
+  "id": "remnant-ii-nexus-mods-mod",
+  "name": "遗迹2 Nexus Mods 专区",
+  "nameEn": "REMNANT II on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "remnant-ii",
+  "url": "https://www.nexusmods.com/remnant2",
+  "note": "Nexus 上的 MOD 专区，共 196 个 MOD",
+  "noteEn": "Nexus Mods hub with 196 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-13",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

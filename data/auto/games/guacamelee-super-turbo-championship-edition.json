@@ -56,13 +56,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-11",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-13",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-11T11:30:49.106Z",
     "pcgw": {
-      "syncedAt": "2026-11-13T02:30:55.276Z",
+      "syncedAt": "2026-12-13T09:32:28.929Z",
       "page": "Guacamelee! Super Turbo Championship Edition"
     }
   },
