@@ -54,13 +54,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-13",
   "createdAt": "2026-11-14",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-13T09:31:26.587Z",
     "pcgw": {
-      "syncedAt": "2026-11-14T02:08:56.016Z",
+      "syncedAt": "2026-12-14T09:57:40.432Z",
       "page": "It Takes Two"
     }
   },

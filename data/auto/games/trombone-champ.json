@@ -1,0 +1,81 @@
+{
+  "id": "trombone-champ",
+  "slug": "trombone-champ",
+  "name": {
+    "zh": "Trombone Champ"
+  },
+  "summary": "Honk, blow, & toot your way through over 60 songs, collect all 50 unique Tromboner Cards, and uncover the mysteries of the Trombiverse.",
+  "summaryEn": "Honk, blow, & toot your way through over 60 songs, collect all 50 unique Tromboner Cards, and uncover the mysteries of the Trombiverse.",
+  "genres": [
+    "casual",
+    "indie"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1059990/",
+      "priceNote": "参考价 ¥ 50.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1059990,
+  "developers": [
+    "Holy Wow Studios LLC"
+  ],
+  "publishers": [
+    "Holy Wow Studios LLC"
+  ],
+  "releaseDate": "2022 年 9 月 15 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows 7\n处理器: Intel 3rd generation Core (ie. Core i7-3770) or higher\n内存: 2 GB RAM\n显卡: Intel HD 4000 or higher\n存储空间: 需要 723 MB 可用空间\n声卡: Integrated",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows 7\nProcessor: Intel 3rd generation Core (ie. Core i7-3770) or higher\nMemory: 2 GB RAM\nGraphics: Intel HD 4000 or higher\nStorage: 723 MB available space\nSound Card: Integrated",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1059990/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Trombone_Champ"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:44.498Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:58:02.232Z",
+      "page": "Trombone Champ"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Holy Wow\\TromboneChamp\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Holy Wow\\TromboneChamp\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

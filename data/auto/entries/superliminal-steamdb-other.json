@@ -1,0 +1,15 @@
+{
+  "id": "superliminal-steamdb-other",
+  "name": "超阈限空间 Superliminal 价格与版本史",
+  "nameEn": "Superliminal on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "superliminal",
+  "url": "https://steamdb.info/app/1049410/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "jump-king",
+  "slug": "jump-king",
+  "name": {
+    "zh": "Jump King"
+  },
+  "summary": "跳王平台高且险，为寻辣妹力争先。挑战勇者请小心，一失足成千古恨！",
+  "summaryEn": "Take up the challenge and face true high-stakes platforming in Jump King! Struggle upwards in search of the Smoking Hot Babe of legend, but …",
+  "genres": [
+    "action",
+    "adventure",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1061090/",
+      "priceNote": "参考价 ¥ 10.78",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1061090,
+  "developers": [
+    "Nexile"
+  ],
+  "publishers": [
+    "Nexile"
+  ],
+  "releaseDate": "2019 年 5 月 3 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows 7\n处理器: Dual Core 2.4 GhZ\n内存: 2 GB RAM\n存储空间: 需要 1700 MB 可用空间",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows 7\nProcessor: Dual Core 2.4 GhZ\nMemory: 2 GB RAM\nStorage: 1700 MB available space",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1061090/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Jump_King"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:47.870Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:41.953Z",
+      "page": "Jump King"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\Content\\Saves\\",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\Content\\SavesPerma\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

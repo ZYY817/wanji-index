@@ -1,0 +1,15 @@
+{
+  "id": "farthest-frontier-steam-mod",
+  "name": "Farthest Frontier 创意工坊",
+  "nameEn": "Farthest Frontier Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "farthest-frontier",
+  "url": "https://steamcommunity.com/app/1044720/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

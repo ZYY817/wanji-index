@@ -1,0 +1,81 @@
+{
+  "id": "metal-hellsinger",
+  "slug": "metal-hellsinger",
+  "name": {
+    "zh": "Metal: Hellsinger"
+  },
+  "summary": "跟随金属乐节奏杀戮，穿越八个地狱，展开一场地狱复仇之旅。让他们在节拍中颤抖吧。《Metal: Hellsinger》是一款基于节奏展开的第一人称射击游戏，这里充斥着恶魔、超赞的武器和重金属乐。",
+  "summaryEn": "Slay to the rhythm of metal and vengeance on an infernal journey through the eight Hells. Make them fear the beat.",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1061910/",
+      "priceNote": "参考价 ¥ 109.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1061910,
+  "demoAppId": 1952410,
+  "developers": [
+    "The Outsiders"
+  ],
+  "publishers": [
+    "Funcom"
+  ],
+  "releaseDate": "2022 年 9 月 15 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel® Core™ i5-3450 / AMD equivalent\n内存: 8 GB RAM\n显卡: NVIDIA® GeForce® GTX 1050 / AMD Radeon™ RX 550\nDirectX 版本: 11\n存储空间: 需要 12 GB 可用空间\n附注事项: 30 FPS in 1080p",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel® Core™ i7-6700K / AMD Ryzen™ 5 1500X\n内存: 8 GB RAM\n显卡: NVIDIA® GeForce® GTX 1060 / AMD Radeon™ RX 5700\nDirectX 版本: 11\n存储空间: 需要 15 GB 可用空间\n附注事项: 60 FPS in 1080p"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel® Core™ i5-3450 / AMD equivalent\nMemory: 8 GB RAM\nGraphics: NVIDIA® GeForce® GTX 1050 / AMD Radeon™ RX 550\nDirectX: Version 11\nStorage: 12 GB available space\nAdditional Notes: 30 FPS in 1080p",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel® Core™ i7-6700K / AMD Ryzen™ 5 1500X\nMemory: 8 GB RAM\nGraphics: NVIDIA® GeForce® GTX 1060 / AMD Radeon™ RX 5700\nDirectX: Version 11\nStorage: 15 GB available space\nAdditional Notes: 60 FPS in 1080p"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1061910/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Metal%3A_Hellsinger"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:51.317Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:43.473Z",
+      "page": "Metal: Hellsinger"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\TheOutsiders\\Metal\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\SOFTWARE\\TheOutsiders\\Metal",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

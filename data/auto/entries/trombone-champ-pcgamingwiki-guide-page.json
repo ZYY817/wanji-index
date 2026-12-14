@@ -1,0 +1,15 @@
+{
+  "id": "trombone-champ-pcgamingwiki-guide-page",
+  "name": "Trombone Champ 技术资料页",
+  "nameEn": "Trombone Champ on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "trombone-champ",
+  "url": "https://www.pcgamingwiki.com/wiki/Trombone_Champ",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

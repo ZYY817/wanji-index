@@ -1,0 +1,15 @@
+{
+  "id": "metal-hellsinger-pcgamingwiki-guide-page",
+  "name": "Metal: Hellsinger 技术资料页",
+  "nameEn": "Metal: Hellsinger on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "metal-hellsinger",
+  "url": "https://www.pcgamingwiki.com/wiki/Metal%3A_Hellsinger",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

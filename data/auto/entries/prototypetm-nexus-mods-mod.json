@@ -1,0 +1,15 @@
+{
+  "id": "prototypetm-nexus-mods-mod",
+  "name": "Prototype Nexus Mods 专区",
+  "nameEn": "Prototype on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "prototypetm",
+  "url": "https://www.nexusmods.com/prototype",
+  "note": "Nexus 上的 MOD 专区，共 97 个 MOD",
+  "noteEn": "Nexus Mods hub with 97 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

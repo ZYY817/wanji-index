@@ -1,0 +1,15 @@
+{
+  "id": "tactical-breach-wizards-pcgamingwiki-guide-page",
+  "name": "Tactical Breach Wizards 技术资料页",
+  "nameEn": "Tactical Breach Wizards on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "tactical-breach-wizards",
+  "url": "https://www.pcgamingwiki.com/wiki/Tactical_Breach_Wizards",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

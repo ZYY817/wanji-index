@@ -1,0 +1,83 @@
+{
+  "id": "tactical-breach-wizards",
+  "slug": "tactical-breach-wizards",
+  "name": {
+    "zh": "Tactical Breach Wizards"
+  },
+  "summary": "In Tactical Breach Wizards, you lead a team of renegade wizards in kevlar through turn-based battles to unravel a modern conspiracy plot.",
+  "summaryEn": "In Tactical Breach Wizards, you lead a team of renegade wizards in kevlar through turn-based battles to unravel a modern conspiracy plot.",
+  "genres": [
+    "adventure",
+    "indie",
+    "rpg",
+    "strategy"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1043810/",
+      "priceNote": "参考价 ¥ 76.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1043810,
+  "demoAppId": 2998000,
+  "developers": [
+    "Suspicious Developments"
+  ],
+  "publishers": [
+    "Suspicious Developments"
+  ],
+  "releaseDate": "2024 年 8 月 22 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows 7\n处理器: Intel Core 2 Duo E4700 2.6 GHz or AMD Phenom 9950 Quad Core 2.6 GHz\n内存: 8 GB RAM\n显卡: 1GB ATI Radeon HD 5770, 1GB NVIDIA GeForce GTX 460 or better\nDirectX 版本: 11\n存储空间: 需要 3 GB 可用空间",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows 7\nProcessor: Intel Core 2 Duo E4700 2.6 GHz or AMD Phenom 9950 Quad Core 2.6 GHz\nMemory: 8 GB RAM\nGraphics: 1GB ATI Radeon HD 5770, 1GB NVIDIA GeForce GTX 460 or better\nDirectX: Version 11\nStorage: 3 GB available space",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1043810/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Tactical_Breach_Wizards"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:25.970Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:57.643Z",
+      "page": "Tactical Breach Wizards"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Suspicious Developments\\Tactical Breach Wizards",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Suspicious Developments\\Tactical Breach Wizards\\SaveData\\Options.txt",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "age-of-empires-definitive-edition",
+  "slug": "age-of-empires-definitive-edition",
+  "name": {
+    "zh": "Age of Empires: Definitive Edition"
+  },
+  "summary": "出自二十年前的经典即时战略游戏《帝国时代》回归，将为您带来现代化游戏内容、全新 4K 视觉效果、能和八位玩家进行多人游戏对战以及其他许多全新功能。欢迎重返历史荣光。",
+  "summaryEn": "Age of Empires, the pivotal real-time strategy game that launched a 20-year legacy returns with modernized gameplay, all-new 4K visuals, 8-p…",
+  "genres": [
+    "strategy"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1017900/",
+      "priceNote": "参考价 ¥ 71.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1017900,
+  "developers": [
+    "World's Edge",
+    "Forgotten Empires",
+    "Tantalus"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releaseDate": "2019 年 8 月 19 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64bit\n处理器: 1.8 Ghz+ Dual Core or greater i5 or AMD equivalent\n内存: 4 GB RAM\n显卡: DirectX 11.0 compatible card with Direct3D Feature Level 11_0 or higher support and 1GB of free memory - Intel: HD 4000 (Ivy Bridge CPU)or better GPU - nVidia: GT 430 or better desktop GPU, or GT 425M or better mobile GPU - AMD: Radeon HD 5500 or better Desktop GPU, or Mobility Radeon 5650 or better mobile GPU\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 20 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64bit\n处理器: 2.4 Ghz i5 or greater (4 HW threads)\n内存: 16 GB RAM\n显卡: Nvidia GTX 650; AMD HD 5850\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 20 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64bit\nProcessor: 1.8 Ghz+ Dual Core or greater i5 or AMD equivalent\nMemory: 4 GB RAM\nGraphics: DirectX 11.0 compatible card with Direct3D Feature Level 11_0 or higher support and 1GB of free memory - Intel: HD 4000 (Ivy Bridge CPU)or better GPU - nVidia: GT 430 or better desktop GPU, or GT 425M or better mobile GPU - AMD: Radeon HD 5500 or better Desktop GPU, or Mobility Radeon 5650 or better mobile GPU\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 20 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64bit\nProcessor: 2.4 Ghz i5 or greater (4 HW threads)\nMemory: 16 GB RAM\nGraphics: Nvidia GTX 650; AMD HD 5850\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 20 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1017900/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:05.729Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:27.029Z",
+      "page": "Age of Empires: Definitive Edition"
+    }
+  }
+}

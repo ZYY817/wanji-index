@@ -1,0 +1,15 @@
+{
+  "id": "war-selection-pcgamingwiki-guide-page",
+  "name": "War Selection 技术资料页",
+  "nameEn": "War Selection on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "war-selection",
+  "url": "https://www.pcgamingwiki.com/wiki/War_Selection",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

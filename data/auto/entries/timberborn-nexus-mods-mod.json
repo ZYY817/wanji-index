@@ -1,0 +1,15 @@
+{
+  "id": "timberborn-nexus-mods-mod",
+  "name": "海狸浮生记 Timberborn Nexus Mods 专区",
+  "nameEn": "Timberborn on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "timberborn",
+  "url": "https://www.nexusmods.com/timberborn",
+  "note": "Nexus 上的 MOD 专区，共 29 个 MOD",
+  "noteEn": "Nexus Mods hub with 29 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

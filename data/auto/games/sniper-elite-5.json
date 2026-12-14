@@ -1,0 +1,81 @@
+{
+  "id": "sniper-elite-5",
+  "slug": "sniper-elite-5",
+  "name": {
+    "zh": "狙击精英5",
+    "en": "Sniper Elite 5"
+  },
+  "summary": "屡获殊荣的《狙击精英》系列游戏再度回归，这一次故事发生在1944年的法国，卡尔·费尔伯恩正在努力揭露克拉肯计划。转战于多张沉浸感十足的地图，奋力阻遏纳粹战争机器，逼真的狙击场景和效果增强的击杀镜头独具一格，将让你体验到前所未有的出色观感。",
+  "summaryEn": "The award-winning series returns as Karl Fairburne fights to uncover Project Kraken in 1944 France.",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1029690/",
+      "priceNote": "参考价 ¥ 138.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1029690,
+  "developers": [
+    "Rebellion"
+  ],
+  "publishers": [
+    "Rebellion"
+  ],
+  "releaseDate": "2022 年 5 月 25 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel CPU Core i3-8100 or equivalent\n内存: 8 GB RAM\n显卡: DirectX12 capable GPU with 4GB VRAM\n存储空间: 需要 85 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel CPU Core i5-8400 or equivalent\n内存: 16 GB RAM\n显卡: DirectX12 capable GPU with 6GB VRAM\n存储空间: 需要 85 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel CPU Core i3-8100 or equivalent\nMemory: 8 GB RAM\nGraphics: DirectX12 capable GPU with 4GB VRAM\nStorage: 85 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel CPU Core i5-8400 or equivalent\nMemory: 16 GB RAM\nGraphics: DirectX12 capable GPU with 6GB VRAM\nStorage: 85 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1029690/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Sniper_Elite_5"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:12.444Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:54.601Z",
+      "page": "Sniper Elite 5"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Sniper Elite 5\\PC_ProfileSaves\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Sniper Elite 5\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

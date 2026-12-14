@@ -1,0 +1,94 @@
+{
+  "id": "islanders",
+  "slug": "islanders",
+  "name": {
+    "zh": "ISLANDERS"
+  },
+  "summary": "ISLANDERS 是一款在色彩缤纷的岛屿上开发兴建城市的风格策略游戏。",
+  "summaryEn": "ISLANDERS is a minimalist strategy game about building cities on colorful islands.",
+  "genres": [
+    "casual",
+    "indie",
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1046030/",
+      "priceNote": "参考价 ¥ 26.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1046030,
+  "developers": [
+    "Coatsink",
+    "GrizzlyGames",
+    "Stage Clear Studios"
+  ],
+  "publishers": [
+    "Coatsink"
+  ],
+  "releaseDate": "2019 年 4 月 4 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows 7, 8 or 10\n处理器: Intel Core i3 2.00 GHz or AMD equivalent\n内存: 2 GB RAM\n显卡: Nvidia GeForce GTX950 or higher\n存储空间: 需要 200 MB 可用空间\n声卡: We don't really think you need one. Just humming your favorite tune while playing is perfectly fine.",
+    "recommended": "推荐配置:\n操作系统: Windows 10\n处理器: Intel Core i5 3.00GHz or AMD equivalent\n内存: 4 GB RAM\n显卡: Nvidia GeForce GTX970\n声卡: Have one."
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows 7, 8 or 10\nProcessor: Intel Core i3 2.00 GHz or AMD equivalent\nMemory: 2 GB RAM\nGraphics: Nvidia GeForce GTX950 or higher\nStorage: 200 MB available space\nSound Card: We don't really think you need one. Just humming your favorite tune while playing is perfectly fine.",
+    "recommended": "Recommended:\nOS: Windows 10\nProcessor: Intel Core i5 3.00GHz or AMD equivalent\nMemory: 4 GB RAM\nGraphics: Nvidia GeForce GTX970\nSound Card: Have one."
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1046030/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Islanders"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:32.682Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:38.942Z",
+      "page": "Islanders"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Coatsink\\ISLANDERS",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Grizzly Games\\ISLANDERS",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Coatsink\\ISLANDERS",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Grizzly Games\\ISLANDERS",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

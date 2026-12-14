@@ -1,0 +1,15 @@
+{
+  "id": "orion-prelude-steam-mod",
+  "name": "ORION: Prelude 创意工坊",
+  "nameEn": "ORION: Prelude Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "orion-prelude",
+  "url": "https://steamcommunity.com/app/104900/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

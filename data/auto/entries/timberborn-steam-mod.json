@@ -1,0 +1,15 @@
+{
+  "id": "timberborn-steam-mod",
+  "name": "海狸浮生记 Timberborn 创意工坊",
+  "nameEn": "Timberborn Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "timberborn",
+  "url": "https://steamcommunity.com/app/1062090/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

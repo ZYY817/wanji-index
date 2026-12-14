@@ -1,0 +1,142 @@
+{
+  "id": "prototypetm",
+  "slug": "prototypetm",
+  "name": {
+    "zh": "Prototype"
+  },
+  "summary": "你是个原型体，艾力克斯莫赫，一个没有记忆但却拥有能随意改变自身外形能力的人，用自己的方式回到一切阴谋的起点——你诞生的地方；让那些始作俑者受到应有的惩罚快速且致命的变身能力:通过改变双手来解决各种难题。从尖爪到利刃、从巨锤到长鞭，根据当时的情况选择适合自己的武器。",
+  "summaryEn": "You are the Prototype, Alex Mercer, a man without memory armed with amazing shape-shifting abilities, hunting your way to the heart of the c…",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/10150/",
+      "priceNote": "参考价 ¥ 139.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 10150,
+  "developers": [
+    "Radical Entertainment"
+  ],
+  "publishers": [
+    "Activision"
+  ],
+  "releaseDate": "2009 年 6 月 12 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "OS *: Windows® XP (with Service Pack 3) or Windows Vista®\nProcessor: Intel® Core™2 Duo 2.6 GHz or AMD Athlon™ 64 X2 4000+ or better\nMemory: Vista 2 GB RAM / XP 1 GB RAM\nGraphics: All NVIDIA® GeForce® 7800 GT 256 MB and better chipsets. All ATI Radeon™ X1800 256 MB and better chipsets\nDirectX®: Microsoft DirectX 9.0c\nHard Drive: 8GB of free hard drive space\nSound: DirectX® 9.0c compliant sound card",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "OS *: Windows® XP (with Service Pack 3) or Windows Vista®\nProcessor: Intel® Core™2 Duo 2.6 GHz or AMD Athlon™ 64 X2 4000+ or better\nMemory: Vista 2 GB RAM / XP 1 GB RAM\nGraphics: All NVIDIA® GeForce® 7800 GT 256 MB and better chipsets. All ATI Radeon™ X1800 256 MB and better chipsets\nDirectX®: Microsoft DirectX 9.0c\nHard Drive: 8GB of free hard drive space\nSound: DirectX® 9.0c compliant sound card",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/10150/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:55:43.850Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:49.320Z",
+      "page": "Prototype"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Prototype\\slot-*.bin",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Prototype\\profile.bin",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "No shadows with AMD/ATI graphics cards",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#No_shadows_with_AMD%2FATI_graphics_cards",
+      "fixed": true
+    },
+    {
+      "title": "Low volume",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Low_volume",
+      "fixed": true
+    },
+    {
+      "title": "Update rate limit",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Update_rate_limit",
+      "fixed": true
+    },
+    {
+      "title": "Frame rate limit",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Frame_rate_limit",
+      "fixed": true
+    },
+    {
+      "title": "Low frame rate",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Low_frame_rate",
+      "fixed": true
+    },
+    {
+      "title": "Sound stuttering, crackling",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Sound_stuttering%2C_crackling",
+      "fixed": true
+    },
+    {
+      "title": "Missing textures",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Missing_textures",
+      "fixed": true
+    },
+    {
+      "title": "Crashing after loading saved game",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Crashing_after_loading_saved_game",
+      "fixed": true
+    },
+    {
+      "title": "Crash after starting or loading a game",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Crash_after_starting_or_loading_a_game",
+      "fixed": true
+    },
+    {
+      "title": "Can't set 4X MSAA/Resolution stuck at 1280x800",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Can't_set_4X_MSAA%2FResolution_stuck_at_1280x800",
+      "fixed": true
+    },
+    {
+      "title": "Run the game at screen refresh rate",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Run_the_game_at_screen_refresh_rate",
+      "fixed": true
+    },
+    {
+      "title": "Debug Menu",
+      "url": "https://www.pcgamingwiki.com/wiki/Prototype#Debug_Menu",
+      "fixed": true
+    }
+  ]
+}

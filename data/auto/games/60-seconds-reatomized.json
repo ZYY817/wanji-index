@@ -1,0 +1,67 @@
+{
+  "id": "60-seconds-reatomized",
+  "slug": "60-seconds-reatomized",
+  "name": {
+    "zh": "60 Seconds! Reatomized"
+  },
+  "summary": "后末日题材的黑色喜剧又回来了——重新制作，辐射更强！搜集物资，拯救家人，在避难所里坚强生存。做出艰难决定，捕猎变异蟑螂……顽强幸存，或者一命呜呼。",
+  "summaryEn": "The post-apocalyptic dark comedy is back - remastered and even more radioactive than before! Scavenge supplies, rescue your family, and stay…",
+  "genres": [
+    "adventure",
+    "casual",
+    "indie",
+    "simulation",
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1012880/",
+      "priceNote": "参考价 ¥ 42.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1012880,
+  "demoAppId": 1669280,
+  "developers": [
+    "Robot Gentleman"
+  ],
+  "publishers": [
+    "Robot Gentleman"
+  ],
+  "releaseDate": "2019 年 7 月 25 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7/8/10 64 Bit\n处理器: i5-2430M\n内存: 4 GB RAM\n显卡: Nvidia GT540\nDirectX 版本: 10\n存储空间: 需要 5 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Windows 7/8/10 64 Bit\nProcessor: i5-2430M\nMemory: 4 GB RAM\nGraphics: Nvidia GT540\nDirectX: Version 10\nStorage: 5 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1012880/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:55:52.334Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:23.858Z",
+      "page": "60 Seconds! Reatomized"
+    }
+  }
+}

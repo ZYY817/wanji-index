@@ -1,0 +1,84 @@
+{
+  "id": "going-medieval",
+  "slug": "going-medieval",
+  "name": {
+    "zh": "Going Medieval ( 前往中世纪 )",
+    "en": "Going Medieval"
+  },
+  "summary": "在一片早已退化为荒无人烟之境的土地上建造并管理属于你自己的城堡定居点。 藉由细致入微的管理方式、生存策略和支持模组修改的沙盒世界，《Going Medieval》将向你提出挑战，看你能否在末日来临之后建造出最强大的殖民地。",
+  "summaryEn": "Build and manage your own castle settlement in a land reclaimed by wilderness.",
+  "genres": [
+    "indie",
+    "rpg",
+    "simulation",
+    "strategy"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1029780/",
+      "priceNote": "参考价 ¥ 108.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1029780,
+  "demoAppId": 1435830,
+  "developers": [
+    "Foxy Voxel"
+  ],
+  "publishers": [
+    "Mythwright"
+  ],
+  "releaseDate": "2026 年 3 月 17 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64-bit)\n处理器: Intel Core i5-9400F or AMD Ryzen 5 2600\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 1050 Ti (4 GB) or AMD Radeon RX 580 (4 GB)\nDirectX 版本: 11\n存储空间: 需要 2 GB 可用空间\n声卡: Windows Compatible Audio Device",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 / Windows 11 (64-bit)\n处理器: Intel Core i5-10600K / i7-10700 or AMD Ryzen 5 3600 XT\n内存: 16 GB RAM\n显卡: NVIDIA GeForce GTX 1660 Super / RTX 2060 or AMD Radeon RX 6600 XT\nDirectX 版本: 11\n存储空间: 需要 2 GB 可用空间\n声卡: Windows Compatible Audio Device"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 (64-bit)\nProcessor: Intel Core i5-9400F or AMD Ryzen 5 2600\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 1050 Ti (4 GB) or AMD Radeon RX 580 (4 GB)\nDirectX: Version 11\nStorage: 2 GB available space\nSound Card: Windows Compatible Audio Device",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 / Windows 11 (64-bit)\nProcessor: Intel Core i5-10600K / i7-10700 or AMD Ryzen 5 3600 XT\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce GTX 1660 Super / RTX 2060 or AMD Radeon RX 6600 XT\nDirectX: Version 11\nStorage: 2 GB available space\nSound Card: Windows Compatible Audio Device"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1029780/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Going_Medieval"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:15.805Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:36.084Z",
+      "page": "Going Medieval"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Foxy Voxel\\Going Medieval\\VillageSaves",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Foxy Voxel\\Going Medieval\\global.config",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

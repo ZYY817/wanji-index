@@ -1,0 +1,15 @@
+{
+  "id": "a-short-hike-pcgamingwiki-guide-page",
+  "name": "A Short Hike 技术资料页",
+  "nameEn": "A Short Hike on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "a-short-hike",
+  "url": "https://www.pcgamingwiki.com/wiki/A_Short_Hike",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

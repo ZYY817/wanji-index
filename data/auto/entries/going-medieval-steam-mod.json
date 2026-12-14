@@ -1,0 +1,15 @@
+{
+  "id": "going-medieval-steam-mod",
+  "name": "Going Medieval ( 前往中世纪 ) 创意工坊",
+  "nameEn": "Going Medieval Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "going-medieval",
+  "url": "https://steamcommunity.com/app/1029780/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

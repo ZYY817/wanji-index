@@ -1,0 +1,15 @@
+{
+  "id": "farthest-frontier-nexus-mods-mod",
+  "name": "Farthest Frontier Nexus Mods 专区",
+  "nameEn": "Farthest Frontier on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "farthest-frontier",
+  "url": "https://www.nexusmods.com/farthestfrontier",
+  "note": "Nexus 上的 MOD 专区，共 103 个 MOD",
+  "noteEn": "Nexus Mods hub with 103 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -55,13 +55,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-13",
   "createdAt": "2026-11-14",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-13T09:31:30.011Z",
     "pcgw": {
-      "syncedAt": "2026-11-14T02:08:57.450Z",
+      "syncedAt": "2026-12-14T09:57:44.975Z",
       "page": "No Man's Sky"
     }
   },

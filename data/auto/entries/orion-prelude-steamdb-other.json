@@ -1,0 +1,15 @@
+{
+  "id": "orion-prelude-steamdb-other",
+  "name": "ORION: Prelude 价格与版本史",
+  "nameEn": "ORION: Prelude on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "orion-prelude",
+  "url": "https://steamdb.info/app/104900/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

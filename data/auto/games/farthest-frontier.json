@@ -1,0 +1,74 @@
+{
+  "id": "farthest-frontier",
+  "slug": "farthest-frontier",
+  "name": {
+    "zh": "Farthest Frontier"
+  },
+  "summary": "保护并领导你的人民，在已知世界边境的原始荒野中打造出一座城镇。通过收集原材料、狩猎、捕鱼和耕种来维持生存。制造物品来进行交易、消费、装备和战斗，并在与自然和外部威胁的对抗中生存下来。",
+  "summaryEn": "Protect and guide your people as you forge a town from untamed wilderness at the edge of the known world.",
+  "genres": [
+    "indie",
+    "simulation",
+    "strategy"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1044720/",
+      "priceNote": "参考价 ¥ 128.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1044720,
+  "developers": [
+    "Crate Entertainment"
+  ],
+  "publishers": [
+    "Crate Entertainment"
+  ],
+  "releaseDate": "2025 年 10 月 23 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10（仅限 64 位版本）\n处理器: 处理器：英特尔酷睿 i5 3470@3.2 GHz，AMD FX 8120@3.9 GHz 或更快\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 780 或 AMD R9 290，配备 3 GB 或更大容量的 VRAM\nDirectX 版本: 11\n存储空间: 需要 11 GB 可用空间\n声卡: 使用最新驱动程序，兼容 DirectX",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10（仅限64位版本）\n处理器: 处理器：英特尔酷睿i5 4690@3.5 GHz，AMD Ryzen 5 1600x@3.6 GHz\n内存: 16 GB RAM\n显卡: NVIDIA® GeForce® GTX 980显卡|AMD RX 590，配备4 GB或更大容量的VRAM\nDirectX 版本: 11\n存储空间: 需要 11 GB 可用空间\n声卡: 使用最新驱动程序的DirectX-compatible"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 or later (64bit versions only)\nProcessor: Processor: Intel Core i5 3470 @ 3.2 GHz | AMD FX 8120 @ 3.9 GHz\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 780 | AMD R9 290, with 3 GB VRAM or better\nDirectX: Version 11\nStorage: 11 GB available space\nSound Card: DirectX-compatible using the latest drivers",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 or later (64bit versions only)\nProcessor: Processor: Intel Core i5 7600 @ 3.5 GHz | AMD Ryzen 5 2600 @ 3.4 GHz\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce GTX 980 | AMD RX 590, with 4GB VRAM or better\nDirectX: Version 11\nStorage: 11 GB available space\nSound Card: DirectX-compatible using the latest drivers"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1044720/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Farthest_Frontier"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:29.337Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:33.060Z",
+      "page": "Farthest Frontier"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<userprofile\\Saved Games>\\Farthest Frontier\\Save",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

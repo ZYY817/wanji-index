@@ -1,0 +1,15 @@
+{
+  "id": "dinkum-nexus-mods-mod",
+  "name": "Dinkum(金垦小镇) Nexus Mods 专区",
+  "nameEn": "Dinkum on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "dinkum",
+  "url": "https://www.nexusmods.com/dinkum",
+  "note": "Nexus 上的 MOD 专区，共 394 个 MOD",
+  "noteEn": "Nexus Mods hub with 394 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "60-seconds-reatomized-pcgamingwiki-guide-page",
+  "name": "60 Seconds! Reatomized 技术资料页",
+  "nameEn": "60 Seconds! Reatomized on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "60-seconds-reatomized",
+  "url": "https://www.pcgamingwiki.com/wiki/60_Seconds!_Reatomized",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

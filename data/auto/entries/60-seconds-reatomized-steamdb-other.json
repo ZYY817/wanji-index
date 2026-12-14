@@ -1,0 +1,15 @@
+{
+  "id": "60-seconds-reatomized-steamdb-other",
+  "name": "60 Seconds! Reatomized 价格与版本史",
+  "nameEn": "60 Seconds! Reatomized on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "60-seconds-reatomized",
+  "url": "https://steamdb.info/app/1012880/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

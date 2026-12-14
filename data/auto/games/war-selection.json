@@ -1,0 +1,64 @@
+{
+  "id": "war-selection",
+  "slug": "war-selection",
+  "name": {
+    "zh": "War Selection"
+  },
+  "summary": "这是一款经典的架空历史RTS游戏，具有开疆扩土等游戏模式, 别具一格的发展历程等你来尝试。最多支持62名玩家同场竞技。",
+  "summaryEn": "War Selection is a compelling RTS game featuring base building, resource extraction and warfare.",
+  "genres": [
+    "indie",
+    "mmo",
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "linux"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/1022450/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1022450,
+  "developers": [
+    "Glyph Worlds"
+  ],
+  "publishers": [
+    "Glyph Worlds"
+  ],
+  "releaseDate": "2019 年 10 月 8 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7\n处理器: 2.5 Ghz CPU\n内存: 2 GB RAM\n显卡: 2 GB\n存储空间: 需要 4400 MB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: 3.0 Ghz CPU\n内存: 4 GB RAM\n显卡: 4 GB\n存储空间: 需要 4400 MB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Windows 7\nProcessor: 2.5 Ghz CPU\nMemory: 2 GB RAM\nGraphics: 2 GB\nStorage: 4400 MB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: 3.0 Ghz CPU\nMemory: 4 GB RAM\nGraphics: 4 GB\nStorage: 4400 MB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1022450/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:09.054Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:58:05.422Z",
+      "page": "War Selection"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "trombone-champ-steam-mod",
+  "name": "Trombone Champ 创意工坊",
+  "nameEn": "Trombone Champ Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "trombone-champ",
+  "url": "https://steamcommunity.com/app/1059990/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

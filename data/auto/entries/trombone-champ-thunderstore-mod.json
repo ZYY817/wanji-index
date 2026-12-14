@@ -1,0 +1,15 @@
+{
+  "id": "trombone-champ-thunderstore-mod",
+  "name": "Trombone Champ Thunderstore 社区 MOD",
+  "nameEn": "Trombone Champ on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "trombone-champ",
+  "url": "https://thunderstore.io/c/trombone-champ/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

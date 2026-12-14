@@ -1,0 +1,88 @@
+{
+  "id": "the-long-drive",
+  "slug": "the-long-drive",
+  "name": {
+    "zh": "The Long Drive"
+  },
+  "summary": "Random generated open world semi-post apocalyptic survival car driving game.",
+  "summaryEn": "Random generated open world semi-post apocalyptic survival car driving game.",
+  "genres": [
+    "action",
+    "adventure",
+    "casual",
+    "indie",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1017180/",
+      "priceNote": "参考价 ¥ 62.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1017180,
+  "developers": [
+    "Genesz"
+  ],
+  "publishers": [
+    "Genesz"
+  ],
+  "releaseDate": "2019 年 9 月 25 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10 64bit\n处理器: +3 GHZ dual core processor\n内存: 4 GB RAM\n显卡: Nvidia GTX 650 TI or AMD equivalent\n存储空间: 需要 700 MB 可用空间",
+    "recommended": "推荐配置:\n操作系统: Windows 10 64bit or higher\n处理器: +3 GHZ quad core processor or higher\n内存: 8 GB RAM\n显卡: Nvidia GTX 1050 TI or AMD equivalent or higher\n存储空间: 需要 700 MB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10 64bit\nProcessor: +3 GHZ dual core processor\nMemory: 4 GB RAM\nGraphics: Nvidia GTX 650 TI or AMD equivalent\nStorage: 700 MB available space",
+    "recommended": "Recommended:\nOS: Windows 10 64bit or higher\nProcessor: +3 GHZ quad core processor or higher\nMemory: 8 GB RAM\nGraphics: Nvidia GTX 1050 TI or AMD equivalent or higher\nStorage: 700 MB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1017180/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Long_Drive"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:02.370Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:59.210Z",
+      "page": "The Long Drive"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\TheLongDrive\\Saves\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\TheLongDrive\\*.tldc",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Genesz\\TheLongDrive\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "dinkum",
+  "slug": "dinkum",
+  "name": {
+    "zh": "Dinkum(金垦小镇)",
+    "en": "Dinkum"
+  },
+  "summary": "《Dinkum（金垦小镇）》是一款以澳洲内陆野趣风情为题材背景，兼具生存模拟与岛屿经营的游戏。 耕种、狩猎、采矿、钓鱼、采集，发展你的小镇，探索独一无二的澳洲冒险！ 无论是独自探索，还是与朋友们一同冒险，都乐趣无穷！",
+  "summaryEn": "Dinkum is a survival life simulation game set on an island inspired by the rugged Australian outback.",
+  "genres": [
+    "adventure",
+    "casual",
+    "indie",
+    "rpg",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1062520/",
+      "priceNote": "参考价 ¥ 79.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1062520,
+  "demoAppId": 3620010,
+  "developers": [
+    "James Bendon"
+  ],
+  "publishers": [
+    "KRAFTON, Inc."
+  ],
+  "releaseDate": "2025 年 4 月 22 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10 64-bit\n处理器: Intel Core i3-13100 / AMD Ryzen 3 4100\n内存: 8 GB RAM\n显卡: NVIDIA GTX 1650 4GB / AMD Radeon RX 570 4GB\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 2 GB 可用空间\n声卡: DirectX compatible",
+    "recommended": "推荐配置:\n操作系统: Windows 10 64-bit\n处理器: Intel Core i5-12600K / AMD Ryzen 5 5600X\n内存: 16 GB RAM\n显卡: NVIDIA RTX 3060 12GB / AMD Radeon RX 6600 XT 8GB\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 2 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10 64-bit\nProcessor: Intel Core i3-13100 / AMD Ryzen 3 4100\nMemory: 8 GB RAM\nGraphics: NVIDIA GTX 1650 4GB / AMD Radeon RX 570 4GB\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 2 GB available space\nSound Card: DirectX compatible",
+    "recommended": "Recommended:\nOS: Windows 10 64-bit\nProcessor: Intel Core i5-12600K / AMD Ryzen 5 5600X\nMemory: 16 GB RAM\nGraphics: NVIDIA RTX 3060 12GB / AMD Radeon RX 6600 XT 8GB\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 2 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1062520/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Dinkum"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:56:58.039Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:31.569Z",
+      "page": "Dinkum"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\James Bendon\\Dinkum<ref>{{Refurl",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "date=9 June 2023}}</ref>",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\SOFTWARE\\James Bendon\\Dinkum\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "farthest-frontier-pcgamingwiki-guide-page",
+  "name": "Farthest Frontier 技术资料页",
+  "nameEn": "Farthest Frontier on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "farthest-frontier",
+  "url": "https://www.pcgamingwiki.com/wiki/Farthest_Frontier",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

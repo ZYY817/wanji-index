@@ -1,0 +1,65 @@
+{
+  "id": "chernobylite-complete-edition",
+  "slug": "chernobylite-complete-edition",
+  "name": {
+    "zh": "Chernobylite Complete Edition"
+  },
+  "summary": "《Chernobylite》是 The Farm 51 开发的科幻生存恐怖角色扮演游戏。故事设定在超现实的切尔诺贝利隔离区，在这片基于 3D 扫描的荒弃土地上，探索非线性的故事，揭露你饱受煎熬的过去中隐藏的真相。",
+  "summaryEn": "Chernobylite is a science-fiction survival horror RPG. Set in the hyper-realistic, 3D-scanned wasteland of Chernobyl’s Exclusion Zone, explo…",
+  "genres": [
+    "action",
+    "adventure",
+    "indie",
+    "rpg",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1016800/",
+      "priceNote": "参考价 ¥ 90.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "steamAppId": 1016800,
+  "developers": [
+    "The Farm 51"
+  ],
+  "publishers": [
+    "The Farm 51"
+  ],
+  "releaseDate": "2021 年 7 月 28 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7 SP1 (x64)\n处理器: Intel Core i5-2500K CPU\n内存: 8 GB RAM\n显卡: Geforce GTX 660/GTX 1050/GTX 770M or AMD Radeon R7 260/Integrated Ryzen 7 4800H or Intel Arc A580\nDirectX 版本: 11\n存储空间: 需要 40 GB 可用空间\n附注事项: 30 FPS @ LOW Video Settings",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7 SP1 (x64), Windows 8 (x64), Windows 10 (x64)\n处理器: Intel Core i7 4790k CPU\n内存: 16 GB RAM\n显卡: Geforce GTX 970/GTX 1060 or AMD Radeon RX 480/RX 570 or Intel Arc A750\nDirectX 版本: 11\n存储空间: 需要 40 GB 可用空间\n附注事项: 30 FPS @ Ultra Video Settings / 60 FPS @ HIGH Video Settings"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Windows 7 SP1 (x64)\nProcessor: Intel Core i5-2500K CPU\nMemory: 8 GB RAM\nGraphics: Geforce GTX 660/GTX 1050/GTX 770M or AMD Radeon R7 260/Integrated Ryzen 7 4800H or Intel Arc A580\nDirectX: Version 11\nStorage: 40 GB available space\nAdditional Notes: 30 FPS @ LOW Video Settings",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS *: Windows 7 SP1 (x64), Windows 8 (x64), Windows 10 (x64)\nProcessor: Intel Core i7 4790k CPU\nMemory: 16 GB RAM\nGraphics: Geforce GTX 970/GTX 1060 or AMD Radeon RX 480/RX 570 or Intel Arc A750\nDirectX: Version 11\nStorage: 40 GB available space\nAdditional Notes: 30 FPS @ Ultra Video Settings / 60 FPS @ HIGH Video Settings"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1016800/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-14",
+  "createdAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-14T09:55:55.704Z",
+    "pcgw": {
+      "syncedAt": "2026-12-14T09:57:28.565Z",
+      "page": null
+    }
+  }
+}

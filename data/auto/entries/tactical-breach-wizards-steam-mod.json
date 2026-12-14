@@ -1,0 +1,15 @@
+{
+  "id": "tactical-breach-wizards-steam-mod",
+  "name": "Tactical Breach Wizards 创意工坊",
+  "nameEn": "Tactical Breach Wizards Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "tactical-breach-wizards",
+  "url": "https://steamcommunity.com/app/1043810/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

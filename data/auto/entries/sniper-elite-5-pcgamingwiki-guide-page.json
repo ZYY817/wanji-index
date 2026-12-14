@@ -1,0 +1,15 @@
+{
+  "id": "sniper-elite-5-pcgamingwiki-guide-page",
+  "name": "狙击精英5 技术资料页",
+  "nameEn": "Sniper Elite 5 on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "sniper-elite-5",
+  "url": "https://www.pcgamingwiki.com/wiki/Sniper_Elite_5",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-14",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}
