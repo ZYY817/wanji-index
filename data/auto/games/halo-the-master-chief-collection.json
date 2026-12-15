@@ -56,13 +56,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-13",
   "createdAt": "2026-11-15",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-13T09:31:19.628Z",
     "pcgw": {
-      "syncedAt": "2026-11-15T01:39:44.454Z",
+      "syncedAt": "2026-12-15T15:58:49.554Z",
       "page": "Halo: The Master Chief Collection"
     }
   },

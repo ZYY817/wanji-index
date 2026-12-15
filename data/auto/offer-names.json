@@ -247,14 +247,6 @@
       "simulation"
     ]
   },
-  "auto-gp-2478": {
-    "steamAppId": "2093950",
-    "genres": [
-      "adventure",
-      "casual",
-      "indie"
-    ]
-  },
   "auto-gp-3316": {
     "steamAppId": "1495670",
     "genres": [
@@ -343,6 +335,14 @@
     "genres": [
       "adventure",
       "indie"
+    ]
+  },
+  "auto-gp-3886": {
+    "steamAppId": "1619810",
+    "genres": [
+      "action",
+      "indie",
+      "racing"
     ]
   },
   "auto-steam-204450-20261210": {
@@ -713,6 +713,12 @@
       "action"
     ]
   },
+  "auto-wknd-289070": {
+    "steamAppId": "289070",
+    "genres": [
+      "strategy"
+    ]
+  },
   "auto-wknd-291480": {
     "steamAppId": "291480",
     "genres": [
@@ -732,6 +738,12 @@
       "action",
       "indie",
       "simulation"
+    ]
+  },
+  "auto-wknd-34030": {
+    "steamAppId": "34030",
+    "genres": [
+      "strategy"
     ]
   },
   "auto-wknd-361420": {
