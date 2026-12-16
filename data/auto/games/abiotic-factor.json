@@ -1,0 +1,65 @@
+{
+  "id": "abiotic-factor",
+  "slug": "abiotic-factor",
+  "name": {
+    "zh": "非生物因素",
+    "en": "Abiotic Factor"
+  },
+  "summary": "Abiotic Factor是一款合作生存制作类游戏（1—6名玩家）。游戏设定在一个超自然威胁泛滥的研究所里。身为地球上最优秀的科学家，你们必须团结一致，制造各种巧妙工具和武器，努力生存下去。你很清楚，生存之道只有一条：运用科学，干掉它们！",
+  "summaryEn": "Abiotic Factor is a survival crafting experience for 1-6 players set in the depths of an underground research facility.",
+  "genres": [
+    "action",
+    "adventure",
+    "rpg",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/427410/",
+      "priceNote": "参考价 ¥ 102.40",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "steamAppId": 427410,
+  "developers": [
+    "Deep Field Games"
+  ],
+  "publishers": [
+    "Playstack"
+  ],
+  "releaseDate": "2025 年 7 月 22 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 or later\n处理器: i5-9th Gen CPU or similar\n内存: 8 GB RAM\n显卡: GeForce GTX 1660 or AMD Radeon RX 5600 XT\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 10 GB 可用空间\n附注事项: There are slightly higher CPU requirements if you are the Host in a multiplayer session, especially with several players. Abiotic Factor runs on Unreal Engine 5. In spite of the art style, this will probably not run on your PC from 1997.",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 or later\n处理器: i5-11th Gen CPU or similar\n内存: 16 GB RAM\n显卡: GeForce RTX 3070 or AMD Radeon RX 6700 XT or better\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 10 GB 可用空间\n附注事项: There are slightly higher CPU requirements if you are the Host in a multiplayer session, especially with several players. Abiotic Factor runs on Unreal Engine 5. In spite of the art style, this will probably not run on your PC from 1997."
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 or later\nProcessor: i5-9th Gen CPU or similar\nMemory: 8 GB RAM\nGraphics: GeForce GTX 1660 or AMD Radeon RX 5600 XT\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 10 GB available space\nAdditional Notes: There are slightly higher CPU requirements if you are the Host in a multiplayer session, especially with several players. Abiotic Factor runs on Unreal Engine 5. In spite of the art style, this will probably not run on your PC from 1997.",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 or later\nProcessor: i5-11th Gen CPU or similar\nMemory: 16 GB RAM\nGraphics: GeForce RTX 3070 or AMD Radeon RX 6700 XT or better\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 10 GB available space\nAdditional Notes: There are slightly higher CPU requirements if you are the Host in a multiplayer session, especially with several players. Abiotic Factor runs on Unreal Engine 5. In spite of the art style, this will probably not run on your PC from 1997."
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/427410/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-16",
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-16T09:45:10.122Z",
+    "pcgw": {
+      "syncedAt": "2026-12-16T09:45:12.678Z",
+      "page": null
+    }
+  }
+}

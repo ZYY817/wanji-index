@@ -1,0 +1,15 @@
+{
+  "id": "icarus-nexus-mods-mod",
+  "name": "翼星求生 ICARUS Nexus Mods 专区",
+  "nameEn": "ICARUS on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "icarus",
+  "url": "https://www.nexusmods.com/icarus",
+  "note": "Nexus 上的 MOD 专区，共 298 个 MOD",
+  "noteEn": "Nexus Mods hub with 298 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-16",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

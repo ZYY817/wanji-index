@@ -1,0 +1,15 @@
+{
+  "id": "abiotic-factor-nexus-mods-mod",
+  "name": "非生物因素 Nexus Mods 专区",
+  "nameEn": "Abiotic Factor on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "abiotic-factor",
+  "url": "https://www.nexusmods.com/abioticfactor",
+  "note": "Nexus 上的 MOD 专区，共 269 个 MOD",
+  "noteEn": "Nexus Mods hub with 269 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-16",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

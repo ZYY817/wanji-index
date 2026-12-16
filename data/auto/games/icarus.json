@@ -1,0 +1,64 @@
+{
+  "id": "icarus",
+  "slug": "icarus",
+  "name": {
+    "zh": "翼星求生 ICARUS",
+    "en": "ICARUS"
+  },
+  "summary": "《翼星求生ICARUS》是一款PvE生存游戏，可支持多达八名玩家。在地表改造失事的星球上体验蛮荒的外星荒野。在开放世界中顽强求生，执行限时任务，或建立您自己的前哨。您将在探索、收获、制作和狩猎的同时寻找奇异物质，寻求财富。",
+  "summaryEn": "ICARUS is a solo or multiplayer PvE survival game. Explore a savage wilderness in the aftermath of terraforming gone wrong.",
+  "genres": [
+    "action",
+    "adventure",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1149460/",
+      "priceNote": "参考价 ¥ 13.80",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "steamAppId": 1149460,
+  "developers": [
+    "RocketWerkz"
+  ],
+  "publishers": [
+    "RocketWerkz"
+  ],
+  "releaseDate": "2021 年 12 月 3 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64-bit versions)\n处理器: Intel i5 8400\n内存: 16 GB RAM\n显卡: Nvidia GTX 1060 6GB\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 70 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64-bit versions)\n处理器: Intel i7-9700\n内存: 32 GB RAM\n显卡: NVIDIA RTX 3060ti\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 70 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 (64-bit versions)\nProcessor: Intel i5 8400\nMemory: 16 GB RAM\nGraphics: Nvidia GTX 1060 6GB\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 70 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 (64-bit versions)\nProcessor: Intel i7-9700\nMemory: 32 GB RAM\nGraphics: NVIDIA RTX 3060ti\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 70 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1149460/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-16",
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-16T09:45:06.695Z",
+    "pcgw": {
+      "syncedAt": "2026-12-16T09:45:15.116Z",
+      "page": null
+    }
+  }
+}

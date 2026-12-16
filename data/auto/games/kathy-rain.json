@@ -55,14 +55,14 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-15",
   "createdAt": "2026-11-16",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-15T15:58:23.877Z",
     "pcgw": {
-      "syncedAt": "2026-11-16T01:43:57.176Z",
-      "page": "Kathy Rain"
+      "syncedAt": "2026-12-16T09:45:16.334Z",
+      "page": null
     }
   },
   "savePaths": [
