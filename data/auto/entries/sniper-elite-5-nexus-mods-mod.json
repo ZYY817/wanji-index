@@ -1,0 +1,15 @@
+{
+  "id": "sniper-elite-5-nexus-mods-mod",
+  "name": "狙击精英5 Nexus Mods 专区",
+  "nameEn": "Sniper Elite 5 on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "sniper-elite-5",
+  "url": "https://www.nexusmods.com/sniperelite5",
+  "note": "Nexus 上的 MOD 专区，共 20 个 MOD",
+  "noteEn": "Nexus Mods hub with 20 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-17",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

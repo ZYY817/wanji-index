@@ -1,0 +1,15 @@
+{
+  "id": "sid-meiers-civilization-v-steam-mod",
+  "name": "文明 5 创意工坊",
+  "nameEn": "Sid Meier's Civilization V Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "sid-meiers-civilization-v",
+  "url": "https://steamcommunity.com/app/8930/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-17",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}
