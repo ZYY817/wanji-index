@@ -21,9 +21,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/2820/",
-      "priceNote": "参考价 ¥ 48.00",
+      "priceNote": "参考价 ¥ 4.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 2820,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:23:05.301Z",
+    "syncedAt": "2026-12-18T01:25:48.536Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:41:32.391Z",
       "page": "X3: Terran Conflict"

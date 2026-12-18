@@ -21,9 +21,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/413150/",
-      "priceNote": "参考价 ¥ 48.00",
+      "priceNote": "参考价 ¥ 28.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 413150,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:17:01.544Z",
+    "syncedAt": "2026-12-18T01:19:30.651Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:05:55.435Z",
       "page": "Stardew Valley"

@@ -2,11 +2,11 @@
   "id": "bioshock-infinite",
   "slug": "bioshock-infinite",
   "name": {
-    "zh": "生化奇兵：无限 完全版",
-    "en": "BioShock Infinite"
+    "zh": "生化奇兵：无限 传承版",
+    "en": "BioShock Infinite: Legacy Edition"
   },
-  "summary": "Indebted to the wrong people, with his life on the line, veteran of the U.S.",
-  "summaryEn": "Indebted to the wrong people, with his life on the line, veteran of the U.S.",
+  "summary": "在这款惊险的第一人称射击游戏中，见证支撑空中城市哥伦比亚漂浮的美丽与恐怖，你的绝望救援任务将重塑现实。",
+  "summaryEn": "Bear witness to the beauty and horror that holds the flying city of Columbia afloat in this thrilling first-person shooter, where your despe…",
   "genres": [
     "action"
   ],
@@ -20,9 +20,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/8870/",
-      "priceNote": "参考价 ¥ 95.00",
+      "priceNote": "参考价 ¥ 22.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 8870,
@@ -33,8 +33,8 @@
   "publishers": [
     "2K"
   ],
-  "releaseDate": "2013 年 3 月 25 日",
-  "zhSupport": "traditional",
+  "releaseDate": "2013 年 3 月 26 日",
+  "zhSupport": "text",
   "requirements": {
     "minimum": "Minimum:\nOS *: Windows Vista Service Pack 2 32-bit\nProcessor: Intel Core 2 DUO 2.4 GHz / AMD Athlon X2 2.7 GHz\nMemory: 2GB\nHard Disk Space: 20 GB free\nVideo Card: DirectX10 Compatible ATI Radeon HD 3870 / NVIDIA 8800 GT / Intel HD 3000 Integrated Graphics\nVideo Card Memory: 512 MB \nSound: DirectX Compatible",
     "recommended": "Recommended:\nOS *: Windows 7 Service Pack 1 64-bit\nProcessor: Quad Core Processor\nMemory: 4GB\nHard Disk Space: 30 GB free\nVideo Card: DirectX11 Compatible, AMD Radeon HD 6950 / NVIDIA GeForce GTX 560\nVideo Card Memory: 1024 MB \nSound: DirectX Compatible"
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:18:39.671Z",
+    "syncedAt": "2026-12-18T01:21:11.011Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:37:32.967Z",
       "page": "BioShock Infinite"

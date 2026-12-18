@@ -17,9 +17,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/2200/",
-      "priceNote": "参考价 ¥ 62.00",
+      "priceNote": "参考价 ¥ 24.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 2200,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:21:34.325Z",
+    "syncedAt": "2026-12-18T01:24:16.645Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:39:43.798Z",
       "page": "Quake III Arena"

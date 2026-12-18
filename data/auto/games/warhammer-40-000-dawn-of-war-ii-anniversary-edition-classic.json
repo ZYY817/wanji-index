@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/15620/",
       "priceNote": "参考价 ¥ 29.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 15620,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:22:58.460Z",
+    "syncedAt": "2026-12-18T01:25:41.681Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:41:29.540Z",
       "page": null

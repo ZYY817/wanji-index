@@ -4,8 +4,8 @@
   "name": {
     "zh": "Total War: NAPOLEON – Definitive Edition"
   },
-  "summary": "Complete your Total War collection with this Definitive Edition of Total War: NAPOLEON, which includes all DLC and feature updates since the…",
-  "summaryEn": "Complete your Total War collection with this Definitive Edition of Total War: NAPOLEON, which includes all DLC and feature updates since the…",
+  "summary": "你的敌人众多，却无一人能与你比肩。化身拿破仑，或统率大不列颠、普鲁士等他的宿敌，在横跨欧洲、埃及与公海的宏大回合制战略战役与壮观的即时战斗中驰骋。",
+  "summaryEn": "Your enemies are many, your equals are none. Become Napoleon or lead his arch-rivals including Great Britain and Prussia in grand turn-based…",
   "genres": [
     "strategy"
   ],
@@ -18,9 +18,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/34030/",
-      "priceNote": "参考价 ¥ 68.00",
+      "priceNote": "参考价 ¥ 17.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 34030,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:22:44.814Z",
+    "syncedAt": "2026-12-18T01:25:27.959Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:41:22.492Z",
       "page": null

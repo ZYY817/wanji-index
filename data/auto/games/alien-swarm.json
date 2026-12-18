@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/630/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 630,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:17:25.567Z",
+    "syncedAt": "2026-12-18T01:19:54.750Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:37:14.646Z",
       "page": "Alien Swarm"

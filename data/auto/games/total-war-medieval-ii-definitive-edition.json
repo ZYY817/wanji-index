@@ -5,8 +5,8 @@
     "zh": "全面战争：中世纪2 - 终极版",
     "en": "Total War: MEDIEVAL II – Definitive Edition"
   },
-  "summary": "Spanning the most turbulent era in Western history, your quest for territory and power takes you through Europe, Africa, the Middle East, an…",
-  "summaryEn": "Spanning the most turbulent era in Western history, your quest for territory and power takes you through Europe, Africa, the Middle East, an…",
+  "summary": "主宰中世纪世界。在跨越五个世纪的中世纪战争中，以精明的外交、狡诈的谋略与纯粹的军力扩张你的王国——历史题材回合制战略与史诗即时战斗在此无缝融合。",
+  "summaryEn": "Dominate the Medieval world. Expand your kingdom through shrewd diplomacy, cunning subterfuge and sheer military might across five centuries…",
   "genres": [
     "strategy"
   ],
@@ -20,9 +20,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/4700/",
-      "priceNote": "参考价 ¥ 68.00",
+      "priceNote": "参考价 ¥ 17.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 4700,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:22:41.431Z",
+    "syncedAt": "2026-12-18T01:25:24.610Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:41:21.066Z",
       "page": null

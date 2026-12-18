@@ -5,7 +5,7 @@
     "zh": "隔离区-丧尸末日生存",
     "en": "ZED ZONE"
   },
-  "summary": "大灾变已经到来，执行任务的你不幸坠机被困在隔离区，这里到处都是丧尸和变异怪物，想要逃离这里，你必须努力搜集原料，升级技能，建造避难所，击败尸潮和神秘的机甲，最终寻得一线生机。",
+  "summary": "多人联机×丧尸生存，支持单人或最多8人在线合作。大灾变已经到来，执行任务的你不幸坠机被困在隔离区，这里到处都是丧尸和变异怪物。不管是在尸潮模式中并肩守护营地，还是在无法逃离的灾变模式里艰难求生，你都必须努力搜集原料、升级技能、建造避难所。",
   "summaryEn": "A great catastrophe has struck. While on a mission, your aircraft crashes and you are trapped in the Zed Zone.",
   "genres": [
     "action",
@@ -21,9 +21,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1211600/",
-      "priceNote": "参考价 ¥ 48.00",
+      "priceNote": "参考价 ¥ 28.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 1211600,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:23:08.651Z",
+    "syncedAt": "2026-12-18T01:25:51.937Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:41:33.770Z",
       "page": "ZED ZONE"

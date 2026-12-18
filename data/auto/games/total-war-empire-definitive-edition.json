@@ -5,8 +5,8 @@
     "zh": "全面战争：帝国 - 终极版",
     "en": "Total War: EMPIRE – Definitive Edition"
   },
-  "summary": "掌控海陆霸权, 建立新的国家及征服全世界。",
-  "summaryEn": "Command the seas, control the land, forge a new nation, and conquer the globe.",
+  "summary": "掌控陆地，统御海洋，缔造新国家，征服全球。率领历史上最伟大的帝国之一走向决定性胜利或惨痛失败，战略回合制的帝国建设与史诗即时战斗皆由你驾驭。",
+  "summaryEn": "Control the land, command the seas, forge a new nation and conquer the globe.",
   "genres": [
     "strategy"
   ],
@@ -20,9 +20,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/10500/",
-      "priceNote": "参考价 ¥ 68.00",
+      "priceNote": "参考价 ¥ 17.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 10500,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:22:38.083Z",
+    "syncedAt": "2026-12-18T01:25:21.215Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:41:18.420Z",
       "page": null

@@ -1,0 +1,21 @@
+{
+  "id": "auto-epic-my-time-at-sandrock-20261217",
+  "gameTitle": "My Time at Sandrock",
+  "type": "limited",
+  "platform": "epic",
+  "url": "https://store.epicgames.com/zh-CN/p/my-time-at-sandrock",
+  "claimNote": "Epic 每周限免，领取后永久保留在库中",
+  "claimNoteEn": "Epic weekly freebie — yours to keep once claimed",
+  "startDate": "2026-12-17T16:00:00.000Z",
+  "endDate": "2026-12-18T16:00:00.000Z",
+  "checkedAt": "2026-12-18",
+  "linkHealth": "ok",
+  "note": "来自 Epic 官方免费游戏接口，自动更新；截止时间以 Epic 页面为准",
+  "art": {
+    "wide": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+    "tall": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S2_1200x1600-2b9676663f5d2becfd7e343c719e454a"
+  },
+  "createdAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "publishStatus": "published"
+}

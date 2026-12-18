@@ -19,9 +19,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1245620/",
-      "priceNote": "参考价 ¥ 298.00",
+      "priceNote": "参考价 ¥ 193.70",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 1245620,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:16:20.987Z",
+    "syncedAt": "2026-12-18T01:18:49.700Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:02:25.977Z",
       "page": "Elden Ring"

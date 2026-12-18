@@ -17,9 +17,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/10680/",
-      "priceNote": "参考价 ¥ 50.00",
+      "priceNote": "参考价 ¥ 10.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 10680,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:17:29.017Z",
+    "syncedAt": "2026-12-18T01:19:58.256Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:37:16.046Z",
       "page": "Aliens vs. Predator (2010)"

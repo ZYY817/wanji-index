@@ -1,4 +1,13 @@
 {
+  "auto-epic-my-time-at-sandrock-20261217": {
+    "steamAppId": "1084600",
+    "zh": "沙石镇时光",
+    "genres": [
+      "adventure",
+      "casual",
+      "indie"
+    ]
+  },
   "auto-epic-strange-antiquities-e37660-20261203": {
     "steamAppId": "2885870",
     "genres": [
@@ -713,6 +722,12 @@
     "genres": [
       "action",
       "adventure"
+    ]
+  },
+  "auto-wknd-24010": {
+    "steamAppId": "24010",
+    "genres": [
+      "simulation"
     ]
   },
   "auto-wknd-2590": {

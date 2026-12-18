@@ -20,9 +20,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/100/",
-      "priceNote": "参考价 ¥ 35.00",
+      "priceNote": "参考价 ¥ 7.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-18"
     }
   ],
   "steamAppId": 100,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-18",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-18",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-10T10:19:23.303Z",
+    "syncedAt": "2026-12-18T01:21:56.854Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:02:06.219Z",
       "page": null
