@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/4115450/",
       "priceNote": "参考价 ¥ 268.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 4115450,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:33:13.656Z",
+    "syncedAt": "2026-12-19T01:11:09.642Z",
     "pcgw": {
       "syncedAt": "2026-12-13T09:32:34.584Z",
       "page": "Phantom Blade Zero"

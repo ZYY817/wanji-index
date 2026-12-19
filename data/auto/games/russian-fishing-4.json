@@ -53,13 +53,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-18",
   "createdAt": "2026-11-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-18T01:24:37.115Z",
     "pcgw": {
-      "syncedAt": "2026-11-18T03:35:24.905Z",
+      "syncedAt": "2026-12-19T01:15:20.792Z",
       "page": "Russian Fishing 4"
     }
   }

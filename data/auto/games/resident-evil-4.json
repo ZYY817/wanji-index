@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/2050650/",
       "priceNote": "参考价 ¥ 49.50",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 2050650,
@@ -48,13 +48,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:33:45.058Z",
+    "syncedAt": "2026-12-19T01:11:41.010Z",
     "pcgw": {
       "syncedAt": "2026-12-13T09:32:43.927Z",
       "page": null

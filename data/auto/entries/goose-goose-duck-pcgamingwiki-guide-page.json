@@ -1,0 +1,15 @@
+{
+  "id": "goose-goose-duck-pcgamingwiki-guide-page",
+  "name": "Goose Goose Duck 技术资料页",
+  "nameEn": "Goose Goose Duck on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "goose-goose-duck",
+  "url": "https://www.pcgamingwiki.com/wiki/Goose_Goose_Duck",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-19",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

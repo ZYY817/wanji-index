@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/548430/",
       "priceNote": "参考价 ¥ 32.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 548430,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:29:22.825Z",
+    "syncedAt": "2026-12-19T01:07:14.928Z",
     "pcgw": {
       "syncedAt": "2026-12-13T09:32:20.712Z",
       "page": "Deep Rock Galactic"

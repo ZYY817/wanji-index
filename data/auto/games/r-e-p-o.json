@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/3241660/",
       "priceNote": "参考价 ¥ 22.75",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 3241660,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:33:34.568Z",
+    "syncedAt": "2026-12-19T01:11:30.626Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:04:32.778Z",
       "page": "R.E.P.O."

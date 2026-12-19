@@ -52,13 +52,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-18",
   "createdAt": "2026-11-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-18T01:22:20.505Z",
     "pcgw": {
-      "syncedAt": "2026-11-18T03:35:20.931Z",
+      "syncedAt": "2026-12-19T01:15:16.260Z",
       "page": "Dirty Bomb"
     }
   },

@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1366540/",
       "priceNote": "参考价 ¥ 56.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 1366540,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:29:50.400Z",
+    "syncedAt": "2026-12-19T01:07:42.913Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:30.368Z",
       "page": "Dyson Sphere Program"

@@ -18,7 +18,7 @@
       "url": "https://store.steampowered.com/app/1973530/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 1973530,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:31:57.961Z",
+    "syncedAt": "2026-12-19T01:09:52.795Z",
     "pcgw": {
       "syncedAt": "2026-11-29T02:55:56.000Z",
       "page": "Limbus Company"

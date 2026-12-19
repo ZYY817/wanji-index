@@ -19,9 +19,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1832640/",
-      "priceNote": "参考价 ¥ 11.00",
+      "priceNote": "参考价 ¥ 4.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 1832640,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:32:18.517Z",
+    "syncedAt": "2026-12-19T01:10:13.596Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:48.988Z",
       "page": "Mirror 2: Project X"

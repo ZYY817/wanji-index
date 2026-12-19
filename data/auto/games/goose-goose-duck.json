@@ -1,0 +1,76 @@
+{
+  "id": "goose-goose-duck",
+  "slug": "goose-goose-duck",
+  "name": {
+    "zh": "Goose Goose Duck"
+  },
+  "summary": "Goose Goose Duck 是一款最多支持16名玩家的社交推理游戏。玩家被分成不同的小组，每个小组都有各自的目标。完成团队的目标即可获胜！",
+  "summaryEn": "Goose Goose Duck is a game of social deduction for up to 16 players.",
+  "genres": [
+    "casual",
+    "indie",
+    "mmo",
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/1568590/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-19"
+    }
+  ],
+  "steamAppId": 1568590,
+  "developers": [
+    "Gaggle Studios, Inc."
+  ],
+  "publishers": [
+    "Gaggle Studios, Inc."
+  ],
+  "releaseDate": "2021 年 10 月 3 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7\n处理器: Intel Core2 Duo 2.4ghz+\n内存: 2 GB RAM\n显卡: Integrated Graphics\nDirectX 版本: 9.0\n网络: 宽带互联网连接\n存储空间: 需要 400 MB 可用空间\n附注事项: Proximity Chat Req 10Mbps Up/Down",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel Core i-5 2.8Ghz\n内存: 4 GB RAM\n显卡: Nvidia 600 Series GPU or Equivalent\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 500 MB 可用空间\n附注事项: Proximity Chat Req 10Mbps Up/Down"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Windows 7\nProcessor: Intel Core2 Duo 2.4ghz+\nMemory: 2 GB RAM\nGraphics: Integrated Graphics\nDirectX: Version 9.0\nNetwork: Broadband Internet connection\nStorage: 400 MB available space\nAdditional Notes: Proximity Chat Req 10Mbps Up/Down",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel Core i-5 2.8Ghz\nMemory: 4 GB RAM\nGraphics: Nvidia 600 Series GPU or Equivalent\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 500 MB available space\nAdditional Notes: Proximity Chat Req 10Mbps Up/Down"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1568590/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Goose_Goose_Duck"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-19",
+  "createdAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-19T01:15:04.243Z",
+    "pcgw": {
+      "syncedAt": "2026-12-19T01:15:17.759Z",
+      "page": "Goose Goose Duck"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Gaggle Studios INC\\Goose Goose Duck\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

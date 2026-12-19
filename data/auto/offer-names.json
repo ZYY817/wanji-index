@@ -8,6 +8,15 @@
       "indie"
     ]
   },
+  "auto-epic-plateup-a99631-20261218": {
+    "steamAppId": "1599600",
+    "zh": "速速上菜！",
+    "genres": [
+      "action",
+      "casual",
+      "indie"
+    ]
+  },
   "auto-epic-strange-antiquities-e37660-20261203": {
     "steamAppId": "2885870",
     "genres": [
@@ -53,6 +62,14 @@
       "simulation"
     ]
   },
+  "auto-f2p-1568590": {
+    "steamAppId": "1568590",
+    "genres": [
+      "casual",
+      "indie",
+      "mmo"
+    ]
+  },
   "auto-f2p-1677740": {
     "steamAppId": "1677740",
     "genres": [
@@ -88,12 +105,6 @@
   "auto-f2p-1840": {
     "steamAppId": "1840",
     "genres": []
-  },
-  "auto-f2p-204450": {
-    "steamAppId": "204450",
-    "genres": [
-      "action"
-    ]
   },
   "auto-f2p-211500": {
     "steamAppId": "211500",
@@ -331,14 +342,6 @@
       "indie"
     ]
   },
-  "auto-gp-3862": {
-    "steamAppId": "4201500",
-    "genres": [
-      "indie",
-      "simulation",
-      "strategy"
-    ]
-  },
   "auto-gp-3863": {
     "steamAppId": "790290",
     "genres": [
@@ -362,6 +365,14 @@
       "racing"
     ]
   },
+  "auto-gp-3894": {
+    "steamAppId": "834740",
+    "genres": [
+      "casual",
+      "indie",
+      "strategy"
+    ]
+  },
   "auto-steam-204450-20261210": {
     "steamAppId": "204450",
     "genres": [
@@ -372,6 +383,13 @@
     "steamAppId": "204450",
     "genres": [
       "action"
+    ]
+  },
+  "auto-steam-5711280-20261219": {
+    "steamAppId": "5711280",
+    "genres": [
+      "action",
+      "casual"
     ]
   },
   "auto-steam-785890-20261030": {

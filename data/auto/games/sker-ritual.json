@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1492070/",
       "priceNote": "参考价 ¥ 20.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 1492070,
@@ -48,13 +48,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:34:23.793Z",
+    "syncedAt": "2026-12-19T01:12:19.431Z",
     "pcgw": {
       "syncedAt": "2026-11-29T02:56:10.945Z",
       "page": "Sker Ritual"

@@ -20,9 +20,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/3164500/",
-      "priceNote": "参考价 ¥ 76.00",
+      "priceNote": "参考价 ¥ 45.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 3164500,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:34:09.925Z",
+    "syncedAt": "2026-12-19T01:12:05.527Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:04:43.017Z",
       "page": "Schedule I"

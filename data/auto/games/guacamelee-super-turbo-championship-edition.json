@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/275390/",
       "priceNote": "参考价 ¥ 14.75",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 275390,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:30:49.106Z",
+    "syncedAt": "2026-12-19T01:08:43.108Z",
     "pcgw": {
       "syncedAt": "2026-12-13T09:32:28.929Z",
       "page": "Guacamelee! Super Turbo Championship Edition"

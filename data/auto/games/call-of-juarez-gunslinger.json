@@ -15,11 +15,11 @@
   "channels": [
     {
       "platform": "steam",
-      "type": "free",
+      "type": "buy",
       "url": "https://store.steampowered.com/app/204450/",
-      "priceNote": "免费开玩",
+      "priceNote": "参考价 ¥ 5.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 204450,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-12-11",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:37:13.049Z",
+    "syncedAt": "2026-12-19T01:06:32.719Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:37:43.066Z",
       "page": "Call of Juarez: Gunslinger"

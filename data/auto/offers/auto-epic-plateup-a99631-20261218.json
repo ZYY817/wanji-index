@@ -1,0 +1,21 @@
+{
+  "id": "auto-epic-plateup-a99631-20261218",
+  "gameTitle": "PlateUp!",
+  "type": "limited",
+  "platform": "epic",
+  "url": "https://store.epicgames.com/zh-CN/p/plateup-a99631",
+  "claimNote": "Epic 每周限免，领取后永久保留在库中",
+  "claimNoteEn": "Epic weekly freebie — yours to keep once claimed",
+  "startDate": "2026-12-18T16:00:00.000Z",
+  "endDate": "2026-12-19T16:00:00.000Z",
+  "checkedAt": "2026-12-19",
+  "linkHealth": "ok",
+  "note": "来自 Epic 官方免费游戏接口，自动更新；截止时间以 Epic 页面为准",
+  "art": {
+    "wide": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+    "tall": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-sha2v.png"
+  },
+  "createdAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "publishStatus": "published"
+}

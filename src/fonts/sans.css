@@ -1,4 +1,4 @@
-/* 由 scripts/subset-fonts.mjs 生成，勿手改。来源：@fontsource-variable/noto-sans-sc（已裁剪为网站用到的 2153 个字符） */
+/* 由 scripts/subset-fonts.mjs 生成，勿手改。来源：@fontsource-variable/noto-sans-sc（已裁剪为网站用到的 2152 个字符） */
 
 @font-face {
   font-family: 'Noto Sans SC Variable';
@@ -393,7 +393,7 @@
   font-display: swap;
   font-weight: 100 900;
   src: url(./sans/sans-91.woff2) format('woff2-variations');
-  unicode-range: U+1ecb,U+202f;
+  unicode-range: U+202f;
 }
 
 @font-face {
@@ -592,15 +592,6 @@
   font-weight: 100 900;
   src: url(./sans/sans-cyrillic.woff2) format('woff2-variations');
   unicode-range: U+430-431,U+433-435,U+438,U+43a-43e,U+440-441,U+44a;
-}
-
-@font-face {
-  font-family: 'Noto Sans SC Variable';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 100 900;
-  src: url(./sans/sans-vietnamese.woff2) format('woff2-variations');
-  unicode-range: U+1ecb;
 }
 
 @font-face {

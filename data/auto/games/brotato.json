@@ -23,9 +23,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1942280/",
-      "priceNote": "参考价 ¥ 22.00",
+      "priceNote": "参考价 ¥ 13.20",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 1942280,
@@ -56,13 +56,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:28:41.305Z",
+    "syncedAt": "2026-12-19T01:06:29.278Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:14.884Z",
       "page": "Brotato"

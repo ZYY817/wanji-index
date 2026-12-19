@@ -1,16 +1,16 @@
 {
-  "id": "auto-f2p-204450",
-  "gameTitle": "Call of Juarez: Gunslinger",
+  "id": "auto-f2p-1568590",
+  "gameTitle": "Goose Goose Duck",
   "type": "permanent",
   "platform": "steam",
-  "url": "https://store.steampowered.com/app/204450/",
+  "url": "https://store.steampowered.com/app/1568590/",
   "claimNote": "免费开玩",
   "claimNoteEn": "Free to play",
-  "steamAppId": "204450",
-  "checkedAt": "2026-12-12",
+  "steamAppId": "1568590",
+  "checkedAt": "2026-12-19",
   "linkHealth": "ok",
   "note": "来自站内目录收录游戏的商店页信息（含付费转免费），自动更新；游戏内可能有付费内容",
-  "createdAt": "2026-12-11",
-  "updatedAt": "2026-12-12",
+  "createdAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published"
 }

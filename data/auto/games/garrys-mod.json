@@ -21,9 +21,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/4000/",
-      "priceNote": "参考价 ¥ 36.00",
+      "priceNote": "参考价 ¥ 18.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-19"
     }
   ],
   "steamAppId": 4000,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-11T11:30:28.492Z",
+    "syncedAt": "2026-12-19T01:08:22.138Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:02:33.090Z",
       "page": "Garry's Mod"
