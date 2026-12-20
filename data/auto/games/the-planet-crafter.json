@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/1284190/",
       "priceNote": "参考价 ¥ 44.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-20"
     }
   ],
   "steamAppId": 1284190,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-20",
   "createdAt": "2026-12-12",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-20",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-12T11:47:32.156Z",
+    "syncedAt": "2026-12-20T00:37:54.080Z",
     "pcgw": {
       "syncedAt": "2026-12-12T11:48:07.668Z",
       "page": "The Planet Crafter"

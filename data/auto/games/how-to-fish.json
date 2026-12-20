@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/4001890/",
       "priceNote": "参考价 ¥ 20.46",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-20"
     }
   ],
   "steamAppId": 4001890,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-20",
   "createdAt": "2026-12-12",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-20",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-12T11:47:56.323Z",
+    "syncedAt": "2026-12-20T00:37:43.322Z",
     "pcgw": {
       "syncedAt": "2026-12-12T11:48:04.731Z",
       "page": "How to Fish"

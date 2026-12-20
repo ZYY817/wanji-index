@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1527950/",
       "priceNote": "参考价 ¥ 48.16",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-20"
     }
   ],
   "steamAppId": 1527950,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-20",
   "createdAt": "2026-12-12",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-20",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-12T11:47:39.132Z",
+    "syncedAt": "2026-12-20T00:38:01.114Z",
     "pcgw": {
       "syncedAt": "2026-12-12T11:48:11.744Z",
       "page": "Wartales"

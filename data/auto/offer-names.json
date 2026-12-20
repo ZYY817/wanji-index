@@ -202,6 +202,13 @@
       "mmo"
     ]
   },
+  "auto-f2p-5711280": {
+    "steamAppId": "5711280",
+    "genres": [
+      "action",
+      "casual"
+    ]
+  },
   "auto-f2p-588430": {
     "steamAppId": "588430",
     "genres": [
@@ -350,13 +357,6 @@
       "casual"
     ]
   },
-  "auto-gp-3866": {
-    "steamAppId": "339850",
-    "genres": [
-      "adventure",
-      "indie"
-    ]
-  },
   "auto-gp-3886": {
     "steamAppId": "1619810",
     "genres": [
@@ -386,6 +386,13 @@
     ]
   },
   "auto-steam-5711280-20261219": {
+    "steamAppId": "5711280",
+    "genres": [
+      "action",
+      "casual"
+    ]
+  },
+  "auto-steam-5711280-20261220": {
     "steamAppId": "5711280",
     "genres": [
       "action",

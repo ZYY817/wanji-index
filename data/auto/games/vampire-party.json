@@ -1,0 +1,62 @@
+{
+  "id": "vampire-party",
+  "slug": "vampire-party",
+  "name": {
+    "zh": "Vampire Party"
+  },
+  "summary": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+  "summaryEn": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+  "genres": [
+    "action",
+    "casual"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/5711280/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-20"
+    }
+  ],
+  "steamAppId": 5711280,
+  "developers": [
+    "poncle"
+  ],
+  "publishers": [
+    "poncle"
+  ],
+  "releaseDate": "2026 年 12 月 18 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64-bit (version 21H1 or newer)\n处理器: Intel Core i3-4130 / AMD FX-6300 or equivalent (x64 with SSE2)\n内存: 4 GB RAM\n显卡: NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 620, 2 GB VRAM\nDirectX 版本: 11\n存储空间: 需要 2 GB 可用空间\n附注事项: Controllers recommended for local multiplayer.",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit (version 21H1 or newer)\nProcessor: Intel Core i3-4130 / AMD FX-6300 or equivalent (x64 with SSE2)\nMemory: 4 GB RAM\nGraphics: NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 620, 2 GB VRAM\nDirectX: Version 11\nStorage: 2 GB available space\nAdditional Notes: Controllers recommended for local multiplayer.",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/5711280/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-20",
+  "createdAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-20T00:38:30.799Z",
+    "pcgw": {
+      "syncedAt": "2026-12-20T00:38:32.289Z",
+      "page": null
+    }
+  }
+}
