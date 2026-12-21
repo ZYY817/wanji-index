@@ -1,0 +1,21 @@
+{
+  "id": "auto-epic-graveyard-keeper-fa5116-20261220",
+  "gameTitle": "Graveyard Keeper",
+  "type": "limited",
+  "platform": "epic",
+  "url": "https://store.epicgames.com/zh-CN/p/graveyard-keeper-fa5116",
+  "claimNote": "Epic 每周限免，领取后永久保留在库中",
+  "claimNoteEn": "Epic weekly freebie — yours to keep once claimed",
+  "startDate": "2026-12-20T16:00:00.000Z",
+  "endDate": "2026-12-21T16:00:00.000Z",
+  "checkedAt": "2026-12-21",
+  "linkHealth": "ok",
+  "note": "来自 Epic 官方免费游戏接口，自动更新；截止时间以 Epic 页面为准",
+  "art": {
+    "wide": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+    "tall": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-hmbzj.png"
+  },
+  "createdAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "publishStatus": "published"
+}

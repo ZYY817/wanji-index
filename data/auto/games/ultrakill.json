@@ -54,13 +54,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-19",
   "createdAt": "2026-11-20",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-19T01:13:40.130Z",
     "pcgw": {
-      "syncedAt": "2026-11-20T02:56:36.582Z",
+      "syncedAt": "2026-12-21T01:03:38.182Z",
       "page": "Ultrakill"
     }
   },

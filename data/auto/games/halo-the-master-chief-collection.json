@@ -17,9 +17,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/976730/",
-      "priceNote": "参考价 ¥ 269.00",
+      "priceNote": "参考价 ¥ 67.25",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-13"
+      "checkedAt": "2026-12-21"
     }
   ],
   "steamAppId": 976730,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-13",
+  "checkedAt": "2026-12-21",
   "createdAt": "2026-11-15",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-21",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-13T09:31:19.628Z",
+    "syncedAt": "2026-12-21T01:02:27.547Z",
     "pcgw": {
       "syncedAt": "2026-12-15T15:58:49.554Z",
       "page": "Halo: The Master Chief Collection"

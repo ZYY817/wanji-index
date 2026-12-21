@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1282100/",
       "priceNote": "参考价 ¥ 24.50",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-13"
+      "checkedAt": "2026-12-21"
     }
   ],
   "steamAppId": 1282100,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-13",
+  "checkedAt": "2026-12-21",
   "createdAt": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-21",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-13T09:32:12.789Z",
+    "syncedAt": "2026-12-21T01:02:47.985Z",
     "pcgw": {
       "syncedAt": "2026-12-13T09:32:39.942Z",
       "page": "Remnant II"

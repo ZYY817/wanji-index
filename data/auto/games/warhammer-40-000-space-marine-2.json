@@ -51,13 +51,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-19",
   "createdAt": "2026-11-20",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-19T01:14:25.898Z",
     "pcgw": {
-      "syncedAt": "2026-11-20T02:56:39.599Z",
+      "syncedAt": "2026-12-21T01:03:41.295Z",
       "page": "Warhammer 40,000: Space Marine II"
     }
   }

@@ -1,4 +1,12 @@
 {
+  "auto-epic-graveyard-keeper-fa5116-20261220": {
+    "steamAppId": "599140",
+    "genres": [
+      "adventure",
+      "indie",
+      "rpg"
+    ]
+  },
   "auto-epic-my-time-at-sandrock-20261217": {
     "steamAppId": "1084600",
     "zh": "沙石镇时光",
@@ -347,14 +355,6 @@
     "steamAppId": "5057050",
     "genres": [
       "indie"
-    ]
-  },
-  "auto-gp-3863": {
-    "steamAppId": "790290",
-    "genres": [
-      "action",
-      "adventure",
-      "casual"
     ]
   },
   "auto-gp-3886": {
