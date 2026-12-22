@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1022450/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-22"
     }
   ],
   "steamAppId": 1022450,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-22",
   "createdAt": "2026-12-14",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-22",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-14T09:56:09.054Z",
+    "syncedAt": "2026-12-22T03:11:53.521Z",
     "pcgw": {
       "syncedAt": "2026-12-14T09:58:05.422Z",
       "page": "War Selection"

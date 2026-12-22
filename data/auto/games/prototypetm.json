@@ -18,9 +18,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/10150/",
-      "priceNote": "参考价 ¥ 139.00",
+      "priceNote": "参考价 ¥ 41.70",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-22"
     }
   ],
   "steamAppId": 10150,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-22",
   "createdAt": "2026-12-14",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-22",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-14T09:55:43.850Z",
+    "syncedAt": "2026-12-22T03:11:26.011Z",
     "pcgw": {
       "syncedAt": "2026-12-14T09:57:49.320Z",
       "page": "Prototype"

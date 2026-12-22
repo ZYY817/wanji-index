@@ -19,9 +19,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1044720/",
-      "priceNote": "参考价 ¥ 128.00",
+      "priceNote": "参考价 ¥ 64.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-22"
     }
   ],
   "steamAppId": 1044720,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-22",
   "createdAt": "2026-12-14",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-22",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-14T09:56:29.337Z",
+    "syncedAt": "2026-12-22T03:11:05.466Z",
     "pcgw": {
       "syncedAt": "2026-12-14T09:57:33.060Z",
       "page": "Farthest Frontier"

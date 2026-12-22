@@ -19,9 +19,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1059990/",
-      "priceNote": "参考价 ¥ 50.00",
+      "priceNote": "参考价 ¥ 15.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-22"
     }
   ],
   "steamAppId": 1059990,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-22",
   "createdAt": "2026-12-14",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-22",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-14T09:56:44.498Z",
+    "syncedAt": "2026-12-22T03:11:46.625Z",
     "pcgw": {
       "syncedAt": "2026-12-14T09:58:02.232Z",
       "page": "Trombone Champ"

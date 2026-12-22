@@ -17,9 +17,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1017900/",
-      "priceNote": "参考价 ¥ 71.00",
+      "priceNote": "参考价 ¥ 47.57",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-22"
     }
   ],
   "steamAppId": 1017900,
@@ -48,13 +48,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-22",
   "createdAt": "2026-12-14",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-22",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-14T09:56:05.729Z",
+    "syncedAt": "2026-12-22T03:10:51.740Z",
     "pcgw": {
       "syncedAt": "2026-12-14T09:57:27.029Z",
       "page": "Age of Empires: Definitive Edition"

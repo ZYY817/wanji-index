@@ -18,9 +18,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/1040200/",
-      "priceNote": "参考价 ¥ 99.00",
+      "priceNote": "参考价 ¥ 69.30",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-22"
     }
   ],
   "steamAppId": 1040200,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-22",
   "createdAt": "2026-12-14",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-22",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-14T09:56:22.557Z",
+    "syncedAt": "2026-12-22T03:10:58.637Z",
     "pcgw": {
       "syncedAt": "2026-12-14T09:57:30.082Z",
       "page": "Crime Scene Cleaner"
