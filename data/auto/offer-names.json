@@ -7,6 +7,15 @@
       "strategy"
     ]
   },
+  "auto-epic-dungeon-clawler-e9f16f-20261222": {
+    "steamAppId": "2356780",
+    "zh": "抓抓地牢",
+    "genres": [
+      "action",
+      "casual",
+      "rpg"
+    ]
+  },
   "auto-epic-graveyard-keeper-fa5116-20261220": {
     "steamAppId": "599140",
     "genres": [
@@ -54,6 +63,14 @@
     "genres": [
       "casual",
       "strategy"
+    ]
+  },
+  "auto-f2p-109600": {
+    "steamAppId": "109600",
+    "genres": [
+      "action",
+      "adventure",
+      "mmo"
     ]
   },
   "auto-f2p-1180380": {
@@ -174,12 +191,27 @@
       "indie"
     ]
   },
+  "auto-f2p-232770": {
+    "steamAppId": "232770",
+    "genres": [
+      "action",
+      "indie"
+    ]
+  },
   "auto-f2p-24200": {
     "steamAppId": "24200",
     "genres": [
       "action",
       "adventure",
       "mmo"
+    ]
+  },
+  "auto-f2p-2709570": {
+    "steamAppId": "2709570",
+    "genres": [
+      "casual",
+      "indie",
+      "simulation"
     ]
   },
   "auto-f2p-333930": {
@@ -509,6 +541,13 @@
     "genres": [
       "action",
       "adventure"
+    ]
+  },
+  "auto-trial-236850": {
+    "steamAppId": "236850",
+    "genres": [
+      "simulation",
+      "strategy"
     ]
   },
   "auto-trial-3164500": {

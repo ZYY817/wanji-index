@@ -1,0 +1,15 @@
+{
+  "id": "xcom-2-steam-mod",
+  "name": "XCOM 2 创意工坊",
+  "nameEn": "XCOM 2 Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "xcom-2",
+  "url": "https://steamcommunity.com/app/268500/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

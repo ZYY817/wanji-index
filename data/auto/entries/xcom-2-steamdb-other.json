@@ -1,0 +1,15 @@
+{
+  "id": "xcom-2-steamdb-other",
+  "name": "XCOM 2 价格与版本史",
+  "nameEn": "XCOM 2 on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "xcom-2",
+  "url": "https://steamdb.info/app/268500/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

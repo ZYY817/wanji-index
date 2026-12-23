@@ -1,0 +1,15 @@
+{
+  "id": "neverwinter-nexus-mods-mod",
+  "name": "Neverwinter Nexus Mods 专区",
+  "nameEn": "Neverwinter on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "neverwinter",
+  "url": "https://www.nexusmods.com/neverwinter",
+  "note": "Nexus 上的 MOD 专区，共 213 个 MOD",
+  "noteEn": "Nexus Mods hub with 213 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

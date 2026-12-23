@@ -1,0 +1,15 @@
+{
+  "id": "europa-universalis-iv-steam-mod",
+  "name": "Europa Universalis IV 创意工坊",
+  "nameEn": "Europa Universalis IV Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "europa-universalis-iv",
+  "url": "https://steamcommunity.com/app/236850/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

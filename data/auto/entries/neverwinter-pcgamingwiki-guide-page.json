@@ -1,0 +1,15 @@
+{
+  "id": "neverwinter-pcgamingwiki-guide-page",
+  "name": "Neverwinter 技术资料页",
+  "nameEn": "Neverwinter on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "neverwinter",
+  "url": "https://www.pcgamingwiki.com/wiki/Neverwinter",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

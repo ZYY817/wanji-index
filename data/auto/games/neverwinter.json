@@ -1,0 +1,75 @@
+{
+  "id": "neverwinter",
+  "slug": "neverwinter",
+  "name": {
+    "zh": "Neverwinter"
+  },
+  "summary": "Neverwinter is a free, action MMORPG based on the acclaimed Dungeons & Dragons fantasy roleplaying game.",
+  "summaryEn": "Neverwinter is a free, action MMORPG based on the acclaimed Dungeons & Dragons fantasy roleplaying game.",
+  "genres": [
+    "action",
+    "adventure",
+    "mmo",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/109600/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-23"
+    }
+  ],
+  "steamAppId": 109600,
+  "developers": [
+    "Cryptic Studios"
+  ],
+  "publishers": [
+    "Arc Games"
+  ],
+  "releaseDate": "2013 年 12 月 5 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows® 10/11 (64-bit)\n处理器: Core 2 Duo 2.2Ghz (or equivalent AMD CPU)\n内存: 4 GB RAM\n显卡: NVidia GTX 460 (2011), AMD Radeon HD 8570 (2013), or Intel HD 4600 (2013) - (D3D 11 & 2018 or later driver required)\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 21 GB 可用空间\n声卡: DirectX 11 compatible sound chip or onboard audio capability with the latest sound drivers",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows® 10/11 (64-bit)\n处理器: Core i5-6xxx Quad Core or better\n内存: 6 GB RAM\n显卡: NVidia GeForce GTX 9xx or AMD Radeon RX 4xx or better\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 21 GB 可用空间\n声卡: DirectX 11 compatible sound chip or onboard audio capability with the latest sound drivers"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows® 10/11 (64-bit)\nProcessor: Core 2 Duo 2.2Ghz (or equivalent AMD CPU)\nMemory: 4 GB RAM\nGraphics: NVidia GTX 460 (2011), AMD Radeon HD 8570 (2013), or Intel HD 4600 (2013) - (D3D 11 & 2018 or later driver required)\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 21 GB available space\nSound Card: DirectX 11 compatible sound chip or onboard audio capability with the latest sound drivers",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows® 10/11 (64-bit)\nProcessor: Core i5-6xxx Quad Core or better\nMemory: 6 GB RAM\nGraphics: NVidia GeForce GTX 9xx or AMD Radeon RX 4xx or better\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 21 GB available space\nSound Card: DirectX 11 compatible sound chip or onboard audio capability with the latest sound drivers"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/109600/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Neverwinter"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-23",
+  "createdAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-23T02:02:15.126Z",
+    "pcgw": {
+      "syncedAt": "2026-12-23T02:03:21.038Z",
+      "page": "Neverwinter"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<Steam 安装目录>/Cryptic Studios/Neverwinter/Live/localdata",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

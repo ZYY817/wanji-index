@@ -1,0 +1,15 @@
+{
+  "id": "supermarket-together-nexus-mods-mod",
+  "name": "Supermarket Together Nexus Mods 专区",
+  "nameEn": "Supermarket Together on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "supermarket-together",
+  "url": "https://www.nexusmods.com/supermarkettogether",
+  "note": "Nexus 上的 MOD 专区，共 213 个 MOD",
+  "noteEn": "Nexus Mods hub with 213 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

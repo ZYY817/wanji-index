@@ -1,0 +1,15 @@
+{
+  "id": "assetto-corsa-nexus-mods-mod",
+  "name": "神力科莎 Assetto Corsa Nexus Mods 专区",
+  "nameEn": "Assetto Corsa on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "assetto-corsa",
+  "url": "https://www.nexusmods.com/assettocorsa",
+  "note": "Nexus 上的 MOD 专区，共 64 个 MOD",
+  "noteEn": "Nexus Mods hub with 64 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

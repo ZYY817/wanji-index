@@ -1,0 +1,102 @@
+{
+  "id": "xcom-2",
+  "slug": "xcom-2",
+  "name": {
+    "zh": "XCOM 2"
+  },
+  "summary": "外星人统治着地球，为人类许诺了一个美好的未来，但却在暗中隐藏着一个阴险的计划。作为面对着重重困难的游击势力领袖，您必须点燃全球的反抗之火消灭外星威胁并阻止人类灭绝。",
+  "summaryEn": "XCOM 2 is the sequel to XCOM: Enemy Unknown, the 2012 award-winning strategy game of the year.",
+  "genres": [
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/268500/",
+      "priceNote": "参考价 ¥ 14.85",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-23"
+    }
+  ],
+  "steamAppId": 268500,
+  "developers": [
+    "Firaxis Games",
+    "Feral Interactive (Mac)",
+    "Feral Interactive (Linux)"
+  ],
+  "publishers": [
+    "2K",
+    "Feral Interactive (Mac)",
+    "Feral Interactive (Linux)"
+  ],
+  "releaseDate": "2016 年 2 月 4 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows® 7, 64-bit\n处理器: Intel Core 2 Duo E4700 2.6 GHz or AMD Phenom 9950 Quad Core 2.6 GHz\n内存: 4 GB RAM\n显卡: 1GB ATI Radeon HD 5770, 1GB NVIDIA GeForce GTX 460 or better\nDirectX 版本: 11\n存储空间: 需要 45 GB 可用空间\n声卡: DirectX compatible sound card\n附注事项: Initial installation requires one-time Internet connection for Steam authentication; software installations required (included with the game) include Steam Client, Microsoft Visual C++2012 and 2013 Runtime Libraries and Microsoft DirectX.",
+    "recommended": "推荐配置:\n操作系统 *: Windows® 7, 64-bit\n处理器: 3GHz Quad Core\n内存: 8 GB RAM\n显卡: 2GB ATI Radeon HD 7970, 2GB NVIDIA GeForce GTX 770 or better\n存储空间: 需要 45 GB 可用空间\n声卡: DirectX compatible sound card"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows® 7, 64-bit\nProcessor: Intel Core 2 Duo E4700 2.6 GHz or AMD Phenom 9950 Quad Core 2.6 GHz\nMemory: 4 GB RAM\nGraphics: 1GB ATI Radeon HD 5770, 1GB NVIDIA GeForce GTX 460 or better\nDirectX: Version 11\nStorage: 45 GB available space\nSound Card: DirectX compatible sound card\nAdditional Notes: Initial installation requires one-time Internet connection for Steam authentication; software installations required (included with the game) include Steam Client, Microsoft Visual C++2012 and 2013 Runtime Libraries and Microsoft DirectX.",
+    "recommended": "Recommended:\nOS *: Windows® 7, 64-bit\nProcessor: 3GHz Quad Core\nMemory: 8 GB RAM\nGraphics: 2GB ATI Radeon HD 7970, 2GB NVIDIA GeForce GTX 770 or better\nStorage: 45 GB available space\nSound Card: DirectX compatible sound card"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/268500/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/XCOM_2"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-23",
+  "createdAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-23T02:02:39.121Z",
+    "pcgw": {
+      "syncedAt": "2026-12-23T02:03:30.333Z",
+      "page": "XCOM 2"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\XCOM2\\XComGame\\SaveData\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\XCOM2\\XComGame\\Config\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Game crashes to desktop when performing an action",
+      "url": "https://www.pcgamingwiki.com/wiki/XCOM_2#Game_crashes_to_desktop_when_performing_an_action",
+      "fixed": false
+    },
+    {
+      "title": "Game launcher won't start",
+      "url": "https://www.pcgamingwiki.com/wiki/XCOM_2#Game_launcher_won't_start",
+      "fixed": true
+    },
+    {
+      "title": "Game spams you with \"Redscreen errors\"",
+      "url": "https://www.pcgamingwiki.com/wiki/XCOM_2#Game_spams_you_with_%22Redscreen_errors%22",
+      "fixed": true
+    }
+  ]
+}

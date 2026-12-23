@@ -1,0 +1,100 @@
+{
+  "id": "assetto-corsa",
+  "slug": "assetto-corsa",
+  "name": {
+    "zh": "神力科莎 Assetto Corsa",
+    "en": "Assetto Corsa"
+  },
+  "summary": "《神力科莎 Assetto Corsa》1.16版本推出了全新镭射扫描“Laguna Seca“赛道，7款全新车型，当中包括了备受期待的阿尔法·罗密欧Giulia Quadrifoglio！请查看更新日志，获取更多信息！",
+  "summaryEn": "Assetto Corsa v1.16 introduces the new \"Laguna Seca\" laser-scanned track, 7 new cars among which the eagerly awaited Alfa Romeo Giulia Quadr…",
+  "genres": [
+    "indie",
+    "racing",
+    "simulation",
+    "sports"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/244210/",
+      "priceNote": "参考价 ¥ 19.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-23"
+    }
+  ],
+  "steamAppId": 244210,
+  "developers": [
+    "Kunos Simulazioni"
+  ],
+  "publishers": [
+    "505 Games"
+  ],
+  "releaseDate": "2014 年 12 月 19 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows 7 Sp1 - 8 - 8.1 - 10\n处理器: AMD Athlon X2 2.8 GHZ, Intel Core 2 Duo 2.4 GHZ\n内存: 2 GB RAM\n显卡: DirectX 10.1 (e.g. AMD Radeon HD 6450, Nvidia GeForce GT 460)\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 15 GB 可用空间\n声卡: Integrated\n支持 VR: SteamVR or Oculus PC. Keyboard or gamepad required",
+    "recommended": "推荐配置:\n操作系统 *: Windows 7 Sp1 - 8 - 8.1 - 10\n处理器: AMD Six-Core CPU, Intel Quad-Core CPU\n内存: 6 GB RAM\n显卡: DirectX 11 (e.g. AMD Radeon 290x, Nvidia GeForce GTX 970)\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 30 GB 可用空间\n声卡: Integrated"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows 7 Sp1 - 8 - 8.1 - 10\nProcessor: AMD Athlon X2 2.8 GHZ, Intel Core 2 Duo 2.4 GHZ\nMemory: 2 GB RAM\nGraphics: DirectX 10.1 (e.g. AMD Radeon HD 6450, Nvidia GeForce GT 460)\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 15 GB available space\nSound Card: Integrated\nVR Support: SteamVR or Oculus PC. Keyboard or gamepad required",
+    "recommended": "Recommended:\nOS *: Windows 7 Sp1 - 8 - 8.1 - 10\nProcessor: AMD Six-Core CPU, Intel Quad-Core CPU\nMemory: 6 GB RAM\nGraphics: DirectX 11 (e.g. AMD Radeon 290x, Nvidia GeForce GTX 970)\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 30 GB available space\nSound Card: Integrated"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/244210/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Assetto_Corsa"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-23",
+  "createdAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-23T02:02:33.950Z",
+    "pcgw": {
+      "syncedAt": "2026-12-23T02:03:14.834Z",
+      "page": "Assetto Corsa"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Assetto Corsa\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Assetto Corsa\\cfg\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Gray screen hang after introduction",
+      "url": "https://www.pcgamingwiki.com/wiki/Assetto_Corsa#Gray_screen_hang_after_introduction",
+      "fixed": true
+    },
+    {
+      "title": "The sim will not start after clicking on \"start engine\"",
+      "url": "https://www.pcgamingwiki.com/wiki/Assetto_Corsa#The_sim_will_not_start_after_clicking_on_%22start_engine%22",
+      "fixed": true
+    },
+    {
+      "title": "Black or white screen in launcher",
+      "url": "https://www.pcgamingwiki.com/wiki/Assetto_Corsa#Black_or_white_screen_in_launcher",
+      "fixed": true
+    }
+  ]
+}

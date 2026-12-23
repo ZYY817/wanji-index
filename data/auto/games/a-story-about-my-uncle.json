@@ -1,0 +1,65 @@
+{
+  "id": "a-story-about-my-uncle",
+  "slug": "a-story-about-my-uncle",
+  "name": {
+    "zh": "A Story About My Uncle"
+  },
+  "summary": "A Story About My Uncle is a first person platforming adventure game about a boy who searches for his lost uncle, and ends up in a world he c…",
+  "summaryEn": "A Story About My Uncle is a first person platforming adventure game about a boy who searches for his lost uncle, and ends up in a world he c…",
+  "genres": [
+    "adventure",
+    "casual",
+    "indie"
+  ],
+  "os": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/278360/",
+      "priceNote": "参考价 ¥ 11.60",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-23"
+    }
+  ],
+  "steamAppId": 278360,
+  "developers": [
+    "Gone North Games"
+  ],
+  "publishers": [
+    "Coffee Stain Publishing"
+  ],
+  "releaseDate": "2014 年 5 月 28 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows XP (SP3), Windows Vista (SP2), Windows 7, Windows 8\n处理器: Intel Core 2 Duo, AMD Athlon X2, or equal at 1.6GHz or better\n内存: 2 GB RAM\n显卡: DirectX 9.0c-compatible, SM 3.0-compatible\nDirectX 版本: 9.0c\n存储空间: 需要 2 GB 可用空间\n声卡: DirectX 9.0c-compatible, 16-bit",
+    "recommended": "推荐配置:\n操作系统 *: Windows 7 or 8\n处理器: QuadCore 2.0 GHz+\n内存: 4 GB RAM\n显卡: DirectX 9.0c-compatible, SM 3.0-compatible, 1024MB VRAM+\nDirectX 版本: 9.0c\n存储空间: 需要 2 GB 可用空间\n声卡: DirectX 9.0c-compatible, 16-bit"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows XP (SP3), Windows Vista (SP2), Windows 7, Windows 8\nProcessor: Intel Core 2 Duo, AMD Athlon X2, or equal at 1.6GHz or better\nMemory: 2 GB RAM\nGraphics: DirectX 9.0c-compatible, SM 3.0-compatible\nDirectX: Version 9.0c\nStorage: 2 GB available space\nSound Card: DirectX 9.0c-compatible, 16-bit",
+    "recommended": "Recommended:\nOS *: Windows 7 or 8\nProcessor: QuadCore 2.0 GHz+\nMemory: 4 GB RAM\nGraphics: DirectX 9.0c-compatible, SM 3.0-compatible, 1024MB VRAM+\nDirectX: Version 9.0c\nStorage: 2 GB available space\nSound Card: DirectX 9.0c-compatible, 16-bit"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/278360/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-23",
+  "createdAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-23T02:02:42.579Z",
+    "pcgw": {
+      "syncedAt": "2026-12-23T02:03:13.338Z",
+      "page": null
+    }
+  }
+}

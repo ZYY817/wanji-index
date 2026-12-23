@@ -1,0 +1,15 @@
+{
+  "id": "supermarket-together-thunderstore-mod",
+  "name": "Supermarket Together Thunderstore 社区 MOD",
+  "nameEn": "Supermarket Together on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "supermarket-together",
+  "url": "https://thunderstore.io/c/supermarket-together/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

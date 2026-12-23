@@ -1,0 +1,15 @@
+{
+  "id": "fallout-new-vegas-nexus-mods-mod",
+  "name": "Fallout: New Vegas Nexus Mods 专区",
+  "nameEn": "Fallout: New Vegas on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "fallout-new-vegas",
+  "url": "https://www.nexusmods.com/newvegas",
+  "note": "Nexus 上的 MOD 专区，共 42,980 个 MOD",
+  "noteEn": "Nexus Mods hub with 42,980 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

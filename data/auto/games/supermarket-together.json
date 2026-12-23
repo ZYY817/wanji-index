@@ -1,0 +1,81 @@
+{
+  "id": "supermarket-together",
+  "slug": "supermarket-together",
+  "name": {
+    "zh": "Supermarket Together"
+  },
+  "summary": "多人超市已免费登陆您的社区！储备您的店铺空间、解锁特权和特许经营权、雇佣员工或追捕那些讨厌的商店扒手。玩家越多，行动越多！",
+  "summaryEn": "The multiplayer supermarket has arrived to your neighbourhood for free! Stock your shop space, unlock perks and franchises, hire employees o…",
+  "genres": [
+    "casual",
+    "indie",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/2709570/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-23"
+    }
+  ],
+  "steamAppId": 2709570,
+  "developers": [
+    "DeadDevsTellNoLies"
+  ],
+  "publishers": [
+    "DeadDevsTellNoLies"
+  ],
+  "releaseDate": "2024 年 8 月 9 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10\n处理器: Intel Core i5\n内存: 8 GB RAM\n显卡: GTX 960 or equivalent\nDirectX 版本: 12\n存储空间: 需要 7 GB 可用空间\n附注事项: Performance will ultimately depend on how many props are used to decorate the shop as this game doesn't limit the amount of decoration or lighting.",
+    "recommended": "推荐配置:\n操作系统: Windows 10\n处理器: Intel Core i7\n内存: 16 GB RAM\n显卡: GTX 1070 or equivalent\nDirectX 版本: 12\n存储空间: 需要 7 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10\nProcessor: Intel Core i5\nMemory: 8 GB RAM\nGraphics: GTX 960 or equivalent\nDirectX: Version 12\nStorage: 7 GB available space\nAdditional Notes: Performance will ultimately depend on how many props are used to decorate the shop as this game doesn't limit the amount of decoration or lighting.",
+    "recommended": "Recommended:\nOS: Windows 10\nProcessor: Intel Core i7\nMemory: 16 GB RAM\nGraphics: GTX 1070 or equivalent\nDirectX: Version 12\nStorage: 7 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/2709570/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Supermarket_Together"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-23",
+  "createdAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-23T02:02:59.706Z",
+    "pcgw": {
+      "syncedAt": "2026-12-23T02:03:28.761Z",
+      "page": "Supermarket Together"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\DDTNL\\Supermarket Together",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\DDTNL\\Supermarket Together\\Settings",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

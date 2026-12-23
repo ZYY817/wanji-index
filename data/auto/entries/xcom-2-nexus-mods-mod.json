@@ -1,0 +1,15 @@
+{
+  "id": "xcom-2-nexus-mods-mod",
+  "name": "XCOM 2 Nexus Mods 专区",
+  "nameEn": "XCOM 2 on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "xcom-2",
+  "url": "https://www.nexusmods.com/xcom2",
+  "note": "Nexus 上的 MOD 专区，共 705 个 MOD",
+  "noteEn": "Nexus Mods hub with 705 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

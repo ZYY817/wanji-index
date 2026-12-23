@@ -1,0 +1,15 @@
+{
+  "id": "assetto-corsa-pcgamingwiki-guide-page",
+  "name": "神力科莎 Assetto Corsa 技术资料页",
+  "nameEn": "Assetto Corsa on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "assetto-corsa",
+  "url": "https://www.pcgamingwiki.com/wiki/Assetto_Corsa",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

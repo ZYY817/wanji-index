@@ -1,0 +1,122 @@
+{
+  "id": "fallout-new-vegas",
+  "slug": "fallout-new-vegas",
+  "name": {
+    "zh": "Fallout: New Vegas"
+  },
+  "summary": "Welcome to Vegas. New Vegas. Enjoy your stay!",
+  "summaryEn": "Welcome to Vegas. New Vegas. Enjoy your stay!",
+  "genres": [
+    "action",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/22380/",
+      "priceNote": "参考价 ¥ 10.25",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-23"
+    }
+  ],
+  "steamAppId": 22380,
+  "developers": [
+    "Obsidian Entertainment"
+  ],
+  "publishers": [
+    "Bethesda Softworks"
+  ],
+  "releaseDate": "2010 年 10 月 21 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "OS *: Windows 7/Vista/XP \nProcessor: Dual Core 2.0GHz\nMemory: 2GB RAM\nHard Disk Space: 10GB free space\nVideo Card: NVIDIA GeForce 6 series, ATI 1300XT series",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "OS *: Windows 7/Vista/XP \nProcessor: Dual Core 2.0GHz\nMemory: 2GB RAM\nHard Disk Space: 10GB free space\nVideo Card: NVIDIA GeForce 6 series, ATI 1300XT series",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/22380/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-23",
+  "createdAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-23T02:02:11.724Z",
+    "pcgw": {
+      "syncedAt": "2026-12-23T02:03:19.536Z",
+      "page": "Fallout: New Vegas"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\FalloutNV\\Saves",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\FalloutNV\\*.ini",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Rotating Heads/Floating, non-animated NPCs",
+      "url": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas#Rotating_Heads%2FFloating%2C_non-animated_NPCs",
+      "fixed": true
+    },
+    {
+      "title": "Greyed out options in the launcher/Can't launch game from Launcher",
+      "url": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas#Greyed_out_options_in_the_launcher%2FCan't_launch_game_from_Launcher",
+      "fixed": true
+    },
+    {
+      "title": "Random unlit geometry when using Pip-Boy light",
+      "url": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas#Random_unlit_geometry_when_using_Pip-Boy_light",
+      "fixed": true
+    },
+    {
+      "title": "Unable To Level",
+      "url": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas#Unable_To_Level",
+      "fixed": true
+    },
+    {
+      "title": "Game Crashes on Startup (NVSE installed properly)",
+      "url": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas#Game_Crashes_on_Startup_(NVSE_installed_properly)",
+      "fixed": true
+    },
+    {
+      "title": "Crashing on Newer Versions of AMD Adrenaline",
+      "url": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas#Crashing_on_Newer_Versions_of_AMD_Adrenaline",
+      "fixed": true
+    },
+    {
+      "title": "Data Files get auto loaded on Startup",
+      "url": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas#Data_Files_get_auto_loaded_on_Startup",
+      "fixed": true
+    },
+    {
+      "title": "Unable to trade/loot in the German game Version",
+      "url": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas#Unable_to_trade%2Floot_in_the_German_game_Version",
+      "fixed": true
+    }
+  ]
+}

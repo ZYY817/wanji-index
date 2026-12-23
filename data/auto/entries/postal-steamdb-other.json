@@ -1,0 +1,15 @@
+{
+  "id": "postal-steamdb-other",
+  "name": "POSTAL 价格与版本史",
+  "nameEn": "POSTAL on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "postal",
+  "url": "https://steamdb.info/app/232770/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-23",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}
