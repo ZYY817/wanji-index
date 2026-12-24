@@ -1,0 +1,122 @@
+{
+  "id": "alan-wake",
+  "slug": "alan-wake",
+  "name": {
+    "zh": "Alan Wake"
+  },
+  "summary": "在黑暗笼罩的亮瀑镇，推动艾伦韦克濒临的理智进行战斗，解开其中的疑团并拯救他的爱人。",
+  "summaryEn": "A Dark Presence stalks the small town of Bright Falls, pushing Alan Wake to the brink of sanity in his fight to unravel the mystery and save…",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/108710/",
+      "priceNote": "参考价 ¥ 5.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 108710,
+  "developers": [
+    "Remedy Entertainment"
+  ],
+  "publishers": [
+    "Remedy Entertainment"
+  ],
+  "releaseDate": "2012 年 2 月 16 日",
+  "zhSupport": "traditional",
+  "requirements": {
+    "minimum": "Minimum:\n OS *: Windows XP SP2\nProcessor: Dual Core 2GHz Intel or 2.8GHz AMD\nMemory: 2 GB RAM\nGraphics: DirectX 10 compatible with 512MB RAM\nDirectX®: 9.0c\nHard Drive: 8 GB HD space\nSound: DirectX 9.0c compatible",
+    "recommended": "Recommended:\n OS *: Windows 7\nProcessor: Quad Core 2.66GHz Intel or 3.2GHz AMD\nMemory: 4 GB RAM\nGraphics: DirectX 10 compatible or later with 1GB RAM \nDirectX®: 10\nHard Drive: 8 GB HD space\nSound: DirectX 9.0c compatible"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\n OS *: Windows XP SP2\nProcessor: Dual Core 2GHz Intel or 2.8GHz AMD\nMemory: 2 GB RAM\nGraphics: DirectX 10 compatible with 512MB RAM\nDirectX®: 9.0c\nHard Drive: 8 GB HD space\nSound: DirectX 9.0c compatible",
+    "recommended": "Recommended:\n OS *: Windows 7\nProcessor: Quad Core 2.66GHz Intel or 3.2GHz AMD\nMemory: 4 GB RAM\nGraphics: DirectX 10 compatible or later with 1GB RAM \nDirectX®: 10\nHard Drive: 8 GB HD space\nSound: DirectX 9.0c compatible"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/108710/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Alan_Wake"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:19:57.754Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:13.422Z",
+      "page": "Alan Wake"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Remedy\\AlanWake\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Remedy\\AlanWake\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Commentary audio volume too high",
+      "url": "https://www.pcgamingwiki.com/wiki/Alan_Wake#Commentary_audio_volume_too_high",
+      "fixed": false
+    },
+    {
+      "title": "Everything is black and white on Intel graphics",
+      "url": "https://www.pcgamingwiki.com/wiki/Alan_Wake#Everything_is_black_and_white_on_Intel_graphics",
+      "fixed": true
+    },
+    {
+      "title": "\"No World Loaded\" error",
+      "url": "https://www.pcgamingwiki.com/wiki/Alan_Wake#%22No_World_Loaded%22_error",
+      "fixed": true
+    },
+    {
+      "title": "Nvidia Control Panel forced anisotropic filtering disables the \"darkness effect\" and causes texture flickering",
+      "url": "https://www.pcgamingwiki.com/wiki/Alan_Wake#Nvidia_Control_Panel_forced_anisotropic_filtering_disables_the_%22darkness_effect%22_and_causes_texture_flickering",
+      "fixed": true
+    },
+    {
+      "title": "Black cutscenes",
+      "url": "https://www.pcgamingwiki.com/wiki/Alan_Wake#Black_cutscenes",
+      "fixed": true
+    },
+    {
+      "title": "No sound",
+      "url": "https://www.pcgamingwiki.com/wiki/Alan_Wake#No_sound",
+      "fixed": true
+    },
+    {
+      "title": "Sprites of plants and other vegetation are bugged",
+      "url": "https://www.pcgamingwiki.com/wiki/Alan_Wake#Sprites_of_plants_and_other_vegetation_are_bugged",
+      "fixed": true
+    },
+    {
+      "title": "The protagonist keeps switching to the right side of the screen",
+      "url": "https://www.pcgamingwiki.com/wiki/Alan_Wake#The_protagonist_keeps_switching_to_the_right_side_of_the_screen",
+      "fixed": true
+    }
+  ]
+}

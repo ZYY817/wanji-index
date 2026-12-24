@@ -1,0 +1,15 @@
+{
+  "id": "inscryption-thunderstore-mod",
+  "name": "邪恶冥刻 Thunderstore 社区 MOD",
+  "nameEn": "Inscryption on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "inscryption",
+  "url": "https://thunderstore.io/c/inscryption/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

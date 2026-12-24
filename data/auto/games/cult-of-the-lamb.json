@@ -1,0 +1,94 @@
+{
+  "id": "cult-of-the-lamb",
+  "slug": "cult-of-the-lamb",
+  "name": {
+    "zh": "咩咩启示录",
+    "en": "Cult of the Lamb"
+  },
+  "summary": "在这片虚假先知横行的土地上，你要建立自己的教派，遍历大陆上神秘无比、风格迥异的各个区域，笼络一群笃信森林的忠诚追随者，广散你的真言，最终一统全境，成为唯一的正教。",
+  "summaryEn": "Start your own cult in a land of false prophets, venturing out into diverse and mysterious regions to build a loyal community of woodland Fo…",
+  "genres": [
+    "action",
+    "adventure",
+    "indie",
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1313140/",
+      "priceNote": "参考价 ¥ 47.20",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1313140,
+  "developers": [
+    "Massive Monster"
+  ],
+  "publishers": [
+    "Devolver Digital"
+  ],
+  "releaseDate": "2022 年 8 月 11 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7 or later\n处理器: Intel Core i3-3240 (2 * 3400); AMD FX-4300 (4 * 3800)\n内存: 4 GB RAM\n显卡: GeForce GTX 560 Ti (1024 VRAM); Radeon HD 7750 (1024 VRAM)\n存储空间: 需要 4 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel Core i5-3470\n内存: 8 GB RAM\n显卡: GeForce GTX 1050 (2048 VRAM); Radeon R9 380 (2048 VRAM)\n存储空间: 需要 4 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Windows 7 or later\nProcessor: Intel Core i3-3240 (2 * 3400); AMD FX-4300 (4 * 3800)\nMemory: 4 GB RAM\nGraphics: GeForce GTX 560 Ti (1024 VRAM); Radeon HD 7750 (1024 VRAM)\nStorage: 4 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel Core i5-3470\nMemory: 8 GB RAM\nGraphics: GeForce GTX 1050 (2048 VRAM); Radeon R9 380 (2048 VRAM)\nStorage: 4 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1313140/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Cult_of_the_Lamb"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:09.267Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:22.963Z",
+      "page": "Cult of the Lamb"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Massive Monster\\Cult Of The Lamb\\saves\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Massive Monster\\Cult Of The Lamb\\",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Massive Monster\\Cult Of The Lamb\\saves\\settings.json",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\AppData\\LocalLow\\Massive Monster\\Cult Of The Lamb\\saves\\persistence.json",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

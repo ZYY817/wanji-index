@@ -1,0 +1,77 @@
+{
+  "id": "cookie-clicker",
+  "slug": "cookie-clicker",
+  "name": {
+    "zh": "Cookie Clicker"
+  },
+  "summary": "一款制作饼干的放置型休闲小游戏！最初于2013年在网站上发布，之后积极升级改版。这是Steam上的官方版本。",
+  "summaryEn": "An idle game about making cookies! Originally released in 2013 on the web, and actively developed since then.",
+  "genres": [
+    "casual",
+    "indie",
+    "simulation",
+    "strategy"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1454400/",
+      "priceNote": "参考价 ¥ 11.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1454400,
+  "developers": [
+    "Orteil",
+    "DashNet"
+  ],
+  "publishers": [
+    "Playsaurus"
+  ],
+  "releaseDate": "2021 年 9 月 1 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Microsoft® Windows Server 2008, Windows 7, or Windows 8 Classic\n处理器: 2.33GHz or faster x86-compatible processor, or Intel Atom™ 1.6GHz or faster processor for netbook class devices\n内存: 512 MB RAM\n存储空间: 需要 350 MB 可用空间",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Microsoft® Windows Server 2008, Windows 7, or Windows 8 Classic\nProcessor: 2.33GHz or faster x86-compatible processor, or Intel Atom™ 1.6GHz or faster processor for netbook class devices\nMemory: 512 MB RAM\nStorage: 350 MB available space",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1454400/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Cookie_Clicker"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:26.122Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:21.255Z",
+      "page": "Cookie Clicker"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%APPDATA%\\cookie-electron\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

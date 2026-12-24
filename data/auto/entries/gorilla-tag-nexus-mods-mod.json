@@ -1,0 +1,15 @@
+{
+  "id": "gorilla-tag-nexus-mods-mod",
+  "name": "Gorilla Tag Nexus Mods 专区",
+  "nameEn": "Gorilla Tag on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "gorilla-tag",
+  "url": "https://www.nexusmods.com/gorillatag",
+  "note": "Nexus 上的 MOD 专区，共 36 个 MOD",
+  "noteEn": "Nexus Mods hub with 36 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rounds-steamdb-other",
+  "name": "ROUNDS 价格与版本史",
+  "nameEn": "ROUNDS on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "rounds",
+  "url": "https://steamdb.info/app/1557740/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

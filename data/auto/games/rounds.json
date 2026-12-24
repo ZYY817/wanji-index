@@ -1,0 +1,81 @@
+{
+  "id": "rounds",
+  "slug": "rounds",
+  "name": {
+    "zh": "ROUNDS"
+  },
+  "summary": "《Rounds/回合决斗》是一款1v1的肉鸽射击游戏，每过一个回合都会越发激烈。每回合落败的玩家都会解锁创意无限的升级，便于打造更好的构筑反败为胜。",
+  "summaryEn": "Rounds is a 1v1 rogue-lite shooter where each round gets more intense.",
+  "genres": [
+    "action",
+    "indie"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1557740/",
+      "priceNote": "参考价 ¥ 12.50",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1557740,
+  "developers": [
+    "Landfall"
+  ],
+  "publishers": [
+    "Landfall"
+  ],
+  "releaseDate": "2021 年 4 月 1 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows\n处理器: 2.5\n内存: 8 GB RAM\n显卡: Intel Core i5-2400 @ 3.1 GHz or AMD FX-6300 @ 3.5 GHz or equivalent\nDirectX 版本: 10\n存储空间: 需要 4 GB 可用空间\n附注事项: - Requires a 64-bit processor and operating system",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel Core i7-4770 @ 3.4 GHz or AMD Ryzen 5 1600 @ 3.2 GHz or equivalent\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 970 or AMD R9 290X (4GB VRAM with Shader Model 5.0 or better)\n网络: 宽带互联网连接\n存储空间: 需要 6 GB 可用空间\n附注事项: Requires a 64-bit processor and operating system"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 \nProcessor: 2.5\nMemory: 8 GB RAM\nGraphics: Intel Core i5-2400 @ 3.1 GHz or AMD FX-6300 @ 3.5 GHz or equivalent\nDirectX: Version 10\nStorage: 4 GB available space\nAdditional Notes: - Requires a 64-bit processor and operating system",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel Core i7-4770 @ 3.4 GHz or AMD Ryzen 5 1600 @ 3.2 GHz or equivalent\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 970 or AMD R9 290X (4GB VRAM with Shader Model 5.0 or better)\nNetwork: Broadband Internet connection\nStorage: 6 GB available space\nAdditional Notes: Requires a 64-bit processor and operating system"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1557740/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Rounds"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:49.801Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:57.872Z",
+      "page": "Rounds"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Landfall Games\\Rounds\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "HKEY_CURRENT_USER\\Software\\Landfall Games\\Rounds\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

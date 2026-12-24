@@ -1,0 +1,63 @@
+{
+  "id": "pico-park",
+  "slug": "pico-park",
+  "name": {
+    "zh": "PICO PARK"
+  },
+  "summary": "PICO PARK is a cooperative local/online multiplay action puzzle game for 2-8 players.",
+  "summaryEn": "PICO PARK is a cooperative local/online multiplay action puzzle game for 2-8 players.",
+  "genres": [
+    "action",
+    "casual",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1509960/",
+      "priceNote": "参考价 ¥ 15.40",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1509960,
+  "developers": [
+    "TECOPARK"
+  ],
+  "publishers": [
+    "TECOPARK"
+  ],
+  "releaseDate": "2021 年 5 月 7 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7 or later 64bit\n内存: 4 GB RAM\n显卡: 2nd Generation Intel Core HD Graphics (2000/3000), 512MB\nDirectX 版本: 9.0c\n存储空间: 需要 100 MB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7 or later 64bit\n内存: 4 GB RAM\n显卡: 2nd Generation Intel Core HD Graphics (2000/3000), 512MB\nDirectX 版本: 9.0c\n存储空间: 需要 100 MB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Windows 7 or later 64bit\nMemory: 4 GB RAM\nGraphics: 2nd Generation Intel Core HD Graphics (2000/3000), 512MB\nDirectX: Version 9.0c\nStorage: 100 MB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS *: Windows 7 or later 64bit\nMemory: 4 GB RAM\nGraphics: 2nd Generation Intel Core HD Graphics (2000/3000), 512MB\nDirectX: Version 9.0c\nStorage: 100 MB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1509960/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:39.796Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:47.226Z",
+      "page": "Pico Park"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "manor-lords",
+  "slug": "manor-lords",
+  "name": {
+    "zh": "庄园领主 Manor Lords",
+    "en": "Manor Lords"
+  },
+  "summary": "《庄园领主》是一款中古时期策略游戏，具备深入详尽的城市建造、富有战术深度的大规模战斗，以及复杂的经济和社会模拟。以中古时期领主的身分统治你的土地——坐看季节更迭，天气变化，城市兴衰。",
+  "summaryEn": "Manor Lords is a medieval strategy game featuring in-depth city building, large-scale tactical battles, and complex economic and social simu…",
+  "genres": [
+    "simulation",
+    "strategy"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1363080/",
+      "priceNote": "参考价 ¥ 96.85",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1363080,
+  "developers": [
+    "Slavic Magic"
+  ],
+  "publishers": [
+    "Hooded Horse"
+  ],
+  "releaseDate": "2024 年 4 月 26 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows® 10 (64-bit)\n处理器: Intel® Core™ i5-4670 (quad-core) / AMD® FX-Series™ FX-4350 (quad-core)\n内存: 8 GB RAM\n显卡: NVIDIA® GeForce® GTX 1050 (2 GB) / AMD® Radeon™ RX-460 (4 GB) / Intel® Arc™ A380 (6 GB)\nDirectX 版本: 12\n存储空间: 需要 15 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows® 11 (64-bit)\n处理器: Intel® Core™ i5-7600 (quad-core) / AMD® Ryzen™ 3 2200G (quad-core)\n内存: 12 GB RAM\n显卡: NVIDIA® GeForce® GTX 1060 (6 GB) / AMD® Radeon™ RX 580 (8 GB) / Intel® Arc™ A580 (8 GB)\nDirectX 版本: 12\n存储空间: 需要 15 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows® 10 (64-bit)\nProcessor: Intel® Core™ i5-4670 (quad-core) / AMD® FX-Series™ FX-4350 (quad-core)\nMemory: 8 GB RAM\nGraphics: NVIDIA® GeForce® GTX 1050 (2 GB) / AMD® Radeon™ RX-460 (4 GB) / Intel® Arc™ A380 (6 GB)\nDirectX: Version 12\nStorage: 15 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows® 11 (64-bit)\nProcessor: Intel® Core™ i5-7600 (quad-core) / AMD® Ryzen™ 3 2200G (quad-core)\nMemory: 12 GB RAM\nGraphics: NVIDIA® GeForce® GTX 1060 (6 GB) / AMD® Radeon™ RX 580 (8 GB) / Intel® Arc™ A580 (8 GB)\nDirectX: Version 12\nStorage: 15 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1363080/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Manor_Lords"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:17.604Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:43.688Z",
+      "page": "Manor Lords"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\ManorLords\\Saved\\SaveGames\\*.sav",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\ManorLords\\Saved\\Config",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

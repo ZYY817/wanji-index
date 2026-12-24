@@ -19,9 +19,9 @@
       "platform": "steam",
       "type": "buy",
       "url": "https://store.steampowered.com/app/4139890/",
-      "priceNote": "参考价 ¥ 70.40",
+      "priceNote": "参考价 ¥ 88.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2026-12-24"
     }
   ],
   "steamAppId": 4139890,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-24",
   "createdAt": "2026-12-09",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-24",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-16T09:44:42.761Z",
+    "syncedAt": "2026-12-24T02:19:49.257Z",
     "pcgw": {
       "syncedAt": "2026-12-09T06:33:28.756Z",
       "page": null

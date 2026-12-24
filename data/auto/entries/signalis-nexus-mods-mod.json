@@ -1,0 +1,15 @@
+{
+  "id": "signalis-nexus-mods-mod",
+  "name": "SIGNALIS Nexus Mods 专区",
+  "nameEn": "SIGNALIS on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "signalis",
+  "url": "https://www.nexusmods.com/signalis",
+  "note": "Nexus 上的 MOD 专区，共 49 个 MOD",
+  "noteEn": "Nexus Mods hub with 49 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

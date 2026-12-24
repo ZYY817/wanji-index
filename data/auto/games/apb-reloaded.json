@@ -1,0 +1,73 @@
+{
+  "id": "apb-reloaded",
+  "slug": "apb-reloaded",
+  "name": {
+    "zh": "APB Reloaded"
+  },
+  "summary": "The world’s first and premier Action MMO Third Person Shooter allows you to choose between two sides of the law.",
+  "summaryEn": "The world’s first and premier Action MMO Third Person Shooter allows you to choose between two sides of the law.",
+  "genres": [
+    "action",
+    "mmo"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/113400/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 113400,
+  "developers": [
+    "Little Orbit"
+  ],
+  "publishers": [
+    "Little Orbit"
+  ],
+  "releaseDate": "2011 年 12 月 6 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "Minimum:\n OS:Windows 10 64-bit or Later\nProcessor:Intel Core 2 Duo E6420 (2.13GHz) or AMD Athlon x2 5800+ (3.0GHz)\nMemory:3 GB RAM\nGraphics:GeForce 7800 with 256MB and support for Pixel Shader 3.0, or AMD equivalent\nDirectX®:dx90c\nHard Drive:7 GB HD space\nOther Requirements:Broadband Internet connection",
+    "recommended": "Recommended:\n OS:Windows 10 64-bit or later\nProcessor:2.4GHz Intel Core 2 Quad or equivalent AMD x4\nMemory:4 GB RAM\nGraphics:GeForce 8800GT 512MB or AMD equivalent\nDirectX®:dx90c\nHard Drive:7 GB HD space\nSound:Dedicated sound card with hardware acceleration.\nOther Requirements:Broadband Internet connection"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\n OS:Windows 10 64-bit or Later\nProcessor:Intel Core 2 Duo E6420 (2.13GHz) or AMD Athlon x2 5800+ (3.0GHz)\nMemory:3 GB RAM\nGraphics:GeForce 7800 with 256MB and support for Pixel Shader 3.0, or AMD equivalent\nDirectX®:dx90c\nHard Drive:7 GB HD space\nOther Requirements:Broadband Internet connection",
+    "recommended": "Recommended:\n OS:Windows 10 64-bit or later\nProcessor:2.4GHz Intel Core 2 Quad or equivalent AMD x4\nMemory:4 GB RAM\nGraphics:GeForce 8800GT 512MB or AMD equivalent\nDirectX®:dx90c\nHard Drive:7 GB HD space\nSound:Dedicated sound card with hardware acceleration.\nOther Requirements:Broadband Internet connection"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/113400/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/APB_Reloaded"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:20:07.947Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:14.998Z",
+      "page": "APB Reloaded"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\APBGame\\Config\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

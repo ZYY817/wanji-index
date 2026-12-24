@@ -542,6 +542,12 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/capsule_616x353.jpg"
   },
+  "107100": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107100/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107100/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107100/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107100/capsule_616x353.jpg"
+  },
   "107410": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107410/header_schinese.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107410/library_600x900.jpg",
@@ -554,11 +560,35 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg"
   },
+  "108710": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/85e8cf6980c2dec883742e4d35997a05ad4f5237/capsule_616x353.jpg"
+  },
   "109600": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/109600/28fd6a5784a39ce367733a0e66036e160f0ea18a/header.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/109600/b505bfa9e3f305e6e42d55892a7cd4bc8b8c48d2/library_capsule.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/109600/1f3bcf6223118cb958c61d087e66c5434674bec2/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/109600/43b5eefc80816d12d9be25ad9e2bdc45510a63ee/capsule_616x353.jpg"
+  },
+  "110800": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/110800/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/110800/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/110800/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/110800/capsule_616x353.jpg"
+  },
+  "113200": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/113200/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/113200/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/113200/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/113200/capsule_616x353.jpg"
+  },
+  "113400": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/113400/7ac035c2ba8f7be6ec8f987962b65142f8f25475/header_alt_assets_9.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/113400/f4e168da8dc05fe8e29a75aebf49dd5d2c6d2383/library_capsule.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/113400/8733852e96e0f60d11a279ec9e108f9bccad2d66/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/113400/367dd2fc69c345d9609fdcd5c498b405514c88f2/capsule_616x353_alt_assets_9.jpg"
   },
   "201870": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201870/header.jpg",
@@ -841,10 +871,10 @@
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291480/a1e77eb63bf7c9746912991eecb6d21320dd1651/capsule_616x353.jpg"
   },
   "291550": {
-    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/7245c29fd18d60653b045b58de68aa8c4e097b1c/header_alt_assets_14.jpg",
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/7245c29fd18d60653b045b58de68aa8c4e097b1c/header_alt_assets_15.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/library_600x900.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/library_hero.jpg",
-    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/42302171b673ec184aa43a5c92926351bfd28759/capsule_616x353_alt_assets_14.jpg"
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/42302171b673ec184aa43a5c92926351bfd28759/capsule_616x353_alt_assets_15.jpg"
   },
   "292030": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/595b56d6f2e468777cf038121983f6409291157d/header_schinese.jpg",
@@ -1276,10 +1306,10 @@
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049410/capsule_616x353_schinese.jpg"
   },
   "1049590": {
-    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/6b7ada0bb501228884ae953570e8a22be50ed66b/header_schinese.jpg",
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/1d690889d2a7e68d22909e6beb57650cba879479/header_schinese.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/fdc6083ab6382ade73ec30bfada9d5bb7cc050af/library_capsule_schinese.jpg",
-    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/e27791e02b7d6793715390372e3427fe306a4015/library_hero.jpg",
-    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/eb09d329272c502684fd702c49b0280aec96b376/capsule_616x353_schinese.jpg"
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/8bbbc9781f1dcf6e9ebbdb4b72893c76fd7012c8/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/9fdd49129e7ff3f41036e2096400ca6fb0026803/capsule_616x353_schinese.jpg"
   },
   "1055540": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg",
@@ -1359,6 +1389,12 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/cf8cec802dc47d0f24b75f9eee135e96812e2652/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/35f6cb011ffac4df86e325596f0c2a4294dd1633/capsule_616x353_schinese.jpg"
   },
+  "1092790": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/capsule_616x353.jpg"
+  },
   "1097150": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097150/header.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097150/library_600x900.jpg",
@@ -1382,6 +1418,12 @@
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/library_600x900.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/05bf9de84caa346a351c2203507a69f7ef7e4305/capsule_616x353.jpg"
+  },
+  "1128810": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128810/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128810/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128810/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128810/capsule_616x353.jpg"
   },
   "1142710": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/9811833f414031062ba0ce03a76cf4a585be7842/header.jpg",
@@ -1437,6 +1479,12 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/1617656502fd33cb55deaff55fe1ffada0c51e18/capsule_616x353.jpg"
   },
+  "1172710": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/c74fb3793fe59a5f11f71aeb3776c20875c8f1a5/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/55ebbea9000445b1abddcc65fd7a39f092c4f418/library_capsule.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/88b607267411f75096e84443ea0752c5ae87d669/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/20f5ad34f083d88f13d29b9a99b521c24206ea24/capsule_616x353.jpg"
+  },
   "1174180": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
@@ -1479,6 +1527,12 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211600/45145fa3763e6506372bf884417f237c1587b841/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211600/a61b0ee0c9d7da729fcd2085d9e0b5a10a8e814c/capsule_616x353_schinese.jpg"
   },
+  "1217060": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/94abb875fd131d76e3f240d0875ef03eaaf9ebd2/header_schinese.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/08faeaac181a656006916fa22584cecfde0c6ca4/library_capsule_schinese.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/0118773d93f5c6221598843e103f825dcdf85b65/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/dc768f267898cacd22424c5d5d4a64c9f26bc45d/capsule_616x353_schinese.jpg"
+  },
   "1222140": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header_schinese.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/library_600x900.jpg",
@@ -1502,6 +1556,12 @@
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_616x353.jpg"
+  },
+  "1237950": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/capsule_616x353.jpg"
   },
   "1237970": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/header.jpg",
@@ -1533,6 +1593,18 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_616x353.jpg"
   },
+  "1248130": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1248130/7ff56320788fa4b1f46ac9a62ff955d3ef3f109c/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1248130/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1248130/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1248130/ec2f641f4a84f658682b38f53e4b7d83211b0226/capsule_616x353.jpg"
+  },
+  "1254120": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1254120/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1254120/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1254120/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1254120/capsule_616x353.jpg"
+  },
   "1259420": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/header.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/library_600x900.jpg",
@@ -1540,10 +1612,16 @@
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/capsule_616x353.jpg"
   },
   "1260320": {
-    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/header.jpg",
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/db95652b1e40f434745b637c29454b514b254df3/header_alt_assets_11.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/library_600x900.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/library_hero.jpg",
-    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/capsule_616x353.jpg"
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/1564e5bf21718527e8faaba10c6fb5bf34686e58/capsule_616x353_alt_assets_11.jpg"
+  },
+  "1262350": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/capsule_616x353.jpg"
   },
   "1268750": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg",
@@ -1551,11 +1629,29 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/capsule_616x353.jpg"
   },
+  "1274570": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1274570/bb90f9fa36e4c35a5f28cdc38cf75b3eb5c39032/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1274570/9042301622369e9b82f54d49b8cc0d058fbc8006/library_capsule.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1274570/21b3304d8784c10a578001de22f99ccd0f9d6242/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1274570/42182dd7749dfc5699dce4f2b817d6584847624c/capsule_616x353.jpg"
+  },
+  "1276390": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1276390/ecac662d1249f677cfd4c947015c276039f24e46/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1276390/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1276390/cfc39ee0332a45bcf50b994b4c5f8ed49bede78d/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1276390/f6af347fbdf0d3d4a678ab92376fb136b1cb6d75/capsule_616x353.jpg"
+  },
   "1282100": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/library_600x900.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_616x353.jpg"
+  },
+  "1282270": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282270/e585ce95e0326a6ef1ae8c7e48017fe2b62ad1bf/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282270/5e2589ce2d8f7a87ad6834b4ac2311291a2fa085/library_capsule.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282270/c89cc504d4711761717bd6031ef902822367d14f/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282270/705990bf8333034f701dd999aca36a7964aec06c/capsule_616x353.jpg"
   },
   "1284190": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/header.jpg",
@@ -1563,11 +1659,23 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/3307cc7300294a990ed7c08a2a380ff567374850/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/0cb237d6b6c54c8a571a13dfbd5837398571084d/capsule_616x353.jpg"
   },
+  "1284210": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284210/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284210/2f668681f454e467084672ccaf295212ccd09c8c/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284210/a2723ce2798959cef126c61d57b9b50d7a4ee128/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284210/9f7e5a2965f5bbf99cec82c798305a27967ac837/capsule_616x353.jpg"
+  },
   "1286830": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286830/header.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286830/library_600x900.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286830/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286830/capsule_616x353.jpg"
+  },
+  "1313140": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/f66c4b6b597a7aa70635c7ffb5ddb4b52b98d453/header_schinese.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/92f8f31e53cb20c66e4ce6728e3b6d5ec08c984e/library_capsule_schinese.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/fdf3e24cd2ceebc37b1a32a4fe00701e5e3c50f8/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/8f2d33e301780ac43a01fa5c20f7e53dc45a3995/capsule_616x353_schinese.jpg"
   },
   "1329410": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/header_schinese.jpg",
@@ -1581,11 +1689,29 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/7ae44e45f5a81726a84c71a69cf8ab0fc5102c84/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/94e19833195fc64a648d15bfb3404b953e5845cb/capsule_616x353.jpg"
   },
+  "1343400": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/164e54273831e76f820378b4c6e0c21e0a4834e2/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/fcda6f132b60fedb72ee889197cf82af0d93a5f7/library_capsule.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/47f08b9ed5c0f785938a445a59b1c2717b199416/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/08968f0dcfe887085aaa94e88c6825704c5111f1/capsule_616x353.jpg"
+  },
   "1361210": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/d2742a981e94a03a96d0d7f858f3bd95aa335ddd/library_capsule.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/6e9b0a2159015fafbe67c29ec2ecf4bfca05babe/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/6c966bdae0bfef43288c3ac31b5bcda5f97e7f2c/capsule_616x353_alt_assets_22.jpg"
+  },
+  "1363080": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/header_schinese.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/library_600x900_schinese.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/capsule_616x353_schinese.jpg"
+  },
+  "1364780": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/68211efdd07a0e530070fe5a620cc8cab54cb17b/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/78643acd4269f9ecdd4aec32d61bf5c39365a0b7/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/a98f033cbda5b71dbd8db735808aaf232cf587dd/capsule_616x353_alt_assets_21.jpg"
   },
   "1366540": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/header_schinese.jpg",
@@ -1635,11 +1761,35 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/7e1bbc57ea1ede6704d0d7d62a89e85e58970837/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c5910030ccad5381c75d10e9c169211f489224ec/capsule_616x353.jpg"
   },
+  "1454400": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/capsule_616x353.jpg"
+  },
+  "1466640": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466640/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466640/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466640/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466640/capsule_616x353.jpg"
+  },
+  "1466860": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/capsule_616x353.jpg"
+  },
   "1468810": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468810/header_schinese.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468810/library_600x900_schinese.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468810/library_hero_schinese.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468810/capsule_616x353_schinese.jpg"
+  },
+  "1476970": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476970/header_schinese.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476970/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476970/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476970/capsule_616x353_schinese.jpg"
   },
   "1491000": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491000/652a3f62eab64537ac38d483c6fc3cf5d2036ff1/header.jpg",
@@ -1653,6 +1803,12 @@
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/e3cbe6f168fe70bfe8c69fac2810b3b77f729afc/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/c17100e969ac4d45eda18cd9cb309cec5c217cb0/capsule_616x353_alt_assets_1.jpg"
   },
+  "1509960": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509960/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509960/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509960/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509960/capsule_616x353.jpg"
+  },
   "1517290": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/header_schinese.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/e68a8598b5c60d8188968f2da0da941f4834d5b2/library_600x900.jpg",
@@ -1660,10 +1816,16 @@
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/capsule_616x353_schinese.jpg"
   },
   "1527950": {
-    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/3e88a2643205f2f1a380f24e72aec09acb465fea/header_alt_assets_11_schinese.jpg",
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/library_600x900.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/library_hero.jpg",
-    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/90c74a89a5714cf4e8307f4f7fd31a0a1dd1e350/capsule_616x353_alt_assets_11_schinese.jpg"
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/capsule_616x353.jpg"
+  },
+  "1533390": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533390/fdd97735dfb6643a898070be587c4a057f2b978f/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533390/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533390/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533390/5ff7f51f19035718e6705a33c7da0628246e70e2/capsule_616x353.jpg"
   },
   "1536610": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/header.jpg",
@@ -1676,6 +1838,12 @@
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/library_600x900.jpg",
     "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/library_hero.jpg",
     "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_616x353.jpg"
+  },
+  "1557740": {
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/header.jpg",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/library_600x900.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/library_hero.jpg",
+    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/capsule_616x353.jpg"
   },
   "1568590": {
     "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568590/header.jpg",

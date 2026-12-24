@@ -1,0 +1,102 @@
+{
+  "id": "guild-wars-2",
+  "slug": "guild-wars-2",
+  "name": {
+    "zh": "Guild Wars 2"
+  },
+  "summary": "Guild Wars 2 is an award-winning online roleplaying game with fast-paced action combat, deep character customization, and no subscription fe…",
+  "summaryEn": "Guild Wars 2 is an award-winning online roleplaying game with fast-paced action combat, deep character customization, and no subscription fe…",
+  "genres": [
+    "adventure",
+    "mmo",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/1284210/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1284210,
+  "developers": [
+    "ArenaNet®"
+  ],
+  "publishers": [
+    "ArenaNet®",
+    "NCSOFT"
+  ],
+  "releaseDate": "2022 年 8 月 23 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: Windows 7 (64-bit)\n处理器: Intel® i3 3.4 GHz / AMD Athlon x4 3.8 GHz or better\n内存: 8 GB RAM\n显卡: NVIDIA® GeForce® GTX 680 / AMD Radeon HD 7970\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 70 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Windows 7 (64-bit)\nProcessor: Intel® i3 3.4 GHz / AMD Athlon x4 3.8 GHz or better\nMemory: 8 GB RAM\nGraphics: NVIDIA® GeForce® GTX 680 / AMD Radeon HD 7970\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 70 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1284210/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Guild_Wars_2"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:00.677Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:33.875Z",
+      "page": "Guild Wars 2"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%APPDATA%\\Guild Wars 2\\GFXSettings.Gw2.exe.xml",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Use ArenaNet Account on Steam Version",
+      "url": "https://www.pcgamingwiki.com/wiki/Guild_Wars_2#Use_ArenaNet_Account_on_Steam_Version",
+      "fixed": true
+    },
+    {
+      "title": "Error codes",
+      "url": "https://www.pcgamingwiki.com/wiki/Guild_Wars_2#Error_codes",
+      "fixed": true
+    },
+    {
+      "title": "Crashing on startup",
+      "url": "https://www.pcgamingwiki.com/wiki/Guild_Wars_2#Crashing_on_startup",
+      "fixed": true
+    },
+    {
+      "title": "Reducing texture shimmering on Nvidia graphics cards",
+      "url": "https://www.pcgamingwiki.com/wiki/Guild_Wars_2#Reducing_texture_shimmering_on_Nvidia_graphics_cards",
+      "fixed": true
+    },
+    {
+      "title": "White in-game artifacts",
+      "url": "https://www.pcgamingwiki.com/wiki/Guild_Wars_2#White_in-game_artifacts",
+      "fixed": true
+    }
+  ]
+}

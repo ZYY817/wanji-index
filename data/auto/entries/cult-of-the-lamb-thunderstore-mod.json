@@ -1,0 +1,15 @@
+{
+  "id": "cult-of-the-lamb-thunderstore-mod",
+  "name": "咩咩启示录 Thunderstore 社区 MOD",
+  "nameEn": "Cult of the Lamb on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "cult-of-the-lamb",
+  "url": "https://thunderstore.io/c/cult-of-the-lamb/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

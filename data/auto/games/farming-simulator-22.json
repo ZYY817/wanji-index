@@ -1,0 +1,90 @@
+{
+  "id": "farming-simulator-22",
+  "slug": "farming-simulator-22",
+  "name": {
+    "zh": "Farming Simulator 22"
+  },
+  "summary": "创建您的农场，种出美好时光！收获作物、照料动物、管理生产，直面季节性的挑战。",
+  "summaryEn": "Create your farm and let the good times grow! Harvest crops, tend to animals, manage productions, and take on seasonal challenges.",
+  "genres": [
+    "simulation"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1248130/",
+      "priceNote": "参考价 ¥ 124.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1248130,
+  "developers": [
+    "GIANTS Software"
+  ],
+  "publishers": [
+    "GIANTS Software"
+  ],
+  "releaseDate": "2021 年 11 月 21 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 Home (x64)\n处理器: Intel Core i5-3330 or AMD FX-8320 or better\n内存: 8 GB RAM\n显卡: GeForce GTX 660 or AMD Radeon R7 265 or better (min 2GB VRAM)\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 35 GB 可用空间\n声卡: Sound card\n附注事项: These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases.",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 Home (x64)\n处理器: Intel Core i5-5675C or AMD Ryzen 5 1600 or better\n内存: 8 GB RAM\n显卡: GeForce GTX 1060 or Radeon RX 570 or better (min 6GB VRAM)\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 35 GB 可用空间\n声卡: Sound card\n附注事项: These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases."
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 Home (x64)\nProcessor: Intel Core i5-3330 or AMD FX-8320 or better\nMemory: 8 GB RAM\nGraphics: GeForce GTX 660 or AMD Radeon R7 265 or better (min 2GB VRAM)\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 35 GB available space\nSound Card: Sound card\nAdditional Notes: These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases.",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 Home (x64)\nProcessor: Intel Core i5-5675C or AMD Ryzen 5 1600 or better\nMemory: 8 GB RAM\nGraphics: GeForce GTX 1060 or Radeon RX 570 or better (min 6GB VRAM)\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 35 GB available space\nSound Card: Sound card\nAdditional Notes: These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases."
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1248130/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Farming_Simulator_22"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:20:39.903Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:30.794Z",
+      "page": "Farming Simulator 22"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\FarmingSimulator2022\\savegame*\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\FarmingSimulator2022\\game.xml",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\FarmingSimulator2022\\gameSettings.xml",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\FarmingSimulator2022\\inputBinding.xml",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

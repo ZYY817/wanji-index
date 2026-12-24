@@ -1,0 +1,88 @@
+{
+  "id": "dune-awakening",
+  "slug": "dune-awakening",
+  "name": {
+    "zh": "Dune: Awakening 沙丘：觉醒",
+    "en": "Dune: Awakening"
+  },
+  "summary": "在《Dune: Awakening 沙丘：觉醒》中，踏入迄今最具沉浸感的厄拉科斯，开启一场史诗般的开放世界生存冒险。掌握缓速刀刃攻击之道，逃过沙虫追击，制作扑翼机，建造家园，并与好友并肩，或在单人模式中逐步揭开一段电影级剧情。",
+  "summaryEn": "Explore the most immersive Arrakis ever created in Dune: Awakening, an epic open-world survival adventure.",
+  "genres": [
+    "action",
+    "adventure",
+    "mmo",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1172710/",
+      "priceNote": "参考价 ¥ 80.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1172710,
+  "developers": [
+    "Funcom"
+  ],
+  "publishers": [
+    "Funcom"
+  ],
+  "releaseDate": "2025 年 6 月 10 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64位（或更新版本）\n处理器: Intel Core i5-7400 / AMD Ryzen 3 1200\n内存: 16 GB RAM\n显卡: NVIDIA GeForce GTX 1060 (6 GB) / AMD Radeon 5600XT (6 GB)\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 60 GB 可用空间\n附注事项: 需要固态硬盘（SSD）",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64位（或更新版本）\n处理器: Intel Core i7-10700K / AMD Ryzen 5 2600X\n内存: 16 GB RAM\n显卡: NVIDIA GeForce RTX 3070 (8 GB) / AMD Radeon 6700XT (12 GB)\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 75 GB 可用空间\n附注事项: 需要固态硬盘（NVMe）"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit (or newer)\nProcessor: Intel Core i5-7400 / AMD Ryzen 3 1200\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce GTX 1060 (6 GB) / AMD Radeon 5600XT (6 GB)\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 60 GB available space\nAdditional Notes: SSD required",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit (or newer)\nProcessor: Intel Core i7-10700K / AMD Ryzen 5 2600X\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce RTX 3070 (8 GB) / AMD Radeon 6700XT (12 GB)\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 75 GB available space\nAdditional Notes: NVMe required"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1172710/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Dune%3A_Awakening"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:20:26.424Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:29.244Z",
+      "page": "Dune: Awakening"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\DuneSandbox\\Saved\\Cloud\\",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\DuneAwakening\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\DuneSandbox\\Saved\\Config\\WindowsClient\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

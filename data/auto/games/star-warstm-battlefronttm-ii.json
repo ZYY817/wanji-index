@@ -1,0 +1,128 @@
+{
+  "id": "star-warstm-battlefronttm-ii",
+  "slug": "star-warstm-battlefronttm-ii",
+  "name": {
+    "zh": "《STAR WARS 前线 II",
+    "en": "STAR WARS Battlefront II"
+  },
+  "summary": "在《STAR WARS™ 前线™ II》庆典版中成为《星球大战™》终极战斗幻想中的英雄！",
+  "summaryEn": "Be the hero in the ultimate STAR WARS™ battle fantasy with STAR WARS™ Battlefront™ II: Celebration Edition!",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1237950/",
+      "priceNote": "参考价 ¥ 19.80",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1237950,
+  "developers": [
+    "DICE"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "releaseDate": "2020 年 6 月 11 日",
+  "zhSupport": "traditional",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: 64-bit Windows 10\n处理器: Processor (AMD): AMD FX 6350 Processor (Intel): Intel Core i5 6600K\n内存: 8 GB RAM\n显卡: Graphics card (AMD): AMD Radeon™ HD 7850 2GB Graphics card (NVIDIA): NVIDIA GeForce® GTX 660 2GB\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 60 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: 64-bit Windows 10 or later\n处理器: Processor (AMD): AMD FX 8350 Wraith Processor (Intel): Intel Core i7 6700 or equivalent\n内存: 16 GB RAM\n显卡: Graphics card (AMD): AMD Radeon™ RX 480 4GB Graphics card (NVIDIA): NVIDIA GeForce® GTX 1060 3GB\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 60 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: 64-bit Windows 10\nProcessor: Processor (AMD): AMD FX 6350 Processor (Intel): Intel Core i5 6600K\nMemory: 8 GB RAM\nGraphics: Graphics card (AMD): AMD Radeon™ HD 7850 2GB Graphics card (NVIDIA): NVIDIA GeForce® GTX 660 2GB\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 60 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: 64-bit Windows 10 or later\nProcessor: Processor (AMD): AMD FX 8350 Wraith Processor (Intel): Intel Core i7 6700 or equivalent\nMemory: 16 GB RAM\nGraphics: Graphics card (AMD): AMD Radeon™ RX 480 4GB Graphics card (NVIDIA): NVIDIA GeForce® GTX 1060 3GB\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 60 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1237950/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:20:36.498Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:23:07.817Z",
+      "page": "Star Wars Battlefront II (2017)"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\STAR WARS Battlefront II\\settings\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\STAR WARS Battlefront II\\settings\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Freezing and stuttering on Windows 10",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)#Freezing_and_stuttering_on_Windows_10",
+      "fixed": true
+    },
+    {
+      "title": "Stuttering issues",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)#Stuttering_issues",
+      "fixed": true
+    },
+    {
+      "title": "Unable to move mouse in Main Menu",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)#Unable_to_move_mouse_in_Main_Menu",
+      "fixed": true
+    },
+    {
+      "title": "White artifacting on shiny surfaces with AMD Graphics Cards",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)#White_artifacting_on_shiny_surfaces_with_AMD_Graphics_Cards",
+      "fixed": true
+    },
+    {
+      "title": "Long loading times",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)#Long_loading_times",
+      "fixed": true
+    },
+    {
+      "title": "Excessive Bloom/HDR brightness issues",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)#Excessive_Bloom%2FHDR_brightness_issues",
+      "fixed": true
+    },
+    {
+      "title": "Lost connection to the EA servers (error 721) on launch",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)#Lost_connection_to_the_EA_servers_(error_721)_on_launch",
+      "fixed": true
+    },
+    {
+      "title": "Graphics artifacts",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)#Graphics_artifacts",
+      "fixed": true
+    },
+    {
+      "title": "Screen keeps rotating",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_(2017)#Screen_keeps_rotating",
+      "fixed": true
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "bless-unleashed",
+  "slug": "bless-unleashed",
+  "name": {
+    "zh": "神佑释放",
+    "en": "Bless Unleashed"
+  },
+  "summary": "神佑释放是一款与众多玩家一起畅玩的多人在线开放世界动作游戏。您可以和好友一同探索广阔的野外场景，挑战惊险的团队副本，体验打击感十足的战斗。赶快去阻止颠覆世界的阴谋，获得神的佑护增强实力吧。",
+  "summaryEn": "Bless Unleashed is an open-world online game that can be enjoyed with your friends and countless others.",
+  "genres": [
+    "action",
+    "mmo",
+    "rpg"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/1254120/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1254120,
+  "developers": [
+    "VALOFE"
+  ],
+  "publishers": [
+    "VALOFE"
+  ],
+  "releaseDate": "2021 年 8 月 6 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统 *: 64-bit Windows 7, Windows 8.1, Windows 10\n处理器: Intel Core i5-4430 / AMD FX-6300\n内存: 8 GB RAM\n显卡: NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 50 GB 可用空间\n声卡: DirectX Compatible",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统 *: 64-bit Windows 7, Windows 8.1, Windows 10\n处理器: Intel Core i5-6600K / AMD Ryzen 5 1600\n内存: 16 GB RAM\n显卡: NVIDIA GeForce GTX 1060 3GB / AMD Radeon RX 580 4GB\nDirectX 版本: 11\n网络: 宽带互联网连接\n存储空间: 需要 50 GB 可用空间\n声卡: DirectX Compatible"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: 64-bit Windows 7, Windows 8.1, Windows 10\nProcessor: Intel Core i5-4430 / AMD FX-6300\nMemory: 8 GB RAM\nGraphics: NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 50 GB available space\nSound Card: DirectX Compatible",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS *: 64-bit Windows 7, Windows 8.1, Windows 10\nProcessor: Intel Core i5-6600K / AMD Ryzen 5 1600\nMemory: 16 GB RAM\nGraphics: NVIDIA GeForce GTX 1060 3GB / AMD Radeon RX 580 4GB\nDirectX: Version 11\nNetwork: Broadband Internet connection\nStorage: 50 GB available space\nSound Card: DirectX Compatible"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1254120/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:20:43.413Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:18.131Z",
+      "page": "Bless Unleashed"
+    }
+  }
+}

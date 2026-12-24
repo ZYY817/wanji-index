@@ -1,0 +1,15 @@
+{
+  "id": "pico-park-pcgamingwiki-guide-page",
+  "name": "PICO PARK 技术资料页",
+  "nameEn": "PICO PARK on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "pico-park",
+  "url": "https://www.pcgamingwiki.com/wiki/Pico_Park",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

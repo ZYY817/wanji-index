@@ -1,0 +1,89 @@
+{
+  "id": "age-of-empires-iv-anniversary-edition",
+  "slug": "age-of-empires-iv-anniversary-edition",
+  "name": {
+    "zh": "Age of Empires IV: Anniversary Edition"
+  },
+  "summary": "最受欢迎的即时战略游戏之一将随《帝国时代 IV》荣耀回归，让您置身于塑造现代世界的史诗般历史战役的中心。",
+  "summaryEn": "Celebrating its first year of delighting millions of global players, the award-winning and best-selling strategy franchise continues with Ag…",
+  "genres": [
+    "strategy"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1466860/",
+      "priceNote": "参考价 ¥ 62.65",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1466860,
+  "developers": [
+    "World's Edge",
+    "Relic Entertainment",
+    "Forgotten Empires",
+    "Climax Studios"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releaseDate": "2021 年 10 月 28 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64bit | Windows 11 64bit\n处理器: Intel Core i5-6300U or AMD Ryzen 5 2400G | CPU with AVX support required\n内存: 8 GB RAM\n显卡: Intel HD 520 or AMD Radeon RX Vega 11\nDirectX 版本: 12\n存储空间: 需要 50 GB 可用空间",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 64bit | Windows 11 64bit\n处理器: 3.6 GHz 6-core (Intel i5) or AMD Ryzen 5 1600 | CPU with AVX support required\n内存: 16 GB RAM\n显卡: Nvidia GeForce 970 GPU or AMD Radeon RX 570 GPU with 4GB of VRAM\nDirectX 版本: 12\n存储空间: 需要 50 GB 可用空间\n附注事项: 4 GB of video RAM and 16 GB of system RAM"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64bit | Windows 11 64bit\nProcessor: Intel Core i5-6300U or AMD Ryzen 5 2400G | CPU with AVX support required\nMemory: 8 GB RAM\nGraphics: Intel HD 520 or AMD Radeon RX Vega 11\nDirectX: Version 12\nStorage: 50 GB available space",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64bit | Windows 11 64bit\nProcessor: 3.6 GHz 6-core (Intel i5) or AMD Ryzen 5 1600 | CPU with AVX support required\nMemory: 16 GB RAM\nGraphics: Nvidia GeForce 970 GPU or AMD Radeon RX 570 GPU with 4GB of VRAM\nDirectX: Version 12\nStorage: 50 GB available space\nAdditional Notes: 4 GB of video RAM and 16 GB of system RAM"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1466860/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Age_of_Empires_IV"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:33.034Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:11.833Z",
+      "page": "Age of Empires IV"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\Age of Empires IV\\Users\\(UserID)\\Savegames\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\My Games\\Age of Empires IV\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Known issues list",
+      "url": "https://www.pcgamingwiki.com/wiki/Age_of_Empires_IV#Known_issues_list",
+      "fixed": false
+    }
+  ]
+}

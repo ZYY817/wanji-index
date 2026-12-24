@@ -1,0 +1,64 @@
+{
+  "id": "road-96",
+  "slug": "road-96",
+  "name": {
+    "zh": "九十六号公路",
+    "en": "Road 96 🛣️"
+  },
+  "summary": "知名独立游戏制作人出品，疯狂的程序生成式公路之旅，搭便车通往自由之路。每一条路都彼此不同。",
+  "summaryEn": "Hitchhike your way to freedom in this crazy procedurally generated road trip. No one's road is the same!",
+  "genres": [
+    "action",
+    "adventure",
+    "indie"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1466640/",
+      "priceNote": "参考价 ¥ 13.99",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1466640,
+  "developers": [
+    "Digixart"
+  ],
+  "publishers": [
+    "THQ Nordic"
+  ],
+  "releaseDate": "2021 年 8 月 16 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10\n处理器: Intel Core i5 4460 or AMD Ryzen 3 2300U\n内存: 8 GB RAM\n显卡: NVIDIA GTX 1060 or AMD RX 5700\nDirectX 版本: 11\n存储空间: 需要 15 GB 可用空间\n附注事项: Road 96 does not support Intel Xe graphic chipset. The game needs a dedicated GPU in order to run correctly.",
+    "recommended": "推荐配置:\n操作系统: Windows 10\n处理器: Intel Core i5 8600K or AMD Ryzen 5 3600XT\n内存: 16 GB RAM\n显卡: NVIDIA RTX 2060 Super or RX 5700XT\nDirectX 版本: 11\n存储空间: 需要 15 GB 可用空间\n附注事项: Road 96 does not support Intel Xe graphic chipset. The game needs a dedicated GPU in order to run correctly."
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10\nProcessor: Intel Core i5 4460 or AMD Ryzen 3 2300U\nMemory: 8 GB RAM\nGraphics: NVIDIA GTX 1060 or AMD RX 5700\nDirectX: Version 11\nStorage: 15 GB available space\nAdditional Notes: Road 96 does not support Intel Xe graphic chipset. The game needs a dedicated GPU in order to run correctly.",
+    "recommended": "Recommended:\nOS: Windows 10\nProcessor: Intel Core i5 8600K or AMD Ryzen 5 3600XT\nMemory: 16 GB RAM\nGraphics: NVIDIA RTX 2060 Super or RX 5700XT\nDirectX: Version 11\nStorage: 15 GB available space\nAdditional Notes: Road 96 does not support Intel Xe graphic chipset. The game needs a dedicated GPU in order to run correctly."
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1466640/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:29.588Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:55.007Z",
+      "page": null
+    }
+  }
+}

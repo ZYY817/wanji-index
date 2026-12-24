@@ -1,0 +1,15 @@
+{
+  "id": "cookie-clicker-steam-mod",
+  "name": "Cookie Clicker 创意工坊",
+  "nameEn": "Cookie Clicker Steam Workshop",
+  "type": "mod",
+  "siteId": "steam",
+  "gameId": "cookie-clicker",
+  "url": "https://steamcommunity.com/app/1454400/workshop/",
+  "note": "Steam 内一键订阅，自动更新",
+  "noteEn": "One-click subscribe and auto-update in Steam",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

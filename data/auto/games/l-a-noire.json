@@ -1,0 +1,158 @@
+{
+  "id": "l-a-noire",
+  "slug": "l-a-noire",
+  "name": {
+    "zh": "L.A. Noire"
+  },
+  "summary": "洛城警官科尔·菲尔普斯一面为升职而奋斗，一面为正义而战。在对抗洛城黑社会和警局内部阻力的同时，他必须找出一系列纵火袭击、诈骗阴谋和残忍谋杀背后的真相。",
+  "summaryEn": "In his fight to climb the ranks and do what's right, LAPD detective Cole Phelps must unravel the truth behind a string of arson attacks, con…",
+  "genres": [
+    "adventure",
+    "strategy"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/110800/",
+      "priceNote": "参考价 ¥ 29.70",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 110800,
+  "developers": [
+    "Team Bondi",
+    "Rockstar Leeds"
+  ],
+  "publishers": [
+    "Rockstar Games"
+  ],
+  "releaseDate": "2011 年 11 月 8 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "OS: Windows 10 64-Bit\nProcessor: Intel CPUs - Dual Core 2.2 GHz to Quad Core 3.2GHz; AMD CPUS - Dual Core 2.4Ghz to Quad Core 3.2Ghz\nMemory: 2GB to 8GB\nHard Drive: 16GB Available\nGraphics: NVIDIA GeForce 8600 GT 512MB to NVIDIA GeForce GTX 580 1536MB or Radeon HD3000 512MB to Radeon HD 6850 1024MB\nSound Card: 100% DirectX 9 compatible\nInitial activation requires internet connection and Rockstar Social Club (13+ to register); software installation required including Sony DADC SecuROM; DirectX, and Microsoft’s Windows .NET Framework, and Microsoft Visual C++ 2008 SP1 Redistributable Package (x86).\nPartner Requirements\nPlease refer to your hardware manufacturer and for current compatibility information. Some system components such as integrated graphics cards may be incompatible. Unlisted specifications may not be supported by publisher.\nPlease check the terms of service of this site before purchasing this software.\nOver time downloadable content and programming changes will change the system requirements for this game. Please refer to your hardware manufacturer and for current compatibility information. Some system components such as mobile chipsets, integrated, and AGP graphics cards may be incompatible. Unlisted specifications may not be supported by publisher.",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "OS: Windows 10 64-Bit\nProcessor: Intel CPUs - Dual Core 2.2 GHz to Quad Core 3.2GHz; AMD CPUS - Dual Core 2.4Ghz to Quad Core 3.2Ghz\nMemory: 2GB to 8GB\nHard Drive: 16GB Available\nGraphics: NVIDIA GeForce 8600 GT 512MB to NVIDIA GeForce GTX 580 1536MB or Radeon HD3000 512MB to Radeon HD 6850 1024MB\nSound Card: 100% DirectX 9 compatible\nInitial activation requires internet connection and Rockstar Social Club (13+ to register); software installation required including Sony DADC SecuROM; DirectX, and Microsoft’s Windows .NET Framework, and Microsoft Visual C++ 2008 SP1 Redistributable Package (x86).\nPartner Requirements\nPlease refer to your hardware manufacturer and for current compatibility information. Some system components such as integrated graphics cards may be incompatible. Unlisted specifications may not be supported by publisher.\nPlease check the terms of service of this site before purchasing this software.\nOver time downloadable content and programming changes will change the system requirements for this game. Please refer to your hardware manufacturer and for current compatibility information. Some system components such as mobile chipsets, integrated, and AGP graphics cards may be incompatible. Unlisted specifications may not be supported by publisher.",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/110800/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:20:01.099Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:42.159Z",
+      "page": "L.A. Noire"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Rockstar Games\\L.A. Noire\\Profiles\\<用户 ID>\\L.A.Noire\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%USERPROFILE%\\Documents\\Rockstar Games\\L.A. Noire\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Map markers are very hard to see at higher resolutions",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Map_markers_are_very_hard_to_see_at_higher_resolutions",
+      "fixed": false
+    },
+    {
+      "title": "Massive pop-in and poor LOD quality, even on highest available graphics settings",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Massive_pop-in_and_poor_LOD_quality%2C_even_on_highest_available_graphics_settings",
+      "fixed": false
+    },
+    {
+      "title": "Shadows appear as blocky artifacts",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Shadows_appear_as_blocky_artifacts",
+      "fixed": false
+    },
+    {
+      "title": "Game uses incorrect refresh rate",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Game_uses_incorrect_refresh_rate",
+      "fixed": true
+    },
+    {
+      "title": "Freezing on title screen",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Freezing_on_title_screen",
+      "fixed": true
+    },
+    {
+      "title": "Game crashes after launcher with no error message",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Game_crashes_after_launcher_with_no_error_message",
+      "fixed": true
+    },
+    {
+      "title": "Crash to desktop on Windows 8",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Crash_to_desktop_on_Windows_8",
+      "fixed": true
+    },
+    {
+      "title": "Slowdown, lag, or frame-rate issues",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Slowdown%2C_lag%2C_or_frame-rate_issues",
+      "fixed": true
+    },
+    {
+      "title": "Missing main menu",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Missing_main_menu",
+      "fixed": true
+    },
+    {
+      "title": "Rockstar Social Club / Launcher UI issues at main menu",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Rockstar_Social_Club_%2F_Launcher_UI_issues_at_main_menu",
+      "fixed": true
+    },
+    {
+      "title": "Nvidia video driver crashes",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Nvidia_video_driver_crashes",
+      "fixed": true
+    },
+    {
+      "title": "Black border around game",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Black_border_around_game",
+      "fixed": true
+    },
+    {
+      "title": "Glowing aura around characters",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Glowing_aura_around_characters",
+      "fixed": true
+    },
+    {
+      "title": "USB controller problems",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#USB_controller_problems",
+      "fixed": true
+    },
+    {
+      "title": "Unable to reposition the window using the mouse",
+      "url": "https://www.pcgamingwiki.com/wiki/L.A._Noire#Unable_to_reposition_the_window_using_the_mouse",
+      "fixed": true
+    }
+  ]
+}

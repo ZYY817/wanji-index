@@ -1,0 +1,15 @@
+{
+  "id": "l-a-noire-nexus-mods-mod",
+  "name": "L.A. Noire Nexus Mods 专区",
+  "nameEn": "L.A. Noire on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "l-a-noire",
+  "url": "https://www.nexusmods.com/lanoire",
+  "note": "Nexus 上的 MOD 专区，共 29 个 MOD",
+  "noteEn": "Nexus Mods hub with 29 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

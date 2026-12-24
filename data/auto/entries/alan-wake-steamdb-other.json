@@ -1,0 +1,15 @@
+{
+  "id": "alan-wake-steamdb-other",
+  "name": "Alan Wake 价格与版本史",
+  "nameEn": "Alan Wake on SteamDB",
+  "type": "other",
+  "siteId": "steamdb",
+  "gameId": "alan-wake",
+  "url": "https://steamdb.info/app/108710/",
+  "note": "史低价格、更新补丁记录、在线人数",
+  "noteEn": "All-time low price, update history, and player counts",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "devour-nexus-mods-mod",
+  "name": "DEVOUR Nexus Mods 专区",
+  "nameEn": "DEVOUR on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "devour",
+  "url": "https://www.nexusmods.com/devour",
+  "note": "Nexus 上的 MOD 专区，共 31 个 MOD",
+  "noteEn": "Nexus Mods hub with 31 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dune-awakening-pcgamingwiki-guide-page",
+  "name": "Dune: Awakening 沙丘：觉醒 技术资料页",
+  "nameEn": "Dune: Awakening on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "dune-awakening",
+  "url": "https://www.pcgamingwiki.com/wiki/Dune%3A_Awakening",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dune-awakening-nexus-mods-mod",
+  "name": "Dune: Awakening 沙丘：觉醒 Nexus Mods 专区",
+  "nameEn": "Dune: Awakening on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "dune-awakening",
+  "url": "https://www.nexusmods.com/duneawakening",
+  "note": "Nexus 上的 MOD 专区，共 131 个 MOD",
+  "noteEn": "Nexus Mods hub with 131 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

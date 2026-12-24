@@ -1,0 +1,68 @@
+{
+  "id": "idleon-the-incremental-mmo",
+  "slug": "idleon-the-incremental-mmo",
+  "name": {
+    "zh": "IdleOn - 放置类MMO",
+    "en": "IdleOn - The Incremental MMO"
+  },
+  "summary": "唯一一款当你离开了之后，你的人物还在继续练级的RPG游戏！用独有的职业和技能树搭配来打造你的角色，花费战利品来获取更强大的力量！击败世界Boss还可解锁新特性 -- IdleOn 越玩越复杂！",
+  "summaryEn": "The incremental idle MMO where your heroes keep fighting while you're gone! Spend their loot on upgrades, unlock classes from Elemental-Wiza…",
+  "genres": [
+    "adventure",
+    "casual",
+    "indie",
+    "mmo",
+    "rpg",
+    "simulation",
+    "strategy"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/1476970/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1476970,
+  "developers": [
+    "Lavaflame2"
+  ],
+  "publishers": [
+    "Lavaflame2"
+  ],
+  "releaseDate": "2025 年 11 月 6 日",
+  "zhSupport": "full-audio",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统 *: Windows 7+\n处理器: An Intel Pentium 4 processor or later that's SSE3 capable\n内存: 2 GB RAM\n显卡: Hardware Accelerated Graphics with dedicated memory\n网络: 宽带互联网连接\n存储空间: 需要 1 GB 可用空间\n声卡: Anything capable of producing sound.",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS *: Windows 7+\nProcessor: An Intel Pentium 4 processor or later that's SSE3 capable\nMemory: 2 GB RAM\nGraphics: Hardware Accelerated Graphics with dedicated memory\nNetwork: Broadband Internet connection\nStorage: 1 GB available space\nSound Card: Anything capable of producing sound.",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1476970/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:36.393Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:39.171Z",
+      "page": null
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "street-fighter-6",
+  "slug": "street-fighter-6",
+  "name": {
+    "zh": "Street Fighter 6"
+  },
+  "summary": "系列最新作《Street Fighter 6》将于2023年6月2日发售！ 本作以RE ENGINE开发，并由系列前所未有的大型模式“环球游历”、“斗技战场”以及“格斗中心”构成。新的“Street Fighter”和前所未有的全新体验正在等待着你的到来。",
+  "summaryEn": "Here comes Capcom’s newest challenger! Street Fighter™ 6 launches worldwide on June 2nd, 2023 and represents the next evolution of the Stree…",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1364780/",
+      "priceNote": "参考价 ¥ 99.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1364780,
+  "demoAppId": 2154900,
+  "developers": [
+    "CAPCOM Co., Ltd."
+  ],
+  "publishers": [
+    "CAPCOM Co., Ltd."
+  ],
+  "releaseDate": "2023 年 6 月 1 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64 bit required)\n处理器: Intel Core i5-7500 / AMD Ryzen 3 1200\n内存: 8 GB RAM\n显卡: GTX1060 (VRAM 6GB) / Radeon RX 580 (VRAM 4GB)\nDirectX 版本: 12\n存储空间: 需要 60 GB 可用空间\n附注事项: - The framerate may drop during graphic-intensive scenes. - Additional storage is required for each subsequent update.",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64 bit)/Windows 11 (64 bit)\n处理器: Intel Core i7 8700 / AMD Ryzen 5 3600\n内存: 16 GB RAM\n显卡: RTX2070 / Radeon RX 5700XT\nDirectX 版本: 12\n存储空间: 需要 60 GB 可用空间\n附注事项: - The framerate may drop during graphic-intensive scenes. - Additional storage is required for each subsequent update."
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 (64 bit required)\nProcessor: Intel Core i5-7500 / AMD Ryzen 3 1200\nMemory: 8 GB RAM\nGraphics: GTX1060 (VRAM 6GB) / Radeon RX 580 (VRAM 4GB)\nDirectX: Version 12\nStorage: 60 GB available space\nAdditional Notes: - The framerate may drop during graphic-intensive scenes. - Additional storage is required for each subsequent update.",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 (64 bit)/Windows 11 (64 bit)\nProcessor: Intel Core i7 8700 / AMD Ryzen 5 3600\nMemory: 16 GB RAM\nGraphics: RTX2070 / Radeon RX 5700XT\nDirectX: Version 12\nStorage: 60 GB available space\nAdditional Notes: - The framerate may drop during graphic-intensive scenes. - Additional storage is required for each subsequent update."
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1364780/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Street_Fighter_6"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:21.058Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:23:09.378Z",
+      "page": "Street Fighter 6"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<Steam 安装目录>\\userdata\\<用户 ID>\\1364780\\remote\\win64_save\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\config.ini",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

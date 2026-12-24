@@ -1,0 +1,106 @@
+{
+  "id": "the-binding-of-isaac",
+  "slug": "the-binding-of-isaac",
+  "name": {
+    "zh": "The Binding of Isaac"
+  },
+  "summary": "Now 20% More Evil with the Free Halloween update!",
+  "summaryEn": "Now 20% More Evil with the Free Halloween update!",
+  "genres": [
+    "action",
+    "adventure",
+    "indie",
+    "rpg"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/113200/",
+      "priceNote": "参考价 ¥ 4.83",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 113200,
+  "developers": [
+    "Edmund McMillen",
+    "Florian Himsl"
+  ],
+  "publishers": [
+    "Edmund McMillen"
+  ],
+  "releaseDate": "2011 年 9 月 28 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "OS *: Windows XP, Vista, 7\nProcessor: 2.5 GHz\nMemory: 1GB\nHard Disk Space: 50MB\nVideo Card: Direct X9.0c Compatible Card\nDirectX®: DirectX® 9.0c",
+    "recommended": ""
+  },
+  "requirementsEn": {
+    "minimum": "OS *: Windows XP, Vista, 7\nProcessor: 2.5 GHz\nMemory: 1GB\nHard Disk Space: 50MB\nVideo Card: Direct X9.0c Compatible Card\nDirectX®: DirectX® 9.0c",
+    "recommended": ""
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/113200/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Binding_of_Isaac"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:20:04.466Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:23:12.738Z",
+      "page": "The Binding of Isaac"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\serial.txt",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\serial.txt",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Toggle fullscreen key doesn't work in-game",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Binding_of_Isaac#Toggle_fullscreen_key_doesn't_work_in-game",
+      "fixed": false
+    },
+    {
+      "title": "Steam achievements not unlocking",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Binding_of_Isaac#Steam_achievements_not_unlocking",
+      "fixed": true
+    },
+    {
+      "title": "Alt+Tab Crashing",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Binding_of_Isaac#Alt%2BTab_Crashing",
+      "fixed": true
+    },
+    {
+      "title": "Steam Community does not work in full screen",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Binding_of_Isaac#Steam_Community_does_not_work_in_full_screen",
+      "fixed": true
+    }
+  ]
+}

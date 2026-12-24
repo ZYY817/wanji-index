@@ -1,0 +1,79 @@
+{
+  "id": "runescape",
+  "slug": "runescape",
+  "name": {
+    "zh": "RuneScape"
+  },
+  "summary": "RuneScape is an award-winning fantasy MMORPG more than 25 years in the making.",
+  "summaryEn": "RuneScape is an award-winning fantasy MMORPG more than 25 years in the making.",
+  "genres": [
+    "mmo",
+    "rpg"
+  ],
+  "os": [
+    "windows",
+    "macos"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "free",
+      "url": "https://store.steampowered.com/app/1343400/",
+      "priceNote": "免费开玩",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "steamAppId": 1343400,
+  "developers": [
+    "Jagex Ltd"
+  ],
+  "publishers": [
+    "Jagex Ltd"
+  ],
+  "releaseDate": "2020 年 10 月 14 日",
+  "zhSupport": "none",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 or later\n网络: 宽带互联网连接",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 or higher\n处理器: Intel i3-6100 / any AMD Ryzen CPU\n内存: 8 GB RAM\n显卡: GeForce GTX 600 series, Intel UHD Graphics 610, AMD Radeon R7 260\n网络: 宽带互联网连接\n存储空间: 需要 8 GB 可用空间"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10 or later\nNetwork: Broadband Internet connection",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 or higher\nProcessor: Intel i3-6100 / any AMD Ryzen CPU\nMemory: 8 GB RAM\nGraphics: GeForce GTX 600 series, Intel UHD Graphics 610, AMD Radeon R7 260\nNetwork: Broadband Internet connection\nStorage: 8 GB available space"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1343400/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/RuneScape"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-24T02:21:14.294Z",
+    "pcgw": {
+      "syncedAt": "2026-12-24T02:22:59.408Z",
+      "page": "RuneScape"
+    }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%PROGRAMDATA%\\jagex\\runescape\\globalsettings.jcache",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\jagex\\runescape\\settings.jcache",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}

@@ -16,6 +16,14 @@
       "rpg"
     ]
   },
+  "auto-epic-fortune-seller-218103-20261223": {
+    "steamAppId": "3874000",
+    "genres": [
+      "casual",
+      "indie",
+      "strategy"
+    ]
+  },
   "auto-epic-graveyard-keeper-fa5116-20261220": {
     "steamAppId": "599140",
     "genres": [
@@ -73,6 +81,20 @@
       "mmo"
     ]
   },
+  "auto-f2p-1128810": {
+    "steamAppId": "1128810",
+    "genres": [
+      "casual",
+      "strategy"
+    ]
+  },
+  "auto-f2p-113400": {
+    "steamAppId": "113400",
+    "genres": [
+      "action",
+      "mmo"
+    ]
+  },
   "auto-f2p-1180380": {
     "steamAppId": "1180380",
     "genres": [
@@ -81,8 +103,38 @@
       "mmo"
     ]
   },
+  "auto-f2p-1276390": {
+    "steamAppId": "1276390",
+    "genres": [
+      "action",
+      "casual",
+      "indie"
+    ]
+  },
+  "auto-f2p-1282270": {
+    "steamAppId": "1282270",
+    "genres": [
+      "action",
+      "mmo"
+    ]
+  },
+  "auto-f2p-1284210": {
+    "steamAppId": "1284210",
+    "genres": [
+      "adventure",
+      "mmo",
+      "rpg"
+    ]
+  },
   "auto-f2p-1286830": {
     "steamAppId": "1286830",
+    "genres": [
+      "mmo",
+      "rpg"
+    ]
+  },
+  "auto-f2p-1343400": {
+    "steamAppId": "1343400",
     "genres": [
       "mmo",
       "rpg"
@@ -482,6 +534,14 @@
       "action"
     ]
   },
+  "auto-trial-107100": {
+    "steamAppId": "107100",
+    "genres": [
+      "action",
+      "indie",
+      "rpg"
+    ]
+  },
   "auto-trial-1196590": {
     "steamAppId": "1196590",
     "genres": [
@@ -499,6 +559,13 @@
     "steamAppId": "12900",
     "genres": [
       "indie"
+    ]
+  },
+  "auto-trial-1364780": {
+    "steamAppId": "1364780",
+    "genres": [
+      "action",
+      "adventure"
     ]
   },
   "auto-trial-1446780": {

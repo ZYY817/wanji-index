@@ -1,0 +1,15 @@
+{
+  "id": "gunfire-reborn-nexus-mods-mod",
+  "name": "枪火重生 Nexus Mods 专区",
+  "nameEn": "Gunfire Reborn on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "gunfire-reborn",
+  "url": "https://www.nexusmods.com/gunfirereborn",
+  "note": "Nexus 上的 MOD 专区，共 23 个 MOD",
+  "noteEn": "Nexus Mods hub with 23 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

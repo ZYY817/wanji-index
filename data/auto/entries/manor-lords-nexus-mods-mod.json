@@ -1,0 +1,15 @@
+{
+  "id": "manor-lords-nexus-mods-mod",
+  "name": "庄园领主 Manor Lords Nexus Mods 专区",
+  "nameEn": "Manor Lords on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "manor-lords",
+  "url": "https://www.nexusmods.com/manorlords",
+  "note": "Nexus 上的 MOD 专区，共 400 个 MOD",
+  "noteEn": "Nexus Mods hub with 400 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

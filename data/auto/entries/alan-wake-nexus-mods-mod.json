@@ -1,0 +1,15 @@
+{
+  "id": "alan-wake-nexus-mods-mod",
+  "name": "Alan Wake Nexus Mods 专区",
+  "nameEn": "Alan Wake on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "alan-wake",
+  "url": "https://www.nexusmods.com/alanwake",
+  "note": "Nexus 上的 MOD 专区，共 20 个 MOD",
+  "noteEn": "Nexus Mods hub with 20 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

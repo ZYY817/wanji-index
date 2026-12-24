@@ -1,0 +1,15 @@
+{
+  "id": "gunfire-reborn-thunderstore-mod",
+  "name": "枪火重生 Thunderstore 社区 MOD",
+  "nameEn": "Gunfire Reborn on Thunderstore",
+  "type": "mod",
+  "siteId": "thunderstore",
+  "gameId": "gunfire-reborn",
+  "url": "https://thunderstore.io/c/gunfire-reborn/",
+  "note": "配合 r2modman 一键安装",
+  "noteEn": "One-click install with r2modman",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-24",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}
