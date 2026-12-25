@@ -24,7 +24,7 @@
       "url": "https://store.steampowered.com/app/2073620/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 2073620,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:20:15.267Z",
+    "syncedAt": "2026-12-25T02:19:26.308Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:40.657Z",
       "page": "Arena Breakout: Infinite"

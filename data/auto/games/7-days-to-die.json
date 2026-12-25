@@ -27,7 +27,7 @@
       "url": "https://store.steampowered.com/app/251570/",
       "priceNote": "参考价 ¥ 83.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 251570,
@@ -58,13 +58,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:19:44.549Z",
+    "syncedAt": "2026-12-25T02:18:54.786Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:01:39.505Z",
       "page": "7 Days to Die"

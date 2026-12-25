@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/2358720/",
       "priceNote": "参考价 ¥ 187.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 2358720,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:18:32.651Z",
+    "syncedAt": "2026-12-25T02:17:42.321Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:01:49.659Z",
       "page": "Black Myth: Wukong"

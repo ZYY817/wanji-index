@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/945360/",
       "priceNote": "参考价 ¥ 15.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 945360,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:20:05.102Z",
+    "syncedAt": "2026-12-25T02:19:15.809Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:01:40.949Z",
       "page": "Among Us"

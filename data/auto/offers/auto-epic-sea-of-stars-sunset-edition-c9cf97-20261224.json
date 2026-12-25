@@ -1,0 +1,21 @@
+{
+  "id": "auto-epic-sea-of-stars-sunset-edition-c9cf97-20261224",
+  "gameTitle": "Sea of Stars: Sunset Edition",
+  "type": "limited",
+  "platform": "epic",
+  "url": "https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97",
+  "claimNote": "Epic 每周限免，领取后永久保留在库中",
+  "claimNoteEn": "Epic weekly freebie — yours to keep once claimed",
+  "startDate": "2026-12-24T16:00:00.000Z",
+  "endDate": "2026-12-25T16:00:00.000Z",
+  "checkedAt": "2026-12-25",
+  "linkHealth": "ok",
+  "note": "来自 Epic 官方免费游戏接口，自动更新；截止时间以 Epic 页面为准",
+  "art": {
+    "wide": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+    "tall": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-1wgi1.jpg"
+  },
+  "createdAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "publishStatus": "published"
+}

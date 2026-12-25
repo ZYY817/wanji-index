@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/3419430/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 3419430,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:21:14.445Z",
+    "syncedAt": "2026-12-25T02:20:25.169Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:43.491Z",
       "page": "Bongo Cat"

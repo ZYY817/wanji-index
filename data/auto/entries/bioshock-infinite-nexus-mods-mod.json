@@ -1,15 +1,15 @@
 {
   "id": "bioshock-infinite-nexus-mods-mod",
-  "name": "生化奇兵：无限 传承版 Nexus Mods 专区",
+  "name": "生化奇兵：无限 Nexus Mods 专区",
   "nameEn": "BioShock Infinite: Legacy Edition on Nexus Mods",
   "type": "mod",
   "siteId": "nexus-mods",
   "gameId": "bioshock-infinite",
   "url": "https://www.nexusmods.com/bioshockinfinite",
-  "note": "Nexus 上的 MOD 专区，共 171 个 MOD",
-  "noteEn": "Nexus Mods hub with 171 mods",
+  "note": "Nexus 上的 MOD 专区，共 170 个 MOD",
+  "noteEn": "Nexus Mods hub with 170 mods",
   "linkHealth": "ok",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "publishStatus": "published",
   "reviewStatus": "unverified"
 }

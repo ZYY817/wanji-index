@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/9420/",
       "priceNote": "参考价 ¥ 9.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 9420,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:25:00.968Z",
+    "syncedAt": "2026-12-25T02:24:12.039Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:41:09.897Z",
       "page": "Supreme Commander: Forged Alliance"

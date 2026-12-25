@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1721470/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 1721470,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-11-18",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:24:03.123Z",
+    "syncedAt": "2026-12-25T02:23:13.969Z",
     "pcgw": {
       "syncedAt": "2026-12-19T01:15:19.268Z",
       "page": "Poppy Playtime"

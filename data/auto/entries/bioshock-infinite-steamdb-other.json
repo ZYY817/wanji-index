@@ -1,6 +1,6 @@
 {
   "id": "bioshock-infinite-steamdb-other",
-  "name": "生化奇兵：无限 传承版 价格与版本史",
+  "name": "生化奇兵：无限 价格与版本史",
   "nameEn": "BioShock Infinite: Legacy Edition on SteamDB",
   "type": "other",
   "siteId": "steamdb",
@@ -9,7 +9,7 @@
   "note": "史低价格、更新补丁记录、在线人数",
   "noteEn": "All-time low price, update history, and player counts",
   "linkHealth": "ok",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "publishStatus": "published",
   "reviewStatus": "unverified"
 }

@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/333930/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 333930,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-11-18",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:22:20.505Z",
+    "syncedAt": "2026-12-25T02:21:31.177Z",
     "pcgw": {
       "syncedAt": "2026-12-19T01:15:16.260Z",
       "page": "Dirty Bomb"

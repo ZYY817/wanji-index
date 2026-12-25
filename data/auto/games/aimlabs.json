@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/714010/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 714010,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:19:51.314Z",
+    "syncedAt": "2026-12-25T02:19:02.003Z",
     "pcgw": {
       "syncedAt": "2026-11-28T03:49:37.771Z",
       "page": "Aimlabs"

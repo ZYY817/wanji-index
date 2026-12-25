@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/4700/",
       "priceNote": "参考价 ¥ 17.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 4700,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:25:24.610Z",
+    "syncedAt": "2026-12-25T02:24:36.075Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:41:21.066Z",
       "page": null

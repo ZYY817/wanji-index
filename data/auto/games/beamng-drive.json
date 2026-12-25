@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/284160/",
       "priceNote": "参考价 ¥ 54.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 284160,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-11-13",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:21:03.949Z",
+    "syncedAt": "2026-12-25T02:20:14.837Z",
     "pcgw": {
       "syncedAt": "2026-12-13T09:32:17.812Z",
       "page": "BeamNG.drive"

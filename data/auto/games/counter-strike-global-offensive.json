@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/730/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 730,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:22:00.174Z",
+    "syncedAt": "2026-12-25T02:21:10.278Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:02:07.695Z",
       "page": "Counter-Strike 2"

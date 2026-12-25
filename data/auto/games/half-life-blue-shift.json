@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/130/",
       "priceNote": "参考价 ¥ 3.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 130,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:22:57.851Z",
+    "syncedAt": "2026-12-25T02:22:09.003Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:39:10.054Z",
       "page": "Half-Life: Blue Shift"

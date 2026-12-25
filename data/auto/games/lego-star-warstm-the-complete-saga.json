@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/32440/",
       "priceNote": "参考价 ¥ 30.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 32440,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:23:31.919Z",
+    "syncedAt": "2026-12-25T02:22:43.316Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:39:26.933Z",
       "page": "Lego Star Wars: The Complete Saga"

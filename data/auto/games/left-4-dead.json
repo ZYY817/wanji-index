@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/500/",
       "priceNote": "参考价 ¥ 7.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-25"
     }
   ],
   "steamAppId": 500,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-18T01:23:25.142Z",
+    "syncedAt": "2026-12-25T02:22:36.533Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:39:21.469Z",
       "page": "Left 4 Dead"
