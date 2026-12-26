@@ -24,7 +24,7 @@
       "url": "https://store.steampowered.com/app/3784030/",
       "priceNote": "参考价 ¥ 31.50",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 3784030,
@@ -55,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:11:34.112Z",
+    "syncedAt": "2026-12-26T02:13:33.362Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:03.584Z",
       "page": "RACCOIN: Coin Pusher Roguelike"

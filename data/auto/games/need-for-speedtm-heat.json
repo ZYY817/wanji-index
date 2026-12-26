@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/1222680/",
       "priceNote": "参考价 ¥ 14.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 1222680,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:10:34.636Z",
+    "syncedAt": "2026-12-26T02:12:33.596Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:53.666Z",
       "page": "Need for Speed Heat"

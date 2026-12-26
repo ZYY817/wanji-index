@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/1268750/",
       "priceNote": "参考价 ¥ 35.64",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 1268750,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:12:43.848Z",
+    "syncedAt": "2026-12-26T02:14:43.454Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:23.500Z",
       "page": "Starship Troopers: Extermination"

@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/2183900/",
       "priceNote": "参考价 ¥ 59.76",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 2183900,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-11-20",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:14:25.898Z",
+    "syncedAt": "2026-12-26T02:16:25.031Z",
     "pcgw": {
       "syncedAt": "2026-12-21T01:03:41.295Z",
       "page": "Warhammer 40,000: Space Marine II"

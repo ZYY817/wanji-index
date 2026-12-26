@@ -1,4 +1,4 @@
-/* 由 scripts/subset-fonts.mjs 生成，勿手改。来源：@fontsource-variable/noto-sans-sc（已裁剪为网站用到的 2176 个字符） */
+/* 由 scripts/subset-fonts.mjs 生成，勿手改。来源：@fontsource-variable/noto-sans-sc（已裁剪为网站用到的 2180 个字符） */
 
 @font-face {
   font-family: 'Noto Sans SC Variable';
@@ -51,7 +51,7 @@
   font-display: swap;
   font-weight: 100 900;
   src: url(./sans/sans-26.woff2) format('woff2-variations');
-  unicode-range: U+98d2;
+  unicode-range: U+9893,U+98d2;
 }
 
 @font-face {
@@ -266,6 +266,15 @@
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
+  src: url(./sans/sans-64.woff2) format('woff2-variations');
+  unicode-range: U+67ad;
+}
+
+@font-face {
+  font-family: 'Noto Sans SC Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
   src: url(./sans/sans-68.woff2) format('woff2-variations');
   unicode-range: U+622e,U+6230,U+6232,U+623e,U+6289,U+62da,U+6396;
 }
@@ -447,7 +456,7 @@
   font-display: swap;
   font-weight: 100 900;
   src: url(./sans/sans-104.woff2) format('woff2-variations');
-  unicode-range: U+2193,U+4ea8,U+4ed1,U+4ed7,U+4f51,U+4f63,U+5492,U+56a3,U+574e,U+5c61,U+5d0e,U+5f0a,U+608d,U+63fd,U+65bc,U+6656,U+67c4,U+68cd,U+6c70,U+6ca6,U+6ee5,U+7115,U+722a,U+7272,U+7280,U+72f8,U+7504,U+754f,U+778e,U+7a83,U+7f00,U+8086,U+8165,U+829c,U+83f1,U+86d9,U+86db,U+8be1,U+8d50,U+987d,U+9965,U+ff05,U+ff0b;
+  unicode-range: U+2193,U+4ea8,U+4ed1,U+4ed7,U+4f51,U+4f63,U+5492,U+56a3,U+574e,U+5c61,U+5d0e,U+5f0a,U+608d,U+63fd,U+65bc,U+6656,U+67c4,U+68cd,U+6c70,U+6ca6,U+6ee5,U+7115,U+722a,U+7272,U+7280,U+72f8,U+7504,U+754f,U+778e,U+7a83,U+7f00,U+8086,U+8165,U+829c,U+83f1,U+86d9,U+86db,U+8be1,U+8d29,U+8d50,U+987d,U+9965,U+ff05,U+ff0b;
 }
 
 @font-face {
@@ -456,7 +465,7 @@
   font-display: swap;
   font-weight: 100 900;
   src: url(./sans/sans-105.woff2) format('woff2-variations');
-  unicode-range: U+5e,U+5203,U+53db,U+54d4,U+54e9,U+566a,U+5bb0,U+5c60,U+5d1b,U+5deb,U+5f26,U+60e9,U+614c,U+6208,U+6233,U+62d8,U+62e6,U+62ef,U+6323,U+640f,U+6614,U+683d,U+6a58,U+6b47,U+6e5b,U+6f6d,U+71ac,U+745f,U+7490,U+777f,U+79c9,U+7ad6,U+7cb9,U+7cdf,U+8015,U+8328,U+8346,U+846c,U+884d,U+88d4,U+8c0d,U+8d81,U+8f90,U+917f,U+9524,U+9640,U+96b6,U+96c7,U+98d9,U+997f,U+ad6d,U+c5b4,U+d55c,U+ff0f;
+  unicode-range: U+5e,U+5203,U+53db,U+54d4,U+54e9,U+55e8,U+566a,U+5bb0,U+5c60,U+5d1b,U+5deb,U+5f26,U+60e9,U+614c,U+6208,U+6233,U+62d8,U+62e6,U+62ef,U+6323,U+640f,U+6614,U+683d,U+6a58,U+6b47,U+6e5b,U+6f6d,U+71ac,U+745f,U+7490,U+777f,U+79c9,U+7ad6,U+7cb9,U+7cdf,U+8015,U+8328,U+8346,U+846c,U+884d,U+88d4,U+8c0d,U+8d81,U+8f90,U+917f,U+9524,U+9640,U+96b6,U+96c7,U+98d9,U+997f,U+ad6d,U+c5b4,U+d55c,U+ff0f;
 }
 
 @font-face {

@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/588430/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 588430,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-11-20",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:08:15.129Z",
+    "syncedAt": "2026-12-26T02:10:10.727Z",
     "pcgw": {
       "syncedAt": "2026-12-21T01:03:33.771Z",
       "page": "Fallout Shelter"

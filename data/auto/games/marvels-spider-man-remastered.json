@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1817070/",
       "priceNote": "参考价 ¥ 165.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 1817070,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:10:03.193Z",
+    "syncedAt": "2026-12-26T02:12:02.121Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:47.410Z",
       "page": "Marvel's Spider-Man Remastered"

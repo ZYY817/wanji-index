@@ -1,0 +1,21 @@
+{
+  "id": "auto-epic-deathloop-20261225",
+  "gameTitle": "DEATHLOOP",
+  "type": "limited",
+  "platform": "epic",
+  "url": "https://store.epicgames.com/zh-CN/p/deathloop",
+  "claimNote": "Epic 每周限免，领取后永久保留在库中",
+  "claimNoteEn": "Epic weekly freebie — yours to keep once claimed",
+  "startDate": "2026-12-25T16:00:00.000Z",
+  "endDate": "2026-12-26T16:00:00.000Z",
+  "checkedAt": "2026-12-26",
+  "linkHealth": "ok",
+  "note": "来自 Epic 官方免费游戏接口，自动更新；截止时间以 Epic 页面为准",
+  "art": {
+    "wide": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+    "tall": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S2_1200x1600-d062aa01760072626d27af24af05db77"
+  },
+  "createdAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "publishStatus": "published"
+}

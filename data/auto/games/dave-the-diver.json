@@ -24,7 +24,7 @@
       "url": "https://store.steampowered.com/app/1868140/",
       "priceNote": "参考价 ¥ 40.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 1868140,
@@ -55,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:06:53.707Z",
+    "syncedAt": "2026-12-26T02:08:50.561Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:22.551Z",
       "page": "Dave the Diver"

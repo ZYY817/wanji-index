@@ -26,7 +26,7 @@
       "url": "https://store.steampowered.com/app/404410/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 404410,
@@ -57,13 +57,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:07:53.482Z",
+    "syncedAt": "2026-12-26T02:09:49.773Z",
     "pcgw": {
       "syncedAt": "2026-11-29T02:55:54.060Z",
       "page": "Endless Sky"

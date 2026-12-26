@@ -4,7 +4,7 @@
   "name": {
     "zh": "Schedule I"
   },
-  "summary": "From small-time dope pusher to kingpin - manufacture and distribute a range of drugs throughout the grungy city of Hyland Point.",
+  "summary": "从街头无名小毒贩一路成为地下毒枭，你要做的就是在这脏乱颓废的嗨滥市制造并分销各种毒品，通过购置产业，开展业务，雇佣员工等方式来扩张你的毒品帝国。",
   "summaryEn": "From small-time dope pusher to kingpin - manufacture and distribute a range of drugs throughout the grungy city of Hyland Point.",
   "genres": [
     "action",
@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/3164500/",
       "priceNote": "参考价 ¥ 45.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 3164500,
@@ -34,7 +34,7 @@
     "TVGS"
   ],
   "releaseDate": "2025 年 3 月 24 日",
-  "zhSupport": "none",
+  "zhSupport": "text",
   "requirements": {
     "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64-bit)\n处理器: 3GHz 4-Core or similar\n内存: 8 GB RAM\n显卡: GeForce GTX 1060 6GB or Radeon RX 580\nDirectX 版本: 11\n存储空间: 需要 8 GB 可用空间",
     "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10 (64-bit)\n处理器: 3.5GHz 6-Core or similar\n内存: 16 GB RAM\n显卡: GeForce RTX 3060 or Radeon RX 6700\nDirectX 版本: 11\n存储空间: 需要 10 GB 可用空间"
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:12:05.527Z",
+    "syncedAt": "2026-12-26T02:14:05.110Z",
     "pcgw": {
       "syncedAt": "2026-11-27T04:04:43.017Z",
       "page": "Schedule I"

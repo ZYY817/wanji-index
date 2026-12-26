@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/1142710/",
       "priceNote": "参考价 ¥ 29.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 1142710,
@@ -56,13 +56,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:13:33.081Z",
+    "syncedAt": "2026-12-26T02:15:32.265Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:39.256Z",
       "page": "Total War: Warhammer III"

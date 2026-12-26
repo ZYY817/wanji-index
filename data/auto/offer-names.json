@@ -1,4 +1,10 @@
 {
+  "auto-epic-deathloop-20261225": {
+    "steamAppId": "1252330",
+    "genres": [
+      "action"
+    ]
+  },
   "auto-epic-demonic-mahjong-b2778d-20261221": {
     "steamAppId": "3444020",
     "zh": "我在地府打麻将 - Demonic Mahjong",
@@ -367,6 +373,14 @@
       "indie"
     ]
   },
+  "auto-gp-1669": {
+    "steamAppId": "1773460",
+    "genres": [
+      "adventure",
+      "casual",
+      "indie"
+    ]
+  },
   "auto-gp-2204": {
     "steamAppId": "2299730",
     "genres": [
@@ -375,11 +389,12 @@
       "simulation"
     ]
   },
-  "auto-gp-3316": {
-    "steamAppId": "1495670",
+  "auto-gp-3096": {
+    "steamAppId": "3102000",
     "genres": [
-      "action",
-      "casual"
+      "adventure",
+      "indie",
+      "simulation"
     ]
   },
   "auto-gp-3324": {
@@ -428,6 +443,54 @@
       "indie"
     ]
   },
+  "auto-gp-3386": {
+    "steamAppId": "1244190",
+    "genres": [
+      "indie"
+    ]
+  },
+  "auto-gp-3553": {
+    "steamAppId": "4465030",
+    "genres": [
+      "adventure",
+      "indie"
+    ]
+  },
+  "auto-gp-3595": {
+    "steamAppId": "3973630",
+    "genres": [
+      "indie"
+    ]
+  },
+  "auto-gp-3628": {
+    "steamAppId": "3542420",
+    "genres": [
+      "adventure",
+      "casual",
+      "indie"
+    ]
+  },
+  "auto-gp-3676": {
+    "steamAppId": "3743180",
+    "genres": [
+      "indie"
+    ]
+  },
+  "auto-gp-3697": {
+    "steamAppId": "4216630",
+    "genres": [
+      "adventure",
+      "indie",
+      "simulation"
+    ]
+  },
+  "auto-gp-3771": {
+    "steamAppId": "5041880",
+    "genres": [
+      "adventure",
+      "indie"
+    ]
+  },
   "auto-gp-3829": {
     "steamAppId": "4503570",
     "genres": [
@@ -456,6 +519,49 @@
       "casual",
       "indie",
       "strategy"
+    ]
+  },
+  "auto-gp-3911": {
+    "steamAppId": "3536140",
+    "genres": [
+      "action",
+      "adventure",
+      "indie"
+    ]
+  },
+  "auto-gp-3912": {
+    "steamAppId": "4454880",
+    "genres": [
+      "indie"
+    ]
+  },
+  "auto-gp-3913": {
+    "steamAppId": "5157060",
+    "genres": [
+      "indie"
+    ]
+  },
+  "auto-gp-3914": {
+    "steamAppId": "278570",
+    "genres": [
+      "adventure",
+      "casual",
+      "indie"
+    ]
+  },
+  "auto-gp-3915": {
+    "steamAppId": "3612720",
+    "genres": [
+      "adventure",
+      "indie"
+    ]
+  },
+  "auto-gp-819": {
+    "steamAppId": "1051900",
+    "genres": [
+      "action",
+      "adventure",
+      "casual"
     ]
   },
   "auto-steam-204450-20261210": {

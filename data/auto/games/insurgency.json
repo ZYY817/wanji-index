@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/222880/",
       "priceNote": "参考价 ¥ 5.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-26"
     }
   ],
   "steamAppId": 222880,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-26",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-19T01:09:31.886Z",
+    "syncedAt": "2026-12-26T02:11:30.879Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:41.322Z",
       "page": "Insurgency"
