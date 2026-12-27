@@ -16,11 +16,11 @@
   "channels": [
     {
       "platform": "steam",
-      "type": "free",
+      "type": "buy",
       "url": "https://store.steampowered.com/app/5711280/",
-      "priceNote": "免费开玩",
+      "priceNote": "参考价 ¥ 6.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-27"
     }
   ],
   "steamAppId": 5711280,
@@ -47,13 +47,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-27",
   "createdAt": "2026-12-20",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-27",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-20T00:38:30.799Z",
+    "syncedAt": "2026-12-27T01:19:34.504Z",
     "pcgw": {
       "syncedAt": "2026-12-20T00:38:32.289Z",
       "page": null

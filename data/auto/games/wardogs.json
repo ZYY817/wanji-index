@@ -1,0 +1,64 @@
+{
+  "id": "wardogs",
+  "slug": "wardogs",
+  "name": {
+    "zh": "WARDOGS"
+  },
+  "summary": "《WARDOGS》是一款全面战争式第一人称射击游戏，在一个最高可支持 100 名玩家的大规模军事沙盒中，融合了战术枪战、诸兵种联合作战以及建造与破坏机制等元素。",
+  "summaryEn": "WARDOGS is a TACTICAL ALL OUT WARFARE FPS where one hundred players split across three teams fight over the control zone.",
+  "genres": [
+    "action",
+    "indie",
+    "mmo",
+    "simulation"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1867240/",
+      "priceNote": "参考价 ¥ 119.20",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-27"
+    }
+  ],
+  "steamAppId": 1867240,
+  "developers": [
+    "BULKHEAD"
+  ],
+  "publishers": [
+    "Team17"
+  ],
+  "releaseDate": "2026 年 9 月 10 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 10\n处理器: Intel® Core i5 8600, AMD Ryzen 5 3500\n内存: 16 GB RAM\n显卡: Nvidia GTX 1660, Radeon RX 590\n网络: 宽带互联网连接\n存储空间: 需要 50 GB 可用空间\n附注事项: 1080p Low @ 60fps (Upscaled)",
+    "recommended": "推荐配置:\n需要 64 位处理器和操作系统\n操作系统: Windows 11\n处理器: Intel® Core i7 12700k, AMD Ryzen 7 5700x\n内存: 16 GB RAM\n显卡: Nvidia RTX 3070, AMD Radeon RX 6700 XT\n网络: 宽带互联网连接\n存储空间: 需要 50 GB 可用空间\n附注事项: 1440p Medium @ 70fps+ (Native) or 4k Medium @ 60fps+ (Upscaled)"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel® Core i5 8600, AMD Ryzen 5 3500\nMemory: 16 GB RAM\nGraphics: Nvidia GTX 1660, Radeon RX 590\nNetwork: Broadband Internet connection\nStorage: 50 GB available space\nAdditional Notes: 1080p Low @ 60fps (Upscaled)",
+    "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 11\nProcessor: Intel® Core i7 12700k, AMD Ryzen 7 5700x\nMemory: 16 GB RAM\nGraphics: Nvidia RTX 3070, AMD Radeon RX 6700 XT\nNetwork: Broadband Internet connection\nStorage: 50 GB available space\nAdditional Notes: 1440p Medium @ 70fps+ (Native) or 4k Medium @ 60fps+ (Upscaled)"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1867240/"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-27",
+  "createdAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-27T01:19:55.297Z",
+    "pcgw": {
+      "syncedAt": "2026-12-27T01:20:03.558Z",
+      "page": null
+    }
+  }
+}

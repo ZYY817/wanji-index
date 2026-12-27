@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/2221490/",
       "priceNote": "参考价 ¥ 32.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-27"
     }
   ],
   "steamAppId": 2221490,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-27",
   "createdAt": "2026-12-12",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-27",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-20T00:37:57.585Z",
+    "syncedAt": "2026-12-27T01:19:31.032Z",
     "pcgw": {
       "syncedAt": "2026-12-12T11:48:10.365Z",
       "page": null

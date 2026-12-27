@@ -65,6 +65,12 @@
       "rpg"
     ]
   },
+  "auto-epic-unbeatable-e0ea49-20261226": {
+    "steamAppId": "2240620",
+    "genres": [
+      "adventure"
+    ]
+  },
   "auto-f2p-1022450": {
     "steamAppId": "1022450",
     "genres": [
@@ -309,12 +315,9 @@
       "mmo"
     ]
   },
-  "auto-f2p-5711280": {
-    "steamAppId": "5711280",
-    "genres": [
-      "action",
-      "casual"
-    ]
+  "auto-f2p-5538620": {
+    "steamAppId": "5538620",
+    "genres": []
   },
   "auto-f2p-588430": {
     "steamAppId": "588430",
@@ -454,6 +457,14 @@
     "genres": [
       "adventure",
       "indie"
+    ]
+  },
+  "auto-gp-3555": {
+    "steamAppId": "2708790",
+    "genres": [
+      "action",
+      "adventure",
+      "casual"
     ]
   },
   "auto-gp-3595": {

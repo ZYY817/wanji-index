@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/361420/",
       "priceNote": "参考价 ¥ 10.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-27"
     }
   ],
   "steamAppId": 361420,
@@ -47,13 +47,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-27",
   "createdAt": "2026-12-12",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-27",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-20T00:37:36.212Z",
+    "syncedAt": "2026-12-27T01:19:09.929Z",
     "pcgw": {
       "syncedAt": "2026-12-12T11:48:01.854Z",
       "page": "Astroneer"

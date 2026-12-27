@@ -22,7 +22,7 @@
       "url": "https://store.steampowered.com/app/1374490/",
       "priceNote": "参考价 ¥ 82.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-27"
     }
   ],
   "steamAppId": 1374490,
@@ -55,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-27",
   "createdAt": "2026-12-12",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-27",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-20T00:37:50.518Z",
+    "syncedAt": "2026-12-27T01:19:24.091Z",
     "pcgw": {
       "syncedAt": "2026-12-12T11:48:06.139Z",
       "page": "RuneScape: Dragonwilds"

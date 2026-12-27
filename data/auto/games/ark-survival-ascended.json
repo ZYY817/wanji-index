@@ -24,7 +24,7 @@
       "url": "https://store.steampowered.com/app/2399830/",
       "priceNote": "参考价 ¥ 62.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-27"
     }
   ],
   "steamAppId": 2399830,
@@ -58,13 +58,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-27",
   "createdAt": "2026-12-12",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-27",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-20T00:37:32.577Z",
+    "syncedAt": "2026-12-27T01:19:06.517Z",
     "pcgw": {
       "syncedAt": "2026-12-12T11:47:57.873Z",
       "page": "ARK: Survival Ascended"
