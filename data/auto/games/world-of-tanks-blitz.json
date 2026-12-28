@@ -57,13 +57,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-26",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-28",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-26T02:16:31.929Z",
     "pcgw": {
-      "syncedAt": "2026-11-27T04:06:20.045Z",
+      "syncedAt": "2026-12-28T02:05:42.217Z",
       "page": "World of Tanks Blitz"
     }
   },

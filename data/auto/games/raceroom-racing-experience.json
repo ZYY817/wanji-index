@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/211500/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-21"
+      "checkedAt": "2026-12-28"
     }
   ],
   "steamAppId": 211500,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-28",
   "createdAt": "2026-11-14",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-21T01:02:44.579Z",
+    "syncedAt": "2026-12-28T01:59:52.677Z",
     "pcgw": {
       "syncedAt": "2026-12-14T09:57:51.516Z",
       "page": "RaceRoom Racing Experience"

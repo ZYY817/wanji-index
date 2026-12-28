@@ -52,13 +52,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-25",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-25T02:18:06.570Z",
     "pcgw": {
-      "syncedAt": "2026-11-27T04:02:31.647Z",
+      "syncedAt": "2026-12-28T02:01:38.460Z",
       "page": "Fallout 4"
     }
   },

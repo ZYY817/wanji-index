@@ -56,13 +56,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-26",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-28",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-26T02:12:19.727Z",
     "pcgw": {
-      "syncedAt": "2026-11-27T04:04:05.935Z",
+      "syncedAt": "2026-12-28T02:03:19.650Z",
       "page": "Monster Hunter Wilds"
     }
   },

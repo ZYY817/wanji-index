@@ -54,13 +54,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-25",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-25T02:21:10.278Z",
     "pcgw": {
-      "syncedAt": "2026-11-27T04:02:07.695Z",
+      "syncedAt": "2026-12-28T02:01:12.495Z",
       "page": "Counter-Strike 2"
     }
   },

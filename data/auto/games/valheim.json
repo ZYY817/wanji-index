@@ -58,13 +58,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-25",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-25T02:18:47.777Z",
     "pcgw": {
-      "syncedAt": "2026-11-27T04:06:07.077Z",
+      "syncedAt": "2026-12-28T02:05:27.267Z",
       "page": "Valheim"
     }
   },
