@@ -1,0 +1,15 @@
+{
+  "id": "delta-force-pcgamingwiki-guide-page",
+  "name": "三角洲行动 技术资料页",
+  "nameEn": "Delta Force on PCGamingWiki",
+  "type": "guide-page",
+  "siteId": "pcgamingwiki",
+  "gameId": "delta-force",
+  "url": "https://www.pcgamingwiki.com/wiki/Delta_Force_(2024)",
+  "note": "存档与配置位置、画面设置、已知问题修复",
+  "noteEn": "Save/config paths, display settings, and bug fixes",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-29",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

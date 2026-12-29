@@ -46,19 +46,42 @@
     {
       "name": "Steam 商店",
       "url": "https://store.steampowered.com/app/2507950/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Delta_Force_(2024)"
     }
   ],
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-26",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-29",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-26T02:09:15.070Z",
     "pcgw": {
-      "syncedAt": "2026-11-29T02:55:51.291Z",
-      "page": null
+      "syncedAt": "2026-12-29T04:12:13.975Z",
+      "page": "Delta Force (2024)"
     }
-  }
+  },
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\Game\\DeltaForce\\Saved\\Config\\WindowsClient",
+      "note": "来源：PCGamingWiki"
+    },
+    {
+      "os": "windows",
+      "path": "<游戏安装目录>\\DLC\\BlackHawkDown\\BHD\\Saved\\Config\\WindowsClient",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Keybinds not working properly after restarting",
+      "url": "https://www.pcgamingwiki.com/wiki/Delta_Force_(2024)#Keybinds_not_working_properly_after_restarting",
+      "fixed": true
+    }
+  ]
 }

@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1029690/",
       "priceNote": "参考价 ¥ 13.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-22"
+      "checkedAt": "2026-12-29"
     }
   ],
   "steamAppId": 1029690,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-29",
   "createdAt": "2026-12-14",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-29",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-22T03:11:29.525Z",
+    "syncedAt": "2026-12-29T04:11:27.803Z",
     "pcgw": {
       "syncedAt": "2026-12-14T09:57:54.601Z",
       "page": "Sniper Elite 5"

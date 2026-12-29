@@ -56,13 +56,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-25",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-29",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-25T02:20:04.416Z",
     "pcgw": {
-      "syncedAt": "2026-11-28T03:49:42.093Z",
+      "syncedAt": "2026-12-29T04:12:01.545Z",
       "page": "The Battle for Wesnoth"
     }
   },

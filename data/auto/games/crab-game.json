@@ -57,13 +57,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-28",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-28T01:59:24.717Z",
     "pcgw": {
-      "syncedAt": "2026-11-28T03:49:46.358Z",
+      "syncedAt": "2026-12-29T04:12:05.807Z",
       "page": "Crab Game"
     }
   },

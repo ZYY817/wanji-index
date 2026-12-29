@@ -53,13 +53,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-26",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-29",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-26T02:15:04.223Z",
     "pcgw": {
-      "syncedAt": "2026-11-29T02:56:13.733Z",
+      "syncedAt": "2026-12-29T04:12:40.418Z",
       "page": "TBH: Task Bar Hero"
     }
   }

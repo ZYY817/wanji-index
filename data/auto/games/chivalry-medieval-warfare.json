@@ -55,13 +55,13 @@
   "reviewStatus": "unverified",
   "checkedAt": "2026-12-28",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
     "syncedAt": "2026-12-28T01:59:21.269Z",
     "pcgw": {
-      "syncedAt": "2026-11-28T03:49:44.981Z",
+      "syncedAt": "2026-12-29T04:12:04.496Z",
       "page": "Chivalry: Medieval Warfare"
     }
   },
