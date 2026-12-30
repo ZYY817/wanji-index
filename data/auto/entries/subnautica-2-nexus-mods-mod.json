@@ -1,0 +1,15 @@
+{
+  "id": "subnautica-2-nexus-mods-mod",
+  "name": "Subnautica 2：异星水域 Nexus Mods 专区",
+  "nameEn": "Subnautica 2 on Nexus Mods",
+  "type": "mod",
+  "siteId": "nexus-mods",
+  "gameId": "subnautica-2",
+  "url": "https://www.nexusmods.com/subnautica2",
+  "note": "Nexus 上的 MOD 专区，共 396 个 MOD",
+  "noteEn": "Nexus Mods hub with 396 mods",
+  "linkHealth": "ok",
+  "checkedAt": "2026-12-30",
+  "publishStatus": "published",
+  "reviewStatus": "unverified"
+}

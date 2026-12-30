@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/238460/",
       "priceNote": "参考价 ¥ 14.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-30"
     }
   ],
   "steamAppId": 238460,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-30",
   "createdAt": "2026-12-23",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-30",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-23T02:02:27.124Z",
+    "syncedAt": "2026-12-30T02:33:03.401Z",
     "pcgw": {
       "syncedAt": "2026-12-23T02:03:16.367Z",
       "page": "BattleBlock Theater"

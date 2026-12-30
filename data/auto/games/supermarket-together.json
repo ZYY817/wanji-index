@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/2709570/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-30"
     }
   ],
   "steamAppId": 2709570,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-30",
   "createdAt": "2026-12-23",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-30",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-23T02:02:59.706Z",
+    "syncedAt": "2026-12-30T02:33:23.907Z",
     "pcgw": {
       "syncedAt": "2026-12-23T02:03:28.761Z",
       "page": "Supermarket Together"

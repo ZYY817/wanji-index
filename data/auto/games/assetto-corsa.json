@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/244210/",
       "priceNote": "参考价 ¥ 19.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-30"
     }
   ],
   "steamAppId": 244210,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-30",
   "createdAt": "2026-12-23",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-30",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-23T02:02:33.950Z",
+    "syncedAt": "2026-12-30T02:33:00.014Z",
     "pcgw": {
       "syncedAt": "2026-12-23T02:03:14.834Z",
       "page": "Assetto Corsa"

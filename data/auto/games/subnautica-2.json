@@ -1,0 +1,82 @@
+{
+  "id": "subnautica-2",
+  "slug": "subnautica-2",
+  "name": {
+    "zh": "Subnautica 2：异星水域",
+    "en": "Subnautica 2"
+  },
+  "summary": "《Subnautica 2：异星水域》是背景设定在全新外星世界的水下生存冒险游戏，由Unknown Worlds倾力打造。可以单人游玩，也可以与好友组队开启四人合作模式。建造专属基地，制作不同工具，适应环境，水下求生。探索未知世界，揭开深海中隐藏的谜团。",
+  "summaryEn": "Subnautica 2 is an underwater survival adventure set on an all-new alien world, developed by Unknown Worlds.",
+  "genres": [
+    "action",
+    "adventure"
+  ],
+  "os": [
+    "windows"
+  ],
+  "channels": [
+    {
+      "platform": "steam",
+      "type": "buy",
+      "url": "https://store.steampowered.com/app/1962700/",
+      "priceNote": "参考价 ¥ 108.00",
+      "linkHealth": "ok",
+      "checkedAt": "2026-12-30"
+    }
+  ],
+  "steamAppId": 1962700,
+  "developers": [
+    "Unknown Worlds"
+  ],
+  "publishers": [
+    "Unknown Worlds",
+    "KRAFTON, Inc."
+  ],
+  "releaseDate": "2026 年 5 月 14 日",
+  "zhSupport": "text",
+  "requirements": {
+    "minimum": "最低配置:\n操作系统: Windows 10/11\n处理器: Intel Core i5-8400 / AMD Ryzen 5 2600\n内存: 12 GB RAM\n显卡: GeForce GTX 1660 6GB / RX 5500 XT 6GB\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 50 GB 可用空间\n附注事项: Requires a 64-bit processor and operating system",
+    "recommended": "推荐配置:\n操作系统: Windows 11\n处理器: Intel Core i7-13700 / AMD Ryzen 7 7700X\n内存: 16 GB RAM\n显卡: Geforce RTX 3070 8GB / RX 6700 XT 8GB\nDirectX 版本: 12\n网络: 宽带互联网连接\n存储空间: 需要 50 GB 可用空间\n附注事项: Requires a 64-bit processor and operating system"
+  },
+  "requirementsEn": {
+    "minimum": "Minimum:\nOS: Windows 10/11\nProcessor: Intel Core i5-8400 / AMD Ryzen 5 2600\nMemory: 12 GB RAM\nGraphics: GeForce GTX 1660 6GB / RX 5500 XT 6GB\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 50 GB available space\nAdditional Notes: Requires a 64-bit processor and operating system",
+    "recommended": "Recommended:\nOS: Windows 11\nProcessor: Intel Core i7-13700 / AMD Ryzen 7 7700X\nMemory: 16 GB RAM\nGraphics: Geforce RTX 3070 8GB / RX 6700 XT 8GB\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 50 GB available space\nAdditional Notes: Requires a 64-bit processor and operating system"
+  },
+  "sources": [
+    {
+      "name": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1962700/"
+    },
+    {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Subnautica_2"
+    }
+  ],
+  "reviewStatus": "unverified",
+  "checkedAt": "2026-12-30",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "publishStatus": "published",
+  "_auto": {
+    "source": "steam",
+    "syncedAt": "2026-12-30T02:33:45.956Z",
+    "pcgw": {
+      "syncedAt": "2026-12-30T02:33:54.397Z",
+      "page": "Subnautica 2"
+    }
+  },
+  "savePaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Subnautica2\\Saved\\SaveGames\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ],
+  "configPaths": [
+    {
+      "os": "windows",
+      "path": "%LOCALAPPDATA%\\Subnautica2\\Saved\\Config\\Windows\\",
+      "note": "来源：PCGamingWiki"
+    }
+  ]
+}
