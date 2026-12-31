@@ -5,6 +5,15 @@
       "action"
     ]
   },
+  "auto-epic-another-crabs-treasure-643c46-20261230": {
+    "steamAppId": "1887840",
+    "zh": "蟹蟹寻宝奇遇",
+    "genres": [
+      "action",
+      "adventure",
+      "indie"
+    ]
+  },
   "auto-epic-deathloop-20261225": {
     "steamAppId": "1252330",
     "genres": [
@@ -586,6 +595,13 @@
   },
   "auto-gp-3915": {
     "steamAppId": "3612720",
+    "genres": [
+      "adventure",
+      "indie"
+    ]
+  },
+  "auto-gp-3921": {
+    "steamAppId": "327220",
     "genres": [
       "adventure",
       "indie"

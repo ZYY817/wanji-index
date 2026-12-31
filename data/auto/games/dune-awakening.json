@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/1172710/",
       "priceNote": "参考价 ¥ 80.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1172710,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:20:26.424Z",
+    "syncedAt": "2026-12-31T02:21:21.691Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:29.244Z",
       "page": "Dune: Awakening"

@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1509960/",
       "priceNote": "参考价 ¥ 15.40",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1509960,
@@ -48,13 +48,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:21:39.796Z",
+    "syncedAt": "2026-12-31T02:21:49.329Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:47.226Z",
       "page": "Pico Park"

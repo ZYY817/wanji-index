@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1237950/",
       "priceNote": "参考价 ¥ 19.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1237950,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:20:36.498Z",
+    "syncedAt": "2026-12-31T02:22:10.257Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:23:07.817Z",
       "page": "Star Wars Battlefront II (2017)"

@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/107100/",
       "priceNote": "参考价 ¥ 11.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 107100,
@@ -55,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:19:54.358Z",
+    "syncedAt": "2026-12-31T02:21:04.473Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:16.579Z",
       "page": "Bastion"

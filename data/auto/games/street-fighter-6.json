@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/1364780/",
       "priceNote": "参考价 ¥ 99.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1364780,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:21:21.058Z",
+    "syncedAt": "2026-12-31T02:22:13.778Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:23:09.378Z",
       "page": "Street Fighter 6"

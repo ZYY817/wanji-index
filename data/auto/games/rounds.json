@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1557740/",
       "priceNote": "参考价 ¥ 12.50",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1557740,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:21:49.801Z",
+    "syncedAt": "2026-12-31T02:21:59.712Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:57.872Z",
       "page": "Rounds"

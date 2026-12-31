@@ -24,7 +24,7 @@
       "url": "https://store.steampowered.com/app/1313140/",
       "priceNote": "参考价 ¥ 47.20",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1313140,
@@ -55,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:21:09.267Z",
+    "syncedAt": "2026-12-31T02:21:14.856Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:22.963Z",
       "page": "Cult of the Lamb"

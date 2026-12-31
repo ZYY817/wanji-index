@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1284210/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1284210,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:21:00.677Z",
+    "syncedAt": "2026-12-31T02:21:28.461Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:33.875Z",
       "page": "Guild Wars 2"

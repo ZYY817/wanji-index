@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1128810/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1128810,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:20:19.673Z",
+    "syncedAt": "2026-12-31T02:21:52.864Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:52.155Z",
       "page": "Risk: Global Domination"

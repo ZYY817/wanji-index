@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/113200/",
       "priceNote": "参考价 ¥ 4.83",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 113200,
@@ -55,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:20:04.466Z",
+    "syncedAt": "2026-12-31T02:22:21.359Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:23:12.738Z",
       "page": "The Binding of Isaac"

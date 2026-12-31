@@ -1,0 +1,21 @@
+{
+  "id": "auto-epic-another-crabs-treasure-643c46-20261230",
+  "gameTitle": "Another Crab's Treasure",
+  "type": "limited",
+  "platform": "epic",
+  "url": "https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46",
+  "claimNote": "Epic 每周限免，领取后永久保留在库中",
+  "claimNoteEn": "Epic weekly freebie — yours to keep once claimed",
+  "startDate": "2026-12-30T16:00:00.000Z",
+  "endDate": "2026-12-31T16:00:00.000Z",
+  "checkedAt": "2026-12-31",
+  "linkHealth": "ok",
+  "note": "来自 Epic 官方免费游戏接口，自动更新；截止时间以 Epic 页面为准",
+  "art": {
+    "wide": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+    "tall": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-1n70t.jpg"
+  },
+  "createdAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "publishStatus": "published"
+}

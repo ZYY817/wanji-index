@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1262350/",
       "priceNote": "参考价 ¥ 49.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1262350,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:20:46.994Z",
+    "syncedAt": "2026-12-31T02:22:06.780Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:23:00.915Z",
       "page": "Signalis"

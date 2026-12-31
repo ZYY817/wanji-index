@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1363080/",
       "priceNote": "参考价 ¥ 96.85",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 1363080,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:21:17.604Z",
+    "syncedAt": "2026-12-31T02:21:45.767Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:43.688Z",
       "page": "Manor Lords"

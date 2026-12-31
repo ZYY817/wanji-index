@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/110800/",
       "priceNote": "参考价 ¥ 29.70",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-31"
     }
   ],
   "steamAppId": 110800,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:20:01.099Z",
+    "syncedAt": "2026-12-31T02:21:42.362Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:42.159Z",
       "page": "L.A. Noire"
