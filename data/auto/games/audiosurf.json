@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/12900/",
       "priceNote": "参考价 ¥ 10.50",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-25"
+      "checkedAt": "2027-01-01"
     }
   ],
   "steamAppId": 12900,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2027-01-01",
   "createdAt": "2026-11-11",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2027-01-01",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-25T02:19:57.513Z",
+    "syncedAt": "2027-01-01T02:35:48.903Z",
     "pcgw": {
       "syncedAt": "2026-12-11T11:37:27.355Z",
       "page": "Audiosurf"

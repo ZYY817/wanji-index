@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/1454400/",
       "priceNote": "参考价 ¥ 11.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2027-01-01"
     }
   ],
   "steamAppId": 1454400,
@@ -55,13 +55,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2027-01-01",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2027-01-01",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:21:26.122Z",
+    "syncedAt": "2027-01-01T02:36:56.338Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:21.255Z",
       "page": "Cookie Clicker"

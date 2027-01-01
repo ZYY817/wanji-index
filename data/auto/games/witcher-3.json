@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/292030/",
       "priceNote": "参考价 ¥ 79.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-25"
+      "checkedAt": "2027-01-01"
     }
   ],
   "steamAppId": 292030,
@@ -47,13 +47,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2027-01-01",
   "createdAt": "2026-10-30",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-25T02:18:51.257Z",
+    "syncedAt": "2027-01-01T02:34:38.567Z",
     "pcgw": {
       "syncedAt": "2026-12-31T02:23:01.208Z",
       "page": null

@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/377160/",
       "priceNote": "参考价 ¥ 20.75",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-25"
+      "checkedAt": "2027-01-01"
     }
   ],
   "steamAppId": 377160,
@@ -50,13 +50,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2027-01-01",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-01",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-25T02:18:06.570Z",
+    "syncedAt": "2027-01-01T02:33:52.979Z",
     "pcgw": {
       "syncedAt": "2026-12-28T02:01:38.460Z",
       "page": "Fallout 4"

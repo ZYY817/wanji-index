@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/1623730/",
       "priceNote": "参考价 ¥ 75.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-25"
+      "checkedAt": "2027-01-01"
     }
   ],
   "steamAppId": 1623730,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2027-01-01",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-01",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-25T02:18:20.235Z",
+    "syncedAt": "2027-01-01T02:34:06.917Z",
     "pcgw": {
       "syncedAt": "2026-12-28T02:03:33.028Z",
       "page": "Palworld"

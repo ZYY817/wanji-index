@@ -26,7 +26,7 @@
       "url": "https://store.steampowered.com/app/1476970/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2027-01-01"
     }
   ],
   "steamAppId": 1476970,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2027-01-01",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2027-01-01",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:21:36.393Z",
+    "syncedAt": "2027-01-01T02:38:23.119Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:39.171Z",
       "page": null

@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/1533390/",
       "priceNote": "参考价 ¥ 76.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2027-01-01"
     }
   ],
   "steamAppId": 1533390,
@@ -47,13 +47,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2027-01-01",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2027-01-01",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-24T02:21:44.758Z",
+    "syncedAt": "2027-01-01T02:38:02.448Z",
     "pcgw": {
       "syncedAt": "2026-12-24T02:22:32.324Z",
       "page": "Gorilla Tag"
