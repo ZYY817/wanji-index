@@ -8,7 +8,7 @@
   "claimNoteEn": "Epic weekly freebie — yours to keep once claimed",
   "startDate": "2026-12-31T16:00:00.000Z",
   "endDate": "2027-01-07T16:00:00.000Z",
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "linkHealth": "ok",
   "note": "来自 Epic 官方免费游戏接口，自动更新；截止时间以 Epic 页面为准",
   "art": {
@@ -16,6 +16,6 @@
     "tall": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-1vuqg.jpg"
   },
   "createdAt": "2027-01-01",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "publishStatus": "published"
 }

@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/1449850/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2027-01-02"
     }
   ],
   "steamAppId": 1449850,
@@ -48,13 +48,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2027-01-02",
   "createdAt": "2026-10-28",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-02",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-26T02:16:42.564Z",
+    "syncedAt": "2027-01-02T02:40:17.163Z",
     "pcgw": {
       "syncedAt": "2026-12-29T04:12:44.846Z",
       "page": "Yu-Gi-Oh! Master Duel"

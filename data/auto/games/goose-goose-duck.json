@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/1568590/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2027-01-02"
     }
   ],
   "steamAppId": 1568590,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2027-01-02",
   "createdAt": "2026-12-19",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2027-01-02",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-26T02:10:28.132Z",
+    "syncedAt": "2027-01-02T02:34:06.748Z",
     "pcgw": {
       "syncedAt": "2026-12-19T01:15:17.759Z",
       "page": "Goose Goose Duck"

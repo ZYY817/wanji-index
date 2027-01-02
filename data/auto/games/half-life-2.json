@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/220/",
       "priceNote": "参考价 ¥ 7.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2027-01-02"
     }
   ],
   "steamAppId": 220,
@@ -53,13 +53,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2027-01-02",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-02",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-26T02:10:55.999Z",
+    "syncedAt": "2027-01-02T02:34:34.329Z",
     "pcgw": {
       "syncedAt": "2026-12-28T02:02:55.016Z",
       "page": "Half-Life 2"

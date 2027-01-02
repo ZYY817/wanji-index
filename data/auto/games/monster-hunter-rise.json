@@ -19,7 +19,7 @@
       "url": "https://store.steampowered.com/app/1446780/",
       "priceNote": "参考价 ¥ 39.60",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2027-01-02"
     }
   ],
   "steamAppId": 1446780,
@@ -51,13 +51,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2027-01-02",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2027-01-02",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-26T02:12:16.109Z",
+    "syncedAt": "2027-01-02T02:35:53.250Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:03:51.911Z",
       "page": "Monster Hunter Rise"

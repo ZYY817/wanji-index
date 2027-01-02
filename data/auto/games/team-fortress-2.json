@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/440/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2027-01-02"
     }
   ],
   "steamAppId": 440,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2027-01-02",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-02",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-26T02:15:07.722Z",
+    "syncedAt": "2027-01-02T02:38:43.088Z",
     "pcgw": {
       "syncedAt": "2026-12-28T02:05:17.924Z",
       "page": "Team Fortress 2"

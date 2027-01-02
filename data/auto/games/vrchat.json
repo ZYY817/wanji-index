@@ -23,7 +23,7 @@
       "url": "https://store.steampowered.com/app/438100/",
       "priceNote": "免费开玩",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2027-01-02"
     }
   ],
   "steamAppId": 438100,
@@ -54,13 +54,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2027-01-02",
   "createdAt": "2026-10-27",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-02",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-26T02:15:53.460Z",
+    "syncedAt": "2027-01-02T02:39:28.530Z",
     "pcgw": {
       "syncedAt": "2026-12-28T02:05:29.784Z",
       "page": "VRChat"

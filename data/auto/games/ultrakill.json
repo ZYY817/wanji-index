@@ -20,7 +20,7 @@
       "url": "https://store.steampowered.com/app/1229490/",
       "priceNote": "参考价 ¥ 81.00",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2027-01-02"
     }
   ],
   "steamAppId": 1229490,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2027-01-02",
   "createdAt": "2026-11-20",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2027-01-02",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-26T02:15:39.427Z",
+    "syncedAt": "2027-01-02T02:39:14.565Z",
     "pcgw": {
       "syncedAt": "2026-12-21T01:03:38.182Z",
       "page": "Ultrakill"

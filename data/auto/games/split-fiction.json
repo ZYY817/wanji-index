@@ -21,7 +21,7 @@
       "url": "https://store.steampowered.com/app/2001120/",
       "priceNote": "参考价 ¥ 118.80",
       "linkHealth": "ok",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2027-01-02"
     }
   ],
   "steamAppId": 2001120,
@@ -52,13 +52,13 @@
     }
   ],
   "reviewStatus": "unverified",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2027-01-02",
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2027-01-02",
   "publishStatus": "published",
   "_auto": {
     "source": "steam",
-    "syncedAt": "2026-12-26T02:14:29.435Z",
+    "syncedAt": "2027-01-02T02:38:04.703Z",
     "pcgw": {
       "syncedAt": "2026-12-04T11:05:10.094Z",
       "page": "Split Fiction"
